@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "{\"arr\": [\"d\",\"b\",\"c\",\"b\",\"c\",\"a\"], \"k\": 2}",
+      "expected_output": "a"
+    },
+    {
+      "input": "{\"arr\": [\"aaa\",\"aa\",\"a\"], \"k\": 1}",
+      "expected_output": "aaa"
+    },
+    {
+      "input": "{\"arr\": [\"a\",\"b\",\"a\"], \"k\": 3}",
+      "expected_output": ""
+    },
+    {
+      "input": "{\"arr\": [\"apple\", \"banana\", \"apple\"], \"k\": 1}",
+      "expected_output": "banana"
+    },
+    {
+      "input": "{\"arr\": [\"a\", \"b\", \"c\", \"d\"], \"k\": 3}",
+      "expected_output": "c"
+    },
+    {
+      "input": "{\"arr\": [\"a\", \"a\", \"b\", \"b\"], \"k\": 1}",
+      "expected_output": ""
+    },
+    {
+      "input": "{\"arr\": [\"solo\"], \"k\": 1}",
+      "expected_output": "solo"
+    },
+    {
+      "input": "{\"arr\": [\"a\", \"b\", \"a\", \"c\"], \"k\": 3}",
+      "expected_output": ""
+    },
+    {
+      "input": "{\"arr\": [\"a\", \"b\", \"a\", \"c\"], \"k\": 2}",
+      "expected_output": "c"
+    },
+    {
+      "input": "{\"arr\": [\"a\", \"b\", \"a\", \"c\", \"b\"], \"k\": 1}",
+      "expected_output": "c"
+    },
+    {
+      "input": "{\"arr\": [\"hello\", \"world\", \"hello\", \"coder\", \"world\"], \"k\": 1}",
+      "expected_output": "coder"
+    },
+    {
+      "input": "{\"arr\": [\"a\", \"a\", \"b\", \"b\", \"c\"], \"k\": 1}",
+      "expected_output": "c"
+    },
+    {
+      "input": "{\"arr\": [\"x\", \"y\", \"z\", \"x\", \"y\"], \"k\": 1}",
+      "expected_output": "z"
+    },
+    {
+      "input": "{\"arr\": [\"first\", \"second\", \"third\", \"first\"], \"k\": 1}",
+      "expected_output": "second"
+    },
+    {
+      "input": "{\"arr\": [\"a\", \"b\", \"a\", \"b\", \"c\"], \"k\": 1}",
+      "expected_output": "c"
+    },
+    {
+      "input": "{\"arr\": [\"a\", \"b\", \"c\"], \"k\": 3}",
+      "expected_output": "c"
+    },
+    {
+      "input": "{\"arr\": [\"a\", \"b\", \"a\"], \"k\": 2}",
+      "expected_output": "b"
+    },
+    {
+      "input": "{\"arr\": [\"a\", \"a\", \"a\", \"b\", \"c\", \"c\", \"c\"], \"k\": 1}",
+      "expected_output": "b"
+    },
+    {
+      "input": "{\"arr\": [\"x\", \"y\", \"x\", \"y\", \"z\"], \"k\": 1}",
+      "expected_output": "z"
+    },
+    {
+      "input": "{\"arr\": [\"apple\", \"banana\", \"cherry\", \"apple\", \"date\", \"banana\", \"elderberry\"], \"k\": 2}",
+      "expected_output": "date"
+    },
+    {
+      "input": "{\"arr\": [\"a\",\"b\",\"a\",\"c\",\"d\",\"c\",\"e\",\"f\",\"e\"], \"k\": 3}",
+      "expected_output": "f"
+    },
+    {
+      "input": "{\"arr\": [\"hello\", \"hello\", \"hello\"], \"k\": 1}",
+      "expected_output": ""
+    },
+    {
+      "input": "{\"arr\": [\"x\", \"y\", \"z\"], \"k\": 3}",
+      "expected_output": "z"
+    },
+    {
+      "input": "{\"arr\": [\"first\", \"second\", \"second\", \"third\", \"third\"], \"k\": 1}",
+      "expected_output": "first"
+    },
+    {
+      "input": "{\"arr\": [\"abc\", \"def\", \"abc\", \"ghi\", \"def\"], \"k\": 1}",
+      "expected_output": "ghi"
+    },
+    {
+      "input": "{\"arr\": [\"a\"], \"k\": 1}",
+      "expected_output": "a"
+    },
+    {
+      "input": "{\"arr\": [\"a\", \"b\"], \"k\": 1}",
+      "expected_output": "a"
+    },
+    {
+      "input": "{\"arr\": [\"a\", \"b\"], \"k\": 2}",
+      "expected_output": "b"
+    },
+    {
+      "input": "{\"arr\": [\"a\", \"a\"], \"k\": 1}",
+      "expected_output": ""
+    },
+    {
+      "input": "{\"arr\": [\"x\", \"x\", \"y\", \"y\", \"z\", \"z\", \"w\"], \"k\": 1}",
+      "expected_output": "w"
+    },
+    {
+      "input": "{\"arr\": [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\", \"h\", \"i\", \"j\"], \"k\": 7}",
+      "expected_output": "g"
+    },
+    {
+      "input": "{\"arr\": [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\", \"h\", \"i\", \"j\"], \"k\": 10}",
+      "expected_output": "j"
+    },
+    {
+      "input": "{\"arr\": [\"a\", \"b\", \"c\", \"d\", \"e\"], \"k\": 6}",
+      "expected_output": ""
+    },
+    {
+      "input": "{\"arr\": [\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\"], \"k\": 1}",
+      "expected_output": ""
+    },
+    {
+      "input": "{\"arr\": [\"aa\", \"ab\", \"ac\", \"ad\", \"ae\"], \"k\": 2}",
+      "expected_output": "ab"
+    },
+    {
+      "input": "{\"arr\": [\"aaaaa\", \"aaaab\", \"aaaaa\", \"aaaac\", \"aaaab\"], \"k\": 1}",
+      "expected_output": "aaaac"
+    },
+    {
+      "input": "{\"arr\": [\"test\"], \"k\": 1}",
+      "expected_output": "test"
+    },
+    {
+      "input": "{\"arr\": [\"a\", \"a\", \"b\", \"b\", \"c\", \"c\", \"d\", \"d\"], \"k\": 1}",
+      "expected_output": ""
+    },
+    {
+      "input": "{\"arr\": [\"a\",\"b\",\"a\",\"b\"], \"k\":1}",
+      "expected_output": ""
+    },
+    {
+      "input": "{\"arr\": [\"a\",\"a\",\"a\",\"b\",\"b\",\"b\"], \"k\":1}",
+      "expected_output": ""
+    },
+    {
+      "input": "{\"arr\": [\"s1\",\"s2\",\"s3\",\"s4\",\"s5\"], \"k\": 5}",
+      "expected_output": "s5"
+    },
+    {
+      "input": "{\"arr\": [\"x\",\"y\",\"x\",\"y\",\"z\"], \"k\":1}",
+      "expected_output": "z"
+    },
+    {
+      "input": "{\"arr\": [\"z\",\"x\",\"y\",\"x\",\"y\"], \"k\":1}",
+      "expected_output": "z"
+    },
+    {
+      "input": "{\"arr\": [\"a\", \"b\", \"a\", \"b\", \"x\", \"y\", \"y\"], \"k\": 1}",
+      "expected_output": "x"
+    },
+    {
+      "input": "{\"arr\": [\"single\"], \"k\": 1}",
+      "expected_output": "single"
+    },
+    {
+      "input": "{\"arr\": [\"ab\", \"cd\", \"ef\", \"ab\", \"gh\", \"cd\", \"ij\", \"kl\", \"ef\", \"mn\", \"op\", \"gh\"], \"k\": 3}",
+      "expected_output": "ij"
+    },
+    {
+      "input": "{\"arr\": [\"p1\", \"p2\", \"p3\", \"p4\", \"p5\", \"p6\", \"p7\", \"p8\", \"p9\", \"p10\"], \"k\": 5}",
+      "expected_output": "p5"
+    },
+    {
+      "input": "{\"arr\": [\"a\",\"a\",\"a\",\"a\",\"a\",\"b\"], \"k\":1}",
+      "expected_output": "b"
+    },
+    {
+      "input": "{\"arr\": [\"b\",\"a\",\"a\",\"a\",\"a\",\"a\"], \"k\":1}",
+      "expected_output": "b"
+    },
+    {
+      "input": "{\"arr\": [\"only\", \"only\", \"only\", \"one\", \"one\", \"one\", \"distinct\"], \"k\": 1}",
+      "expected_output": "distinct"
+    }
+  ]
+}

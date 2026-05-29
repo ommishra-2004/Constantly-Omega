@@ -1,0 +1,140 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": "!"
+    },
+    {
+      "input": "z",
+      "expected_output": "DDDDD!"
+    },
+    {
+      "input": "m",
+      "expected_output": "DDRRR!"
+    },
+    {
+      "input": "e",
+      "expected_output": "RRRR!"
+    },
+    {
+      "input": "u",
+      "expected_output": "DDDD!"
+    },
+    {
+      "input": "ab",
+      "expected_output": "!R!"
+    },
+    {
+      "input": "az",
+      "expected_output": "!DDDDD!"
+    },
+    {
+      "input": "za",
+      "expected_output": "DDDDD!UUUUU!"
+    },
+    {
+      "input": "ey",
+      "expected_output": "RRRR!DDDDR!"
+    },
+    {
+      "input": "ye",
+      "expected_output": "DDDDR!UUURRRR!"
+    },
+    {
+      "input": "mm",
+      "expected_output": "DDRRR!!"
+    },
+    {
+      "input": "leet",
+      "expected_output": "DDR!UURRR!!DDD!"
+    },
+    {
+      "input": "code",
+      "expected_output": "RR!DDRR!UUL!R!"
+    },
+    {
+      "input": "ez",
+      "expected_output": "RRRR!LLLLDDDDD!"
+    },
+    {
+      "input": "ze",
+      "expected_output": "DDDDD!UUUUURRRR!"
+    },
+    {
+      "input": "yz",
+      "expected_output": "DDDDR!LLLLD!"
+    },
+    {
+      "input": "zy",
+      "expected_output": "DDDDD!URRRR!"
+    },
+    {
+      "input": "uz",
+      "expected_output": "DDDD!D!"
+    },
+    {
+      "input": "zu",
+      "expected_output": "DDDDD!U!"
+    },
+    {
+      "input": "zebra",
+      "expected_output": "DDDDD!URRRR!RR!R!"
+    },
+    {
+      "input": "fuzzy",
+      "expected_output": "D!DDD!D!!URRRR!"
+    },
+    {
+      "input": "pizza",
+      "expected_output": "DDD!UURRR!LLLDDDD!!UUUUU!"
+    },
+    {
+      "input": "aaaaa",
+      "expected_output": "!!!!!"
+    },
+    {
+      "input": "zzzzz",
+      "expected_output": "DDDDD!!!!!"
+    },
+    {
+      "input": "mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+      "expected_output": "DDRRR!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "!R!R!R!R!DLLLL!R!R!R!R!DLLLL!R!R!R!R!DLLLL!R!R!R!R!DLLLL!LLLLD!"
+    },
+    {
+      "input": "zyxw",
+      "expected_output": "DDDDD!URRRR!L!L!"
+    },
+    {
+      "input": "top",
+      "expected_output": "DDDRRRR!UULLLL!DDLLLL!"
+    },
+    {
+      "input": "board",
+      "expected_output": "R!DDRRR!UULLLL!DDDRR!UUUULL!"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzaabcdefghijklmnopqrstuvwxyzaabcdefghijklmnopqrstuvwxyzaabcdefghijklmnopqrstuvwxyzaabcdefghijklmnopqrstu",
+      "expected_output": "!R!R!R!R!DLLLL!R!R!R!R!DLLLL!R!R!R!R!DLLLL!R!R!R!R!DLLLL!LLLLD!!R!R!R!R!DLLLL!R!R!R!R!DLLLL!R!R!R!R!DLLLL!R!R!R!R!DLLLL!LLLLD!!R!R!R!R!DLLLL!R!R!R!R!DLLLL!R!R!R!R!DLLLL!R!R!R!R!DLLLL!LLLLD!!R!R!R!R!DLLLL!R!R!R!R!DLLLL!R!R!R!R!DLLLL!R!R!"
+    },
+    {
+      "input": "azazazazazazazazazazazazazazazazazazazazazazazazazazazazazazazazazazazazazazazazazazazazazazazazazaz",
+      "expected_output": "!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!DDDDD!UUUUU!"
+    },
+    {
+      "input": "eyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyeyey",
+      "expected_output": "RRRR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!UUUUR!DDDDR!"
+    },
+    {
+      "input": "qjt",
+      "expected_output": "DDDR!UURRR!DDR!"
+    },
+    {
+      "input": "wpl",
+      "expected_output": "DDDDRR!ULL!ULR!"
+    }
+  ]
+}

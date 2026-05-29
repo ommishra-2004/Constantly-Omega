@@ -1,0 +1,140 @@
+{
+  "test_cases": [
+    {
+      "input": "groups = [8,4,3,2,4], elements = [4,2]",
+      "expected_output": "[0,0,-1,1,0]"
+    },
+    {
+      "input": "groups = [2,3,5,7], elements = [5,3,3]",
+      "expected_output": "[-1,1,0,-1]"
+    },
+    {
+      "input": "groups = [10,21,30,41], elements = [2,1]",
+      "expected_output": "[0,1,0,1]"
+    },
+    {
+      "input": "groups = [1], elements = [1]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "groups = [5], elements = [2]",
+      "expected_output": "[-1]"
+    },
+    {
+      "input": "groups = [6], elements = [2,3]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "groups = [6,10], elements = [5]",
+      "expected_output": "[-1,0]"
+    },
+    {
+      "input": "groups = [10], elements = [2,5]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "groups = [7,11,13], elements = [2,3]",
+      "expected_output": "[-1,-1,-1]"
+    },
+    {
+      "input": "groups = [5,6], elements = [7,8]",
+      "expected_output": "[-1,-1]"
+    },
+    {
+      "input": "groups = [2,4,6], elements = [2,5]",
+      "expected_output": "[0,0,0]"
+    },
+    {
+      "input": "groups = [10,20,30], elements = [1,2]",
+      "expected_output": "[0,0,0]"
+    },
+    {
+      "input": "groups = [2,3,4], elements = [2,3,4]",
+      "expected_output": "[0,1,2]"
+    },
+    {
+      "input": "groups = [12], elements = [6,4,2]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "groups = [12], elements = [2,4,6]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "groups = [12], elements = [4,6,2]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "groups = [30,40], elements = [5,10,2]",
+      "expected_output": "[2,2]"
+    },
+    {
+      "input": "groups = [100], elements = [50,25,10,5,4]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "groups = [36], elements = [2,3,4,6,9,12,18]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "groups = [5,10,15], elements = [1]",
+      "expected_output": "[0,0,0]"
+    },
+    {
+      "input": "groups = [5,10,15], elements = [2,1]",
+      "expected_output": "[1,0,1]"
+    },
+    {
+      "input": "groups = [5,10,15], elements = [1,2]",
+      "expected_output": "[0,0,0]"
+    },
+    {
+      "input": "groups = [1,2,3], elements = [1,5]",
+      "expected_output": "[0,0,0]"
+    },
+    {
+      "input": "groups = [100000,99999], elements = [2,3,1]",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "groups = [99991], elements = [1,99991]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "groups = [99991], elements = [99991,1]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "groups = [99990,99990,99990], elements = [10,9999,2,5]",
+      "expected_output": "[0,0,0]"
+    },
+    {
+      "input": "groups = [7,14,21], elements = [2,3,7]",
+      "expected_output": "[2,0,1]"
+    },
+    {
+      "input": "groups = [1,4,9,16], elements = [2,3,4]",
+      "expected_output": "[-1,0,1,0]"
+    },
+    {
+      "input": "groups = [10,20,30,40], elements = [5,10,20]",
+      "expected_output": "[0,0,0,0]"
+    },
+    {
+      "input": "groups = [100,101,102,103], elements = [2,3,5,7]",
+      "expected_output": "[0,-1,0,-1]"
+    },
+    {
+      "input": "groups = [10,15,20], elements = [3,2]",
+      "expected_output": "[1,-1,1]"
+    },
+    {
+      "input": "groups = [2,3,4,5,6,7,8,9,10], elements = [2]",
+      "expected_output": "[0,-1,0,-1,0,-1,0,-1,0]"
+    },
+    {
+      "input": "groups = [100], elements = [2,4,5,10,20,25,50,100]",
+      "expected_output": "[0]"
+    }
+  ]
+}

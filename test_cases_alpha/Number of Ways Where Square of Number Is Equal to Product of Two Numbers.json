@@ -1,0 +1,88 @@
+{
+  "test_cases": [
+    {
+      "input": "nums1 = [7,4], nums2 = [5,2,8,9]",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums1 = [1,1], nums2 = [1,1,1]",
+      "expected_output": "9"
+    },
+    {
+      "input": "nums1 = [7,7,8,3], nums2 = [1,2,9,7]",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums1 = [2], nums2 = [3,5]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [3,5], nums2 = [2]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [2], nums2 = [3]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [10,20], nums2 = [3,4,5]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [2,2], nums2 = [2,2,2,2]",
+      "expected_output": "16"
+    },
+    {
+      "input": "nums1 = [100000,100000], nums2 = [100000]",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums1 = [900,1], nums2 = [30]",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums1 = [10,20,5], nums2 = [2,5,50]",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums1 = [6,6], nums2 = [2,18,2,18]",
+      "expected_output": "8"
+    },
+    {
+      "input": "nums1 = [2,2,2], nums2 = [4,1,4,1]",
+      "expected_output": "12"
+    },
+    {
+      "input": "nums1 = [10], nums2 = [2,50]",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums1 = [12,12], nums2 = [6,24]",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums1 = [2,3,4,5,6], nums2 = [7,8,9,10,11]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [1,2,3,4,5,6,7,8,9,10], nums2 = [1,2,3,4,5,6,7,8,9,10]",
+      "expected_output": "8"
+    },
+    {
+      "input": "nums1 = [100000], nums2 = [100,1000]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [100000,100000], nums2 = [10000,10000]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [30000], nums2 = [100,9000]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [1,100,10000], nums2 = [10,100,1000]",
+      "expected_output": "4"
+    }
+  ]
+}

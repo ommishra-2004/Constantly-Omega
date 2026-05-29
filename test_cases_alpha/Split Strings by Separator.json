@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "words = [\"one.two.three\",\"four.five\",\"six\"], separator = \".\"",
+      "expected_output": "[\"one\",\"two\",\"three\",\"four\",\"five\",\"six\"]"
+    },
+    {
+      "input": "words = [\"$easy$\",\"$problem$\"], separator = \"$\"",
+      "expected_output": "[\"easy\",\"problem\"]"
+    },
+    {
+      "input": "words = [\"|||\"], separator = \"|\"",
+      "expected_output": "[]"
+    },
+    {
+      "input": "words = [\"hello\", \"world\"], separator = \".\"",
+      "expected_output": "[\"hello\",\"world\"]"
+    },
+    {
+      "input": "words = [\"singleword\"], separator = \"$\"",
+      "expected_output": "[\"singleword\"]"
+    },
+    {
+      "input": "words = [\"a\"], separator = \"#\"",
+      "expected_output": "[\"a\"]"
+    },
+    {
+      "input": "words = [\".a.b.c.\"], separator = \".\"",
+      "expected_output": "[\"a\",\"b\",\"c\"]"
+    },
+    {
+      "input": "words = [\"a..b\"], separator = \".\"",
+      "expected_output": "[\"a\",\"b\"]"
+    },
+    {
+      "input": "words = [\"a..b.c.\"], separator = \".\"",
+      "expected_output": "[\"a\",\"b\",\"c\"]"
+    },
+    {
+      "input": "words = [\".a.b..c\"], separator = \".\"",
+      "expected_output": "[\"a\",\"b\",\"c\"]"
+    },
+    {
+      "input": "words = [\"...\"], separator = \".\"",
+      "expected_output": "[]"
+    },
+    {
+      "input": "words = [\",,\"], separator = \",\"",
+      "expected_output": "[]"
+    },
+    {
+      "input": "words = [\"|a\"], separator = \"|\"",
+      "expected_output": "[\"a\"]"
+    },
+    {
+      "input": "words = [\"a|\"], separator = \"|\"",
+      "expected_output": "[\"a\"]"
+    },
+    {
+      "input": "words = [\"|a|\"], separator = \"|\"",
+      "expected_output": "[\"a\"]"
+    },
+    {
+      "input": "words = [\"a.b\", \"c\", \".d.\"], separator = \".\"",
+      "expected_output": "[\"a\",\"b\",\"c\",\"d\"]"
+    },
+    {
+      "input": "words = [\"$a$b\", \"c\", \"$$\"], separator = \"$\"",
+      "expected_output": "[\"a\",\"b\",\"c\"]"
+    },
+    {
+      "input": "words = [\"x#y#z\", \"a\", \"###b###\"], separator = \"#\"",
+      "expected_output": "[\"x\",\"y\",\"z\",\"a\",\"b\"]"
+    },
+    {
+      "input": "words = [\"one,two,three\"], separator = \",\"",
+      "expected_output": "[\"one\",\"two\",\"three\"]"
+    },
+    {
+      "input": "words = [\"val@ue\"], separator = \"@\"",
+      "expected_output": "[\"val\",\"ue\"]"
+    },
+    {
+      "input": "words = [\"my|string\"], separator = \"|\"",
+      "expected_output": "[\"my\",\"string\"]"
+    },
+    {
+      "input": "words = [\"alpha$beta$gamma\"], separator = \"$\"",
+      "expected_output": "[\"alpha\",\"beta\",\"gamma\"]"
+    },
+    {
+      "input": "words = [\"hello.world\", \"num$ber\"], separator = \".\"",
+      "expected_output": "[\"hello\",\"world\",\"num$ber\"]"
+    },
+    {
+      "input": "words = [\"first.last\", \"id#123\", \"data@xyz\"], separator = \".\"",
+      "expected_output": "[\"first\",\"last\",\"id#123\",\"data@xyz\"]"
+    },
+    {
+      "input": "words = [\"aaaaaaaaaaaaaaaaaaaa\"], separator = \".\"",
+      "expected_output": "[\"aaaaaaaaaaaaaaaaaaaa\"]"
+    },
+    {
+      "input": "words = [\"a.a.a.a.a.a.a.a.a.a\"], separator = \".\"",
+      "expected_output": "[\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\"]"
+    },
+    {
+      "input": "words = [\"....................\"], separator = \".\"",
+      "expected_output": "[]"
+    },
+    {
+      "input": "words = [\"a...................\"], separator = \".\"",
+      "expected_output": "[\"a\"]"
+    },
+    {
+      "input": "words = [\"...................a\"], separator = \".\"",
+      "expected_output": "[\"a\"]"
+    },
+    {
+      "input": "words = [\"a\"], separator = \".\"",
+      "expected_output": "[\"a\"]"
+    },
+    {
+      "input": "words = [\".\"], separator = \".\"",
+      "expected_output": "[]"
+    },
+    {
+      "input": "words = [\"..\"], separator = \".\"",
+      "expected_output": "[]"
+    },
+    {
+      "input": "words = [\"a.\"], separator = \".\"",
+      "expected_output": "[\"a\"]"
+    },
+    {
+      "input": "words = [\".a\"], separator = \".\"",
+      "expected_output": "[\"a\"]"
+    },
+    {
+      "input": "words = [\"ab\"], separator = \".\"",
+      "expected_output": "[\"ab\"]"
+    },
+    {
+      "input": "words = [\"a.b\", \"c.d\"], separator = \".\"",
+      "expected_output": "[\"a\",\"b\",\"c\",\"d\"]"
+    },
+    {
+      "input": "words = [\"a\", \"b\", \"c\"], separator = \".\"",
+      "expected_output": "[\"a\",\"b\",\"c\"]"
+    },
+    {
+      "input": "words = [\"a.b\", \"c\", \"d.e.f\"], separator = \".\"",
+      "expected_output": "[\"a\",\"b\",\"c\",\"d\",\"e\",\"f\"]"
+    },
+    {
+      "input": "words = [\"aa.bb..cc...dd\"], separator = \".\"",
+      "expected_output": "[\"aa\",\"bb\",\"cc\",\"dd\"]"
+    },
+    {
+      "input": "words = [\"$.a.$b.$c\"], separator = \"$\"",
+      "expected_output": "[\".a\",\".b\",\".c\"]"
+    },
+    {
+      "input": "words = [\"a@b.c@d\"], separator = \"@\"",
+      "expected_output": "[\"a\",\"b.c\",\"d\"]"
+    },
+    {
+      "input": "words = [\"word1.word2\", \"word3@word4\", \"word5#word6\"], separator = \".\"",
+      "expected_output": "[\"word1\",\"word2\",\"word3@word4\",\"word5#word6\"]"
+    },
+    {
+      "input": "words = [\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"h\",\"i\",\"j\",\"k\",\"l\",\"m\",\"n\",\"o\",\"p\",\"q\",\"r\",\"s\",\"t\"], separator = \"#\"",
+      "expected_output": "[\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"h\",\"i\",\"j\",\"k\",\"l\",\"m\",\"n\",\"o\",\"p\",\"q\",\"r\",\"s\",\"t\"]"
+    },
+    {
+      "input": "words = [\"#.##.#\", \"#\", \"##\", \"###\"], separator = \"#\"",
+      "expected_output": "[]"
+    },
+    {
+      "input": "words = [\"a#a#a#a#a#a#a#a#a#a#a#a#a#a#a#a#a#a#a#a\"], separator = \"#\"",
+      "expected_output": "[\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\"]"
+    },
+    {
+      "input": "words = [\"a|b|c|d|e|f|g|h|i|j|k|l|m|n|o|p|q|r|s|t\"], separator = \"|\"",
+      "expected_output": "[\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"h\",\"i\",\"j\",\"k\",\"l\",\"m\",\"n\",\"o\",\"p\",\"q\",\"r\",\"s\",\"t\"]"
+    },
+    {
+      "input": "words = [\"ab@cde@fg\", \"h@i@j@k\", \"lmno\"], separator = \"@\"",
+      "expected_output": "[\"ab\",\"cde\",\"fg\",\"h\",\"i\",\"j\",\"k\",\"lmno\"]"
+    },
+    {
+      "input": "words = [\"test.case.one\", \"test@case@two\", \"test#case#three\"], separator = \".\"",
+      "expected_output": "[\"test\",\"case\",\"one\",\"test@case@two\",\"test#case#three\"]"
+    },
+    {
+      "input": "words = [\"a.b\", \"c,d\", \"e|f\"], separator = \",\"",
+      "expected_output": "[\"a.b\",\"c\",\"d\",\"e|f\"]"
+    },
+    {
+      "input": "words = [\"a\", \".\", \"b\"], separator = \".\"",
+      "expected_output": "[\"a\",\"b\"]"
+    }
+  ]
+}

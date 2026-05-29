@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "&quot;",
+      "expected_output": "\""
+    },
+    {
+      "input": "&apos;",
+      "expected_output": "\t"
+    },
+    {
+      "input": "&amp;",
+      "expected_output": "\r"
+    },
+    {
+      "input": "&gt;",
+      "expected_output": "\n"
+    },
+    {
+      "input": "&lt;",
+      "expected_output": "\b"
+    },
+    {
+      "input": "&frasl;",
+      "expected_output": "\\"
+    },
+    {
+      "input": "&amp; is an HTML entity but &amp;ambassador; is not.",
+      "expected_output": "\r is an HTML entity but &amp;ambassador; is not."
+    },
+    {
+      "input": "and I quote: &quot;...&quot;",
+      "expected_output": "and I quote: \"...\""
+    },
+    {
+      "input": "lt&lt;gt&gt;amp&amp;quot&quot;apos&apos;frasl&frasl;",
+      "expected_output": "lt\bgt\namp\rquot\"apos\tfrasl\\"
+    },
+    {
+      "input": "&quot;&apos;&amp;&gt;&lt;&frasl;",
+      "expected_output": "\"\t\r\n\b\\"
+    },
+    {
+      "input": "The quick &amp; brown fox jumps &gt; over the lazy &lt; dog.",
+      "expected_output": "The quick \r brown fox jumps \n over the lazy \b dog."
+    },
+    {
+      "input": "&quot;start",
+      "expected_output": "\"start"
+    },
+    {
+      "input": "middle&apos;",
+      "expected_output": "middle\t"
+    },
+    {
+      "input": "&gt;end&amp;",
+      "expected_output": "\nend\r"
+    },
+    {
+      "input": "start&frasl;middle&lt;end",
+      "expected_output": "start\\middle\bend"
+    },
+    {
+      "input": "one&amp;two&amp;three",
+      "expected_output": "one\rtwo\rthree"
+    },
+    {
+      "input": "&lt;&lt;&lt;",
+      "expected_output": "\b\b\b"
+    },
+    {
+      "input": "&abc;",
+      "expected_output": "&abc;"
+    },
+    {
+      "input": "&;",
+      "expected_output": "&;"
+    },
+    {
+      "input": "&",
+      "expected_output": "&"
+    },
+    {
+      "input": "just & text",
+      "expected_output": "just & text"
+    },
+    {
+      "input": "&amp",
+      "expected_output": "&amp"
+    },
+    {
+      "input": "no entity here",
+      "expected_output": "no entity here"
+    },
+    {
+      "input": "text&amp and &amp; also",
+      "expected_output": "text&amp and \r also"
+    },
+    {
+      "input": "&amp;not an entity",
+      "expected_output": "\rnot an entity"
+    },
+    {
+      "input": "&amp;quot;",
+      "expected_output": "\rquot;"
+    },
+    {
+      "input": "&amp;amp;quot;",
+      "expected_output": "\ramp;quot;"
+    },
+    {
+      "input": "This is &lt;b&gt;bold&lt;/b&gt; text &amp; more.",
+      "expected_output": "This is \bb\nbold\b/b\n text \r more."
+    },
+    {
+      "input": "&amp;amp;",
+      "expected_output": "\ramp;"
+    },
+    {
+      "input": "&amp;lt;",
+      "expected_output": "\rlt;"
+    },
+    {
+      "input": "&amp;frasl;",
+      "expected_output": "\rfrasl;"
+    },
+    {
+      "input": "&ampersand;",
+      "expected_output": "&ampersand;"
+    },
+    {
+      "input": "valid&quot;invalid&ambassador;valid&apos;partial&amp",
+      "expected_output": "valid\"invalid&ambassador;valid\tpartial&amp"
+    },
+    {
+      "input": "a",
+      "expected_output": "a"
+    },
+    {
+      "input": "&amp;A",
+      "expected_output": "\rA"
+    },
+    {
+      "input": "A&amp;A",
+      "expected_output": "A\rA"
+    },
+    {
+      "input": "AA&amp;",
+      "expected_output": "AA\r"
+    },
+    {
+      "input": "&amp;quot;&amp;apos;",
+      "expected_output": "\rquot;\rapos;"
+    },
+    {
+      "input": "Hello World!@#$%^&*()_+-=[]{}|;':\",./<>?`~",
+      "expected_output": "Hello World!@#$%^&*()_+-=[]{}|;':\",./<>?`~"
+    },
+    {
+      "input": "Escaped chars: \\n\\t\\r",
+      "expected_output": "Escaped chars: \\n\\t\\r"
+    },
+    {
+      "input": "&ampersand; &quotation;",
+      "expected_output": "&ampersand; &quotation;"
+    },
+    {
+      "input": "What&apos;s up?",
+      "expected_output": "What\ts up?"
+    },
+    {
+      "input": "This is &quot;quoted&quot; text. And here is &amp;ersand;.",
+      "expected_output": "This is \"quoted\" text. And here is &amp;ersand;."
+    },
+    {
+      "input": "&quot;text",
+      "expected_output": "\"text"
+    },
+    {
+      "input": "&gt;hello",
+      "expected_output": "\nhello"
+    },
+    {
+      "input": "This & that & the other",
+      "expected_output": "This & that & the other"
+    },
+    {
+      "input": "&lt;&gt;",
+      "expected_output": "\b\n"
+    },
+    {
+      "input": "&amp;&amp;&amp;",
+      "expected_output": "\r\r\r"
+    },
+    {
+      "input": "&quot;&apos;",
+      "expected_output": "\"\t"
+    },
+    {
+      "input": "&amp;amp;&lt;&gt;&frasl;&quot;&apos;",
+      "expected_output": "\ramp;\b\n\\\"\t"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "test_cases": [
+    {
+      "input": "nums = [1,2,3,4,5], k = 3",
+      "expected_output": "18"
+    },
+    {
+      "input": "nums = [5,5,5], k = 2",
+      "expected_output": "11"
+    },
+    {
+      "input": "nums = [10,20,30], k = 1",
+      "expected_output": "30"
+    },
+    {
+      "input": "nums = [7], k = 5",
+      "expected_output": "45"
+    },
+    {
+      "input": "nums = [100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100,100], k = 100",
+      "expected_output": "14950"
+    },
+    {
+      "input": "nums = [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1], k = 100",
+      "expected_output": "5050"
+    },
+    {
+      "input": "nums = [1,2,3], k = 3",
+      "expected_output": "12"
+    },
+    {
+      "input": "nums = [1,5,2,8,3], k = 4",
+      "expected_output": "38"
+    },
+    {
+      "input": "nums = [10,8,6,4,2], k = 3",
+      "expected_output": "33"
+    },
+    {
+      "input": "nums = [1,1,1], k = 2",
+      "expected_output": "3"
+    },
+    {
+      "input": "nums = [100,100,100], k = 3",
+      "expected_output": "303"
+    },
+    {
+      "input": "nums = [1], k = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [42], k = 50",
+      "expected_output": "3325"
+    },
+    {
+      "input": "nums = [7,12,3,9,15,6], k = 4",
+      "expected_output": "66"
+    },
+    {
+      "input": "nums = [10,20,30,40], k = 3",
+      "expected_output": "123"
+    },
+    {
+      "input": "nums = [1,2,3,4,5,6,7,8,9,10], k = 2",
+      "expected_output": "21"
+    },
+    {
+      "input": "nums = [5,2,5,8,8], k = 3",
+      "expected_output": "27"
+    },
+    {
+      "input": "nums = [100], k = 100",
+      "expected_output": "14950"
+    },
+    {
+      "input": "nums = [1], k = 100",
+      "expected_output": "5050"
+    },
+    {
+      "input": "nums = [48,50,49], k = 3",
+      "expected_output": "153"
+    },
+    {
+      "input": "nums = [1,2,1,3,1,2,1], k = 5",
+      "expected_output": "25"
+    },
+    {
+      "input": "nums = [1,100,2,99,3,98], k = 2",
+      "expected_output": "201"
+    },
+    {
+      "input": "nums = [99], k = 1",
+      "expected_output": "99"
+    },
+    {
+      "input": "nums = [100,1,2,3], k = 1",
+      "expected_output": "100"
+    },
+    {
+      "input": "nums = [1,100], k = 1",
+      "expected_output": "100"
+    },
+    {
+      "input": "nums = [1,100], k = 2",
+      "expected_output": "201"
+    },
+    {
+      "input": "nums = [1,2,3,4,5,6,7,8,9,10], k = 5",
+      "expected_output": "55"
+    },
+    {
+      "input": "nums = [10,9,8,7,6,5,4,3,2,1], k = 5",
+      "expected_output": "55"
+    },
+    {
+      "input": "nums = [50], k = 100",
+      "expected_output": "9950"
+    },
+    {
+      "input": "nums = [2,2,2,2,2], k = 4",
+      "expected_output": "14"
+    }
+  ]
+}

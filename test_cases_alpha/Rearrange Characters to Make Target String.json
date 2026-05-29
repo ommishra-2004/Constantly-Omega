@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "s = \"a\", target = \"a\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"a\", target = \"b\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"aa\", target = \"a\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "s = \"ab\", target = \"a\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"ab\", target = \"b\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"abc\", target = \"abc\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"abacaba\", target = \"a\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "s = \"abacaba\", target = \"b\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "s = \"abacaba\", target = \"c\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"banana\", target = \"ana\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"aabbc\", target = \"abc\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"aabbcc\", target = \"abc\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "s = \"aabbcc\", target = \"abcc\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"apple\", target = \"ple\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"applepple\", target = \"apple\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "s = \"apple\", target = \"ppl\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"x\", target = \"x\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"x\", target = \"y\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", target = \"a\"",
+      "expected_output": "100"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", target = \"aaaaaaaaaa\"",
+      "expected_output": "10"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", target = \"bbbbbbbbbb\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"abcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghij\", target = \"jihgfedcba\"",
+      "expected_output": "10"
+    },
+    {
+      "input": "s = \"aabbccddeeffgghhiijjaabbccddeeffgghhiijjaabbccddeeffgghhiijjaabbccddeeffgghhiijjaabbccddeeffgghhiijj\", target = \"abcdeabcde\"",
+      "expected_output": "5"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijkl\", target = \"zyxw\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s = \"abacaba\", target = \"abcde\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"aabbcc\", target = \"xyz\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"programming\", target = \"algorithm\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"programming\", target = \"program\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"aaaaabbc\", target = \"abc\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"hello\", target = \"ll\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"helllo\", target = \"ll\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"hellllllo\", target = \"ll\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "s = \"abccba\", target = \"aabc\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz\", target = \"xyz\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz\", target = \"aa\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"azbycxdwevfugthsirjqkplomnzyxwuvtsrqponmlkjihgfedcba\", target = \"abc\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "s = \"ilovecodingonleetcode\", target = \"code\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "s = \"abcba\", target = \"abc\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"abbaccaddaeea\", target = \"aaaaa\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", target = \"aa\"",
+      "expected_output": "50"
+    },
+    {
+      "input": "s = \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\", target = \"bbb\"",
+      "expected_output": "33"
+    },
+    {
+      "input": "s = \"abcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghij\", target = \"aab\"",
+      "expected_output": "5"
+    },
+    {
+      "input": "s = \"topcoderopen\", target = \"coder\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"topcoderopen\", target = \"coderopen\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"topcoderopen\", target = \"topcoderopen\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"topcoderopen\", target = \"topcoderopens\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"banana\", target = \"ban\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"bananana\", target = \"banana\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"banana\", target = \"ananab\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"abcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcde\", target = \"abcdeabcde\"",
+      "expected_output": "5"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "test_cases": [
+    {
+      "input": "[\"abc\",\"car\",\"ada\",\"racecar\",\"cool\"]",
+      "expected_output": "ada"
+    },
+    {
+      "input": "[\"notapalindrome\",\"racecar\"]",
+      "expected_output": "racecar"
+    },
+    {
+      "input": "[\"def\",\"ghi\"]",
+      "expected_output": ""
+    },
+    {
+      "input": "[\"madam\"]",
+      "expected_output": "madam"
+    },
+    {
+      "input": "[\"world\"]",
+      "expected_output": ""
+    },
+    {
+      "input": "[\"a\"]",
+      "expected_output": "a"
+    },
+    {
+      "input": "[\"aa\"]",
+      "expected_output": "aa"
+    },
+    {
+      "input": "[\"ab\"]",
+      "expected_output": ""
+    },
+    {
+      "input": "[\"level\",\"apple\",\"banana\"]",
+      "expected_output": "level"
+    },
+    {
+      "input": "[\"apple\",\"banana\",\"rotor\"]",
+      "expected_output": "rotor"
+    },
+    {
+      "input": "[\"hello\",\"madam\",\"world\"]",
+      "expected_output": "madam"
+    },
+    {
+      "input": "[\"racecar\",\"madam\",\"level\"]",
+      "expected_output": "racecar"
+    },
+    {
+      "input": "[\"test\",\"case\",\"here\",\"no\",\"palindromes\"]",
+      "expected_output": ""
+    },
+    {
+      "input": "[\"x\",\"yzzy\",\"abcba\"]",
+      "expected_output": "x"
+    },
+    {
+      "input": "[\"not\",\"a\",\"palindrome\",\"but\",\"racecar\"]",
+      "expected_output": "racecar"
+    },
+    {
+      "input": "[\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"]",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "input": "[\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab\"]",
+      "expected_output": ""
+    },
+    {
+      "input": "[\"nonpal\",\"anothernon\",\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"finalnon\"]",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "input": "[\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\"]",
+      "expected_output": ""
+    },
+    {
+      "input": "[\"aba\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\"]",
+      "expected_output": "aba"
+    },
+    {
+      "input": "[\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"aba\"]",
+      "expected_output": "aba"
+    },
+    {
+      "input": "[\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"ada\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\",\"def\"]",
+      "expected_output": "ada"
+    },
+    {
+      "input": "[\"a\",\"b\",\"c\",\"d\",\"e\"]",
+      "expected_output": "a"
+    },
+    {
+      "input": "[\"aa\",\"bb\",\"cc\",\"dd\"]",
+      "expected_output": "aa"
+    },
+    {
+      "input": "[\"aba\",\"bcb\",\"cdc\"]",
+      "expected_output": "aba"
+    },
+    {
+      "input": "[\"m\",\"racecar\",\"level\",\"a\",\"baba\"]",
+      "expected_output": "m"
+    },
+    {
+      "input": "[\"saas\",\"level\",\"a\",\"racecar\"]",
+      "expected_output": "saas"
+    },
+    {
+      "input": "[\"abacaba\",\"level\",\"a\",\"racecar\"]",
+      "expected_output": "abacaba"
+    },
+    {
+      "input": "[\"zzza\",\"zzzaaz\",\"zzzaaazzz\",\"zzzzzz\"]",
+      "expected_output": "zzzaaazzz"
+    },
+    {
+      "input": "[\"ab\",\"abc\",\"abcd\",\"abcde\",\"abcdef\"]",
+      "expected_output": ""
+    },
+    {
+      "input": "[\"abca\",\"abccba\",\"racecar\"]",
+      "expected_output": "abccba"
+    },
+    {
+      "input": "[\"something\",\"else\",\"racecar\"]",
+      "expected_output": "racecar"
+    },
+    {
+      "input": "[\"bob\",\"alice\"]",
+      "expected_output": "bob"
+    },
+    {
+      "input": "[\"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklm\",\"nopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvw\"]",
+      "expected_output": ""
+    },
+    {
+      "input": "[\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"ababababababababababababababababababababababababababababababababababababababababababababababababababab\",\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"]",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ]
+}

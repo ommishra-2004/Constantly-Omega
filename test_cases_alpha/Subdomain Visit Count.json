@@ -1,0 +1,68 @@
+{
+  "test_cases": [
+    {
+      "input": "[\"9001 discuss.leetcode.com\"]",
+      "expected_output": "[\"9001 com\",\"9001 discuss.leetcode.com\",\"9001 leetcode.com\"]"
+    },
+    {
+      "input": "[\"50 yahoo.com\"]",
+      "expected_output": "[\"50 com\",\"50 yahoo.com\"]"
+    },
+    {
+      "input": "[\"1 a.b.c\"]",
+      "expected_output": "[\"1 a.b.c\",\"1 b.c\",\"1 c\"]"
+    },
+    {
+      "input": "[\"10000 z.y.x\"]",
+      "expected_output": "[\"10000 x\",\"10000 y.x\",\"10000 z.y.x\"]"
+    },
+    {
+      "input": "[\"1234 single.domain\"]",
+      "expected_output": "[\"1234 domain\",\"1234 single.domain\"]"
+    },
+    {
+      "input": "[\"10 abc.def.com\", \"20 xyz.uvw.org\"]",
+      "expected_output": "[\"10 abc.def.com\",\"10 com\",\"10 def.com\",\"20 org\",\"20 uvw.org\",\"20 xyz.uvw.org\"]"
+    },
+    {
+      "input": "[\"10 a.b.com\", \"20 c.d.com\"]",
+      "expected_output": "[\"10 a.b.com\",\"10 b.com\",\"20 c.d.com\",\"20 d.com\",\"30 com\"]"
+    },
+    {
+      "input": "[\"10 a.x.y\", \"20 b.x.y\"]",
+      "expected_output": "[\"10 a.x.y\",\"20 b.x.y\",\"30 x.y\",\"30 y\"]"
+    },
+    {
+      "input": "[\"10 a.b.com\", \"20 b.com\"]",
+      "expected_output": "[\"10 a.b.com\",\"30 b.com\",\"30 com\"]"
+    },
+    {
+      "input": "[\"900 google.mail.com\", \"50 yahoo.com\", \"1 intel.mail.com\", \"5 wiki.org\"]",
+      "expected_output": "[\"1 intel.mail.com\",\"5 wiki.org\",\"5 org\",\"50 yahoo.com\",\"900 google.mail.com\",\"901 mail.com\",\"951 com\"]"
+    },
+    {
+      "input": "[\"500 sports.tv.net\", \"100 news.tv.net\", \"50 tv.net\", \"10 programming.net\"]",
+      "expected_output": "[\"10 programming.net\",\"100 news.tv.net\",\"500 sports.tv.net\",\"650 tv.net\",\"660 net\"]"
+    },
+    {
+      "input": "[\"1 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.com\"]",
+      "expected_output": "[\"1 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.com\",\"1 bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.com\",\"1 com\"]"
+    },
+    {
+      "input": "[\"10000 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.org\"]",
+      "expected_output": "[\"10000 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.org\",\"10000 org\"]"
+    },
+    {
+      "input": "[\"1 a.b\"]",
+      "expected_output": "[\"1 a.b\",\"1 b\"]"
+    },
+    {
+      "input": "[\"1 x.y.z\", \"2 a.b\", \"3 c.d.e\"]",
+      "expected_output": "[\"1 x.y.z\",\"1 y.z\",\"1 z\",\"2 a.b\",\"2 b\",\"3 c.d.e\",\"3 d.e\",\"3 e\"]"
+    },
+    {
+      "input": "[\"1 a.a.a\", \"2 a.a.b\", \"3 a.b.c\", \"4 b.b.b\", \"5 b.a.a\", \"6 c.c\", \"7 d.d\", \"8 e.a.a\", \"9 f.g.h\", \"10 x.y\", \"11 y.z\"]",
+      "expected_output": "[\"1 a.a.a\",\"10 x.y\",\"10 y\",\"11 y.z\",\"11 z\",\"14 a\",\"14 a.a\",\"2 a.a.b\",\"2 a.b\",\"3 a.b.c\",\"3 b.c\",\"4 b.b\",\"4 b.b.b\",\"5 b.a.a\",\"6 b\",\"6 c.c\",\"7 d\",\"7 d.d\",\"8 e.a.a\",\"9 c\",\"9 f.g.h\",\"9 g.h\",\"9 h\"]"
+    }
+  ]
+}

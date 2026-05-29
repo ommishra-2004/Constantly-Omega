@@ -1,0 +1,180 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "b",
+      "expected_output": "1"
+    },
+    {
+      "input": "c",
+      "expected_output": "1"
+    },
+    {
+      "input": "ca",
+      "expected_output": "2"
+    },
+    {
+      "input": "ab",
+      "expected_output": "2"
+    },
+    {
+      "input": "abc",
+      "expected_output": "3"
+    },
+    {
+      "input": "bac",
+      "expected_output": "3"
+    },
+    {
+      "input": "aa",
+      "expected_output": "0"
+    },
+    {
+      "input": "aaa",
+      "expected_output": "0"
+    },
+    {
+      "input": "bb",
+      "expected_output": "0"
+    },
+    {
+      "input": "ccc",
+      "expected_output": "0"
+    },
+    {
+      "input": "abccba",
+      "expected_output": "0"
+    },
+    {
+      "input": "cabaabac",
+      "expected_output": "0"
+    },
+    {
+      "input": "aaaaa",
+      "expected_output": "0"
+    },
+    {
+      "input": "bbbb",
+      "expected_output": "0"
+    },
+    {
+      "input": "cccc",
+      "expected_output": "0"
+    },
+    {
+      "input": "aabbaa",
+      "expected_output": "0"
+    },
+    {
+      "input": "abccbba",
+      "expected_output": "1"
+    },
+    {
+      "input": "aba",
+      "expected_output": "1"
+    },
+    {
+      "input": "aca",
+      "expected_output": "1"
+    },
+    {
+      "input": "babab",
+      "expected_output": "1"
+    },
+    {
+      "input": "ababa",
+      "expected_output": "1"
+    },
+    {
+      "input": "abcba",
+      "expected_output": "1"
+    },
+    {
+      "input": "aabccabba",
+      "expected_output": "3"
+    },
+    {
+      "input": "baca",
+      "expected_output": "4"
+    },
+    {
+      "input": "bacbac",
+      "expected_output": "6"
+    },
+    {
+      "input": "acb",
+      "expected_output": "3"
+    },
+    {
+      "input": "bca",
+      "expected_output": "3"
+    },
+    {
+      "input": "abacaba",
+      "expected_output": "3"
+    },
+    {
+      "input": "abcccba",
+      "expected_output": "1"
+    },
+    {
+      "input": "cbaabc",
+      "expected_output": "0"
+    },
+    {
+      "input": "cbacba",
+      "expected_output": "6"
+    },
+    {
+      "input": "aaabcccaaa",
+      "expected_output": "4"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "0"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "a",
+      "expected_output": "0"
+    },
+    {
+      "input": "a",
+      "expected_output": "0"
+    },
+    {
+      "input": "abaaca",
+      "expected_output": "4"
+    },
+    {
+      "input": "abcaacba",
+      "expected_output": "4"
+    },
+    {
+      "input": "acbca",
+      "expected_output": "3"
+    },
+    {
+      "input": "abcccbba",
+      "expected_output": "4"
+    },
+    {
+      "input": "abacccaba",
+      "expected_output": "4"
+    }
+  ]
+}

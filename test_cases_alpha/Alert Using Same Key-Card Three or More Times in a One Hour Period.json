@@ -1,0 +1,164 @@
+{
+  "test_cases": [
+    {
+      "input": "keyName = [\"daniel\",\"daniel\",\"daniel\",\"luis\",\"luis\",\"luis\",\"luis\"], keyTime = [\"10:00\",\"10:40\",\"11:00\",\"09:00\",\"11:00\",\"13:00\",\"15:00\"]",
+      "expected_output": "[\"daniel\"]"
+    },
+    {
+      "input": "keyName = [\"alice\",\"alice\",\"alice\",\"bob\",\"bob\",\"bob\",\"bob\"], keyTime = [\"12:01\",\"12:00\",\"18:00\",\"21:00\",\"21:20\",\"21:30\",\"23:00\"]",
+      "expected_output": "[\"bob\"]"
+    },
+    {
+      "input": "keyName = [\"alice\",\"bob\"], keyTime = [\"08:00\",\"09:00\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "keyName = [\"charlie\",\"charlie\"], keyTime = [\"10:00\",\"10:30\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "keyName = [\"david\",\"david\",\"david\"], keyTime = [\"10:00\",\"11:01\",\"12:00\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "keyName = [\"eve\",\"eve\",\"eve\"], keyTime = [\"09:00\",\"09:30\",\"10:00\"]",
+      "expected_output": "[\"eve\"]"
+    },
+    {
+      "input": "keyName = [\"frank\",\"frank\",\"frank\",\"frank\"], keyTime = [\"13:00\",\"13:10\",\"13:20\",\"13:30\"]",
+      "expected_output": "[\"frank\"]"
+    },
+    {
+      "input": "keyName = [\"charlie\",\"alice\",\"bob\",\"alice\",\"charlie\",\"bob\",\"alice\",\"charlie\",\"bob\",\"eve\"], keyTime = [\"09:00\",\"10:00\",\"11:00\",\"10:20\",\"09:30\",\"11:20\",\"10:40\",\"10:00\",\"11:40\",\"12:00\"]",
+      "expected_output": "[\"alice\",\"bob\",\"charlie\"]"
+    },
+    {
+      "input": "keyName = [\"grace\",\"grace\",\"grace\"], keyTime = [\"09:30\",\"10:00\",\"10:20\"]",
+      "expected_output": "[\"grace\"]"
+    },
+    {
+      "input": "keyName = [\"heidi\",\"heidi\",\"heidi\"], keyTime = [\"09:30\",\"10:00\",\"10:31\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "keyName = [\"ivan\",\"ivan\",\"ivan\",\"ivan\",\"ivan\",\"ivan\"], keyTime = [\"08:00\",\"08:10\",\"08:20\",\"10:00\",\"10:10\",\"10:20\"]",
+      "expected_output": "[\"ivan\"]"
+    },
+    {
+      "input": "keyName = [\"josh\",\"josh\",\"josh\"], keyTime = [\"00:00\",\"00:15\",\"00:30\"]",
+      "expected_output": "[\"josh\"]"
+    },
+    {
+      "input": "keyName = [\"karen\",\"karen\",\"karen\"], keyTime = [\"23:00\",\"23:30\",\"23:59\"]",
+      "expected_output": "[\"karen\"]"
+    },
+    {
+      "input": "keyName = [\"liam\",\"liam\",\"liam\"], keyTime = [\"00:00\",\"00:01\",\"00:02\"]",
+      "expected_output": "[\"liam\"]"
+    },
+    {
+      "input": "keyName = [\"mike\",\"mike\",\"mike\",\"mike\",\"mike\",\"mike\",\"mike\",\"mike\",\"mike\",\"mike\"], keyTime = [\"01:00\",\"01:10\",\"01:20\",\"03:00\",\"03:05\",\"03:10\",\"05:00\",\"05:10\",\"05:50\",\"06:01\"]",
+      "expected_output": "[\"mike\"]"
+    },
+    {
+      "input": "keyName = [\"a\",\"a\",\"a\",\"bbbbbbbbbb\",\"bbbbbbbbbb\",\"bbbbbbbbbb\"], keyTime = [\"10:00\",\"10:10\",\"10:20\",\"11:00\",\"11:10\",\"11:20\"]",
+      "expected_output": "[\"a\",\"bbbbbbbbbb\"]"
+    },
+    {
+      "input": "keyName = [\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"h\",\"i\",\"j\"], keyTime = [\"00:00\",\"01:00\",\"02:00\",\"03:00\",\"04:00\",\"05:00\",\"06:00\",\"07:00\",\"08:00\",\"09:00\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "keyName = [\"a\",\"a\",\"a\",\"b\",\"b\",\"b\",\"c\",\"c\",\"c\",\"d\",\"d\",\"d\"], keyTime = [\"00:00\",\"00:10\",\"00:20\",\"01:00\",\"01:10\",\"01:20\",\"02:00\",\"02:10\",\"02:20\",\"03:00\",\"03:10\",\"03:20\"]",
+      "expected_output": "[\"a\",\"b\",\"c\",\"d\"]"
+    },
+    {
+      "input": "keyName = [\"nora\",\"nora\",\"nora\"], keyTime = [\"10:50\",\"11:00\",\"11:10\"]",
+      "expected_output": "[\"nora\"]"
+    },
+    {
+      "input": "keyName = [\"oliver\",\"oliver\",\"oliver\"], keyTime = [\"10:50\",\"11:00\",\"11:51\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "keyName = [\"peter\",\"peter\",\"peter\",\"peter\",\"peter\",\"peter\",\"peter\"], keyTime = [\"07:00\",\"08:00\",\"09:00\",\"10:00\",\"10:15\",\"10:30\",\"11:00\"]",
+      "expected_output": "[\"peter\"]"
+    },
+    {
+      "input": "keyName = [\"queen\",\"robert\",\"susan\"], keyTime = [\"10:00\",\"10:10\",\"10:20\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "keyName = [\"sameName\",\"sameName\"], keyTime = [\"01:00\",\"01:30\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "keyName = [\"sameName\",\"sameName\",\"sameName\"], keyTime = [\"01:00\",\"02:01\",\"03:00\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "keyName = [\"sameName\",\"sameName\",\"sameName\"], keyTime = [\"01:00\",\"01:30\",\"02:00\"]",
+      "expected_output": "[\"sameName\"]"
+    },
+    {
+      "input": "keyName = [\"zebra\",\"apple\",\"zebra\",\"banana\",\"zebra\",\"apple\"], keyTime = [\"10:00\",\"09:00\",\"10:30\",\"09:10\",\"11:00\",\"09:30\"]",
+      "expected_output": "[\"zebra\"]"
+    },
+    {
+      "input": "keyName = [\"x\",\"x\",\"x\"], keyTime = [\"12:00\",\"12:01\",\"12:02\"]",
+      "expected_output": "[\"x\"]"
+    },
+    {
+      "input": "keyName = [\"diana\",\"diana\",\"diana\",\"carl\",\"carl\",\"carl\",\"carl\",\"anna\",\"anna\",\"anna\",\"anna\",\"ben\"], keyTime = [\"08:00\",\"08:30\",\"09:00\",\"10:00\",\"10:10\",\"10:20\",\"11:00\",\"12:00\",\"12:15\",\"12:30\",\"13:00\",\"07:00\"]",
+      "expected_output": "[\"anna\",\"carl\",\"diana\"]"
+    },
+    {
+      "input": "keyName = [\"workerA\",\"workerA\"], keyTime = [\"09:00\",\"09:30\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "keyName = [\"zack\",\"zack\",\"zack\"], keyTime = [\"05:00\",\"05:30\",\"06:00\"]",
+      "expected_output": "[\"zack\"]"
+    },
+    {
+      "input": "keyName = [\"yara\",\"yara\",\"yara\"], keyTime = [\"05:59\",\"06:00\",\"06:01\"]",
+      "expected_output": "[\"yara\"]"
+    },
+    {
+      "input": "keyName = [\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"alertname\",\"alertname\",\"alertname\",\"h\",\"i\",\"j\",\"k\"], keyTime = [\"00:00\",\"01:00\",\"02:00\",\"03:00\",\"04:00\",\"05:00\",\"06:00\",\"10:00\",\"10:30\",\"11:00\",\"11:00\",\"12:00\",\"13:00\",\"14:00\"]",
+      "expected_output": "[\"alertname\"]"
+    },
+    {
+      "input": "keyName = [\"longuser\",\"longuser\",\"longuser\",\"longuser\",\"longuser\",\"longuser\",\"longuser\",\"longuser\",\"longuser\",\"longuser\"], keyTime = [\"08:00\",\"09:00\",\"10:00\",\"11:00\",\"12:00\",\"12:10\",\"12:20\",\"13:00\",\"14:00\",\"15:00\"]",
+      "expected_output": "[\"longuser\"]"
+    },
+    {
+      "input": "keyName = [\"z\",\"a\",\"b\",\"c\",\"z\",\"a\",\"z\"], keyTime = [\"10:00\",\"09:00\",\"09:00\",\"09:00\",\"10:30\",\"09:10\",\"11:00\"]",
+      "expected_output": "[\"z\"]"
+    },
+    {
+      "input": "keyName = [\"nameA\",\"nameB\",\"nameC\",\"nameD\"], keyTime = [\"01:00\",\"02:00\",\"03:00\",\"04:00\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "keyName = [\"solo\",\"solo\"], keyTime = [\"10:00\",\"10:30\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "keyName = [\"maxgap\",\"maxgap\",\"maxgap\"], keyTime = [\"10:00\",\"10:01\",\"11:00\"]",
+      "expected_output": "[\"maxgap\"]"
+    },
+    {
+      "input": "keyName = [\"mingap\",\"mingap\",\"mingap\"], keyTime = [\"10:00\",\"10:01\",\"10:02\"]",
+      "expected_output": "[\"mingap\"]"
+    },
+    {
+      "input": "keyName = [\"earlybird\",\"earlybird\",\"earlybird\"], keyTime = [\"00:00\",\"00:10\",\"00:59\"]",
+      "expected_output": "[\"earlybird\"]"
+    },
+    {
+      "input": "keyName = [\"nightowl\",\"nightowl\",\"nightowl\"], keyTime = [\"22:00\",\"22:30\",\"22:59\"]",
+      "expected_output": "[\"nightowl\"]"
+    }
+  ]
+}

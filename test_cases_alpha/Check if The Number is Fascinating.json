@@ -1,0 +1,84 @@
+{
+  "test_cases": [
+    {
+      "input": "100",
+      "expected_output": "false"
+    },
+    {
+      "input": "101",
+      "expected_output": "false"
+    },
+    {
+      "input": "111",
+      "expected_output": "false"
+    },
+    {
+      "input": "123",
+      "expected_output": "false"
+    },
+    {
+      "input": "167",
+      "expected_output": "false"
+    },
+    {
+      "input": "192",
+      "expected_output": "true"
+    },
+    {
+      "input": "198",
+      "expected_output": "false"
+    },
+    {
+      "input": "200",
+      "expected_output": "false"
+    },
+    {
+      "input": "213",
+      "expected_output": "false"
+    },
+    {
+      "input": "219",
+      "expected_output": "true"
+    },
+    {
+      "input": "273",
+      "expected_output": "true"
+    },
+    {
+      "input": "300",
+      "expected_output": "false"
+    },
+    {
+      "input": "321",
+      "expected_output": "false"
+    },
+    {
+      "input": "327",
+      "expected_output": "true"
+    },
+    {
+      "input": "333",
+      "expected_output": "false"
+    },
+    {
+      "input": "334",
+      "expected_output": "false"
+    },
+    {
+      "input": "400",
+      "expected_output": "false"
+    },
+    {
+      "input": "499",
+      "expected_output": "false"
+    },
+    {
+      "input": "500",
+      "expected_output": "false"
+    },
+    {
+      "input": "999",
+      "expected_output": "false"
+    }
+  ]
+}

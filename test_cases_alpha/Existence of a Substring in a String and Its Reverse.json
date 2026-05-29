@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": "false"
+    },
+    {
+      "input": "aa",
+      "expected_output": "true"
+    },
+    {
+      "input": "ab",
+      "expected_output": "false"
+    },
+    {
+      "input": "aaa",
+      "expected_output": "true"
+    },
+    {
+      "input": "aba",
+      "expected_output": "true"
+    },
+    {
+      "input": "abc",
+      "expected_output": "true"
+    },
+    {
+      "input": "acb",
+      "expected_output": "true"
+    },
+    {
+      "input": "leetcode",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcba",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcd",
+      "expected_output": "false"
+    },
+    {
+      "input": "programming",
+      "expected_output": "true"
+    },
+    {
+      "input": "reverse",
+      "expected_output": "true"
+    },
+    {
+      "input": "palindromic",
+      "expected_output": "true"
+    },
+    {
+      "input": "topcoderopen",
+      "expected_output": "true"
+    },
+    {
+      "input": "aabbaa",
+      "expected_output": "true"
+    },
+    {
+      "input": "abccba",
+      "expected_output": "true"
+    },
+    {
+      "input": "banana",
+      "expected_output": "true"
+    },
+    {
+      "input": "racecar",
+      "expected_output": "true"
+    },
+    {
+      "input": "google",
+      "expected_output": "true"
+    },
+    {
+      "input": "microsoft",
+      "expected_output": "false"
+    },
+    {
+      "input": "qwerty",
+      "expected_output": "false"
+    },
+    {
+      "input": "axbyc",
+      "expected_output": "true"
+    },
+    {
+      "input": "azbycxd",
+      "expected_output": "true"
+    },
+    {
+      "input": "zyxwabcdefghijklmnopqrstuv",
+      "expected_output": "false"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "false"
+    },
+    {
+      "input": "abcdefghijkllkjihgfedcba",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcdefghijkmnopqrstuvwxy",
+      "expected_output": "false"
+    },
+    {
+      "input": "zzzaaccc",
+      "expected_output": "true"
+    },
+    {
+      "input": "topcoderopencontest",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "true"
+    },
+    {
+      "input": "ababababababababababababababababababababababababababababababababababababababababababababababababababab",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcde",
+      "expected_output": "false"
+    },
+    {
+      "input": "zyxwabcdefghijklmnopqrstuzyxwabcdefghijklmnopqrstu",
+      "expected_output": "false"
+    },
+    {
+      "input": "zz",
+      "expected_output": "true"
+    },
+    {
+      "input": "za",
+      "expected_output": "false"
+    },
+    {
+      "input": "zaz",
+      "expected_output": "true"
+    },
+    {
+      "input": "xyyx",
+      "expected_output": "true"
+    },
+    {
+      "input": "abccde",
+      "expected_output": "true"
+    },
+    {
+      "input": "edcba",
+      "expected_output": "true"
+    },
+    {
+      "input": "abac",
+      "expected_output": "true"
+    },
+    {
+      "input": "cbabc",
+      "expected_output": "true"
+    },
+    {
+      "input": "hellounique",
+      "expected_output": "true"
+    },
+    {
+      "input": "distinctpairs",
+      "expected_output": "false"
+    },
+    {
+      "input": "aaaaab",
+      "expected_output": "true"
+    },
+    {
+      "input": "baaaaa",
+      "expected_output": "true"
+    },
+    {
+      "input": "top",
+      "expected_output": "true"
+    },
+    {
+      "input": "pot",
+      "expected_output": "true"
+    },
+    {
+      "input": "race",
+      "expected_output": "true"
+    },
+    {
+      "input": "ecar",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcdefg",
+      "expected_output": "false"
+    }
+  ]
+}

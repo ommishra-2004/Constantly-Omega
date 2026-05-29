@@ -1,0 +1,136 @@
+{
+  "test_cases": [
+    {
+      "input": "LeetCode@LeetCode.com",
+      "expected_output": "l*****e@leetcode.com"
+    },
+    {
+      "input": "AB@qq.com",
+      "expected_output": "a*****b@qq.com"
+    },
+    {
+      "input": "JOHNDOE@EXAMPLE.COM",
+      "expected_output": "j*****e@example.com"
+    },
+    {
+      "input": "user@domain.com",
+      "expected_output": "u*****r@domain.com"
+    },
+    {
+      "input": "AliceSmith@WebMail.Net",
+      "expected_output": "a*****h@webmail.net"
+    },
+    {
+      "input": "A@B.CD",
+      "expected_output": "a*****a@b.cd"
+    },
+    {
+      "input": "AB@C.DE",
+      "expected_output": "a*****b@c.de"
+    },
+    {
+      "input": "UAB@DEF.GH",
+      "expected_output": "u*****b@def.gh"
+    },
+    {
+      "input": "VeryLongNameUser@ShortDomain.net",
+      "expected_output": "v*****r@shortdomain.net"
+    },
+    {
+      "input": "LONGESTNAMETESTINGEXAMPLEEMAIL@SHORT.DOM",
+      "expected_output": "l*****l@short.dom"
+    },
+    {
+      "input": "FirstLast@Domain.Org",
+      "expected_output": "f*****t@domain.org"
+    },
+    {
+      "input": "Test@T.st",
+      "expected_output": "t*****t@t.st"
+    },
+    {
+      "input": "singleletter@a.b",
+      "expected_output": "s*****r@a.b"
+    },
+    {
+      "input": "Longnameuser@Verylongdoma.in",
+      "expected_output": "l*****r@verylongdoma.in"
+    },
+    {
+      "input": "mixedCASEuser@mixedCASEdomain.com",
+      "expected_output": "m*****r@mixedcasedomain.com"
+    },
+    {
+      "input": "1234567890",
+      "expected_output": "***-***-7890"
+    },
+    {
+      "input": "+12345678901",
+      "expected_output": "+*-***-***-8901"
+    },
+    {
+      "input": "+123456789012",
+      "expected_output": "+**-***-***-9012"
+    },
+    {
+      "input": "+1234567890123",
+      "expected_output": "+***-***-***-9012"
+    },
+    {
+      "input": "1(234)567-890",
+      "expected_output": "***-***-7890"
+    },
+    {
+      "input": "+1 (234) 567-8901",
+      "expected_output": "+*-***-***-8901"
+    },
+    {
+      "input": "(123) 456-7890",
+      "expected_output": "***-***-7890"
+    },
+    {
+      "input": "+1-(234)567 8901",
+      "expected_output": "+*-***-***-8901"
+    },
+    {
+      "input": "++12-(345) 678 9012",
+      "expected_output": "+**-***-***-9012"
+    },
+    {
+      "input": "+123 (456)-789 0123",
+      "expected_output": "+***-***-***-0123"
+    },
+    {
+      "input": "1-2-3-4-5-6-7-8-9-0",
+      "expected_output": "***-***-7890"
+    },
+    {
+      "input": "+1-234-567-8901",
+      "expected_output": "+*-***-***-8901"
+    },
+    {
+      "input": "+12-345-678-9012",
+      "expected_output": "+**-***-***-9012"
+    },
+    {
+      "input": "+123-456-789-0123",
+      "expected_output": "+***-***-***-0123"
+    },
+    {
+      "input": "((123)) 456-7890",
+      "expected_output": "***-***-7890"
+    },
+    {
+      "input": "1234567890----------",
+      "expected_output": "***-***-7890"
+    },
+    {
+      "input": "+123 (456) 789-0123",
+      "expected_output": "+***-***-***-0123"
+    },
+    {
+      "input": "   +1234567890123",
+      "expected_output": "+***-***-***-9012"
+    }
+  ]
+}

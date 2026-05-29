@@ -1,0 +1,76 @@
+{
+  "test_cases": [
+    {
+      "input": "[]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[1]",
+      "expected_output": "[1]"
+    },
+    {
+      "input": "[1,2]",
+      "expected_output": "[2,1]"
+    },
+    {
+      "input": "[1,2,3]",
+      "expected_output": "[2,1,3]"
+    },
+    {
+      "input": "[1,2,3,4]",
+      "expected_output": "[2,1,4,3]"
+    },
+    {
+      "input": "[1,2,3,4,5]",
+      "expected_output": "[2,1,4,3,5]"
+    },
+    {
+      "input": "[10,20,30,40,50,60]",
+      "expected_output": "[20,10,40,30,60,50]"
+    },
+    {
+      "input": "[5,4,3,2,1]",
+      "expected_output": "[4,5,2,3,1]"
+    },
+    {
+      "input": "[1,1,1,1]",
+      "expected_output": "[1,1,1,1]"
+    },
+    {
+      "input": "[0,0]",
+      "expected_output": "[0,0]"
+    },
+    {
+      "input": "[0,1,0,1]",
+      "expected_output": "[1,0,1,0]"
+    },
+    {
+      "input": "[100]",
+      "expected_output": "[100]"
+    },
+    {
+      "input": "[99,100]",
+      "expected_output": "[100,99]"
+    },
+    {
+      "input": "[100,99,100]",
+      "expected_output": "[99,100,100]"
+    },
+    {
+      "input": "[100,99,98,97]",
+      "expected_output": "[99,100,97,98]"
+    },
+    {
+      "input": "[1,2,3,4,5,6,7]",
+      "expected_output": "[2,1,4,3,6,5,7]"
+    },
+    {
+      "input": "[1,2,3,4,5,6,7,8]",
+      "expected_output": "[2,1,4,3,6,5,8,7]"
+    },
+    {
+      "input": "[50,50,50,50,50]",
+      "expected_output": "[50,50,50,50,50]"
+    }
+  ]
+}

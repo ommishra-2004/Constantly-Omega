@@ -1,0 +1,184 @@
+{
+  "test_cases": [
+    {
+      "input": "lEetcOde",
+      "expected_output": "lEOtcede"
+    },
+    {
+      "input": "lYmpH",
+      "expected_output": "lYmpH"
+    },
+    {
+      "input": "a",
+      "expected_output": "a"
+    },
+    {
+      "input": "b",
+      "expected_output": "b"
+    },
+    {
+      "input": "aeiou",
+      "expected_output": "aeiou"
+    },
+    {
+      "input": "uoiea",
+      "expected_output": "aeiou"
+    },
+    {
+      "input": "AEIOU",
+      "expected_output": "AEIOU"
+    },
+    {
+      "input": "UOiEa",
+      "expected_output": "EOUai"
+    },
+    {
+      "input": "rhythm",
+      "expected_output": "rhythm"
+    },
+    {
+      "input": "apple",
+      "expected_output": "apple"
+    },
+    {
+      "input": "beautiful",
+      "expected_output": "baeifutul"
+    },
+    {
+      "input": "algorithm",
+      "expected_output": "aigolrthm"
+    },
+    {
+      "input": "zyxwVutsrqpOnmlkjihgfedcbA",
+      "expected_output": "zyxwAutsrqpOVmlkjihgfedcb"
+    },
+    {
+      "input": "VowelSortTest",
+      "expected_output": "VewelSertTost"
+    },
+    {
+      "input": "bAnAnA",
+      "expected_output": "bAnAnA"
+    },
+    {
+      "input": "zzzaeeiioouuZZZ",
+      "expected_output": "zzzaeeiioouuZZZ"
+    },
+    {
+      "input": "bcdfghjklmnpqrstvwxyz",
+      "expected_output": "bcdfghjklmnpqrstvwxyz"
+    },
+    {
+      "input": "BCDFGHJKLMNPQRSTVWXYZ",
+      "expected_output": "BCDFGHJKLMNPQRSTVWXYZ"
+    },
+    {
+      "input": "aBCdefGHi",
+      "expected_output": "aBCdefGHi"
+    },
+    {
+      "input": "aEiOu",
+      "expected_output": "EOiau"
+    },
+    {
+      "input": "OpenAI",
+      "expected_output": "ApInOe"
+    },
+    {
+      "input": "Rythm",
+      "expected_output": "Rythm"
+    },
+    {
+      "input": "aeiouAEIOU",
+      "expected_output": "AEIOUaeiou"
+    },
+    {
+      "input": "TestingVowelSortAlgorithm",
+      "expected_output": "TAsTengVeWilSirtoLgOroThm"
+    },
+    {
+      "input": "zZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZ",
+      "expected_output": "zZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZzZ"
+    },
+    {
+      "input": "aAeEiIoOuUaAeEiIoOuUaAeEiIoOuUaAeEiIoOuUaAeEiIoOuU",
+      "expected_output": "AEIOUaeiouAEIOUaeiouAEIOUaeiouAEIOUaeiouAEIOUaeiou"
+    },
+    {
+      "input": "bAEIOUaeiouC",
+      "expected_output": "bAEIOUaeiouC"
+    },
+    {
+      "input": "bUoIeAaEiOuC",
+      "expected_output": "bAEIOUaeiouC"
+    },
+    {
+      "input": "zyxwvutsrqponmlkjihgfedcba",
+      "expected_output": "zyxwvatsrqpenmlkihgfoEdcbu"
+    },
+    {
+      "input": "aAbBcCdefghijklmnopqrstuvwxyz",
+      "expected_output": "AaBbCcdefghijklmnopqrstuvwxyz"
+    },
+    {
+      "input": "rtyuioasdfghjklmnbvcxzQWERTY",
+      "expected_output": "rtyEaiosdfghjklmnbvcxzQWuRTY"
+    },
+    {
+      "input": "leetcode",
+      "expected_output": "leetcedo"
+    },
+    {
+      "input": "CoMPuTeR",
+      "expected_output": "CeMoTuR"
+    },
+    {
+      "input": "aBCDeFghIjKlmnOpQrsTuvWxyZ",
+      "expected_output": "aBCDeFghIjKlmnOpQrsTuvWxyZ"
+    },
+    {
+      "input": "zAyEzIyOzUz",
+      "expected_output": "zAyEzIyOzUz"
+    },
+    {
+      "input": "zUOzIyEzAz",
+      "expected_output": "zAzEyIzOzUz"
+    },
+    {
+      "input": "aAaAaAaAaA",
+      "expected_output": "AAAAAaaaaa"
+    },
+    {
+      "input": "zzzaAeiouAez",
+      "expected_output": "zzzAAaeeiouz"
+    },
+    {
+      "input": "aeiouAEIOUaeiouAEIOUaeiouAEIOUaeiouAEIOUaeiouAEIOU",
+      "expected_output": "AEIOUaeiouAEIOUaeiouAEIOUaeiouAEIOUaeiouAEIOUaeiou"
+    },
+    {
+      "input": "aZ",
+      "expected_output": "aZ"
+    },
+    {
+      "input": "Za",
+      "expected_output": "Za"
+    },
+    {
+      "input": "Aa",
+      "expected_output": "Aa"
+    },
+    {
+      "input": "aA",
+      "expected_output": "Aa"
+    },
+    {
+      "input": "bbbbb",
+      "expected_output": "bbbbb"
+    },
+    {
+      "input": "AAAAA",
+      "expected_output": "AAAAA"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": "a"
+    },
+    {
+      "input": "A",
+      "expected_output": "a"
+    },
+    {
+      "input": "ab",
+      "expected_output": "ab"
+    },
+    {
+      "input": "AB",
+      "expected_output": "ab"
+    },
+    {
+      "input": "abc",
+      "expected_output": "Abc"
+    },
+    {
+      "input": "ABC",
+      "expected_output": "Abc"
+    },
+    {
+      "input": "hello",
+      "expected_output": "Hello"
+    },
+    {
+      "input": "WORLD",
+      "expected_output": "World"
+    },
+    {
+      "input": "a b c",
+      "expected_output": "a b c"
+    },
+    {
+      "input": "is an or",
+      "expected_output": "is an or"
+    },
+    {
+      "input": "the dog ran",
+      "expected_output": "The Dog Ran"
+    },
+    {
+      "input": "apple banana cherry",
+      "expected_output": "Apple Banana Cherry"
+    },
+    {
+      "input": "capiTalIze tHe titLe",
+      "expected_output": "Capitalize The Title"
+    },
+    {
+      "input": "First leTTeR of EACH Word",
+      "expected_output": "First Letter of Each Word"
+    },
+    {
+      "input": "i lOve leetcode",
+      "expected_output": "i Love Leetcode"
+    },
+    {
+      "input": "a is a long word",
+      "expected_output": "a is a Long Word"
+    },
+    {
+      "input": "it is an amazing day",
+      "expected_output": "it is an Amazing Day"
+    },
+    {
+      "input": "hello my name is john doe",
+      "expected_output": "Hello my Name is John Doe"
+    },
+    {
+      "input": "to be or not to be that is the question",
+      "expected_output": "to be or Not to be That is the Question"
+    },
+    {
+      "input": "this is a simple test",
+      "expected_output": "This is a Simple Test"
+    },
+    {
+      "input": "THIS IS A SIMPLE TEST",
+      "expected_output": "This is a Simple Test"
+    },
+    {
+      "input": "tHiS Is A SiMpLe TeSt",
+      "expected_output": "This is a Simple Test"
+    },
+    {
+      "input": "a bc def ghij klmno pqrstu vwxyz abcdefgh ijklmnop qrstuvwx yzabcdefg hijklmn opqrstu vwxyzab cd ef gh ij kl mn",
+      "expected_output": "a bc Def Ghij Klmno Pqrstu Vwxyz Abcdefgh Ijklmnop Qrstuvwx Yzabcdefg Hijklmn Opqrstu Vwxyzab cd ef gh ij kl mn"
+    },
+    {
+      "input": "This Is A Sentence With Words Of All Different Lengths To Test Max String Length And Logic",
+      "expected_output": "This is a Sentence With Words of All Different Lengths to Test Max String Length And Logic"
+    },
+    {
+      "input": "the quick brown fox jumps over the lazy dog",
+      "expected_output": "The Quick Brown Fox Jumps Over the Lazy Dog"
+    }
+  ]
+}

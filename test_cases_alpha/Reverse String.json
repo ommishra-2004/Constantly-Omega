@@ -1,0 +1,104 @@
+{
+  "test_cases": [
+    {
+      "input": "hello",
+      "expected_output": "olleh"
+    },
+    {
+      "input": "Hannah",
+      "expected_output": "hannaH"
+    },
+    {
+      "input": "a",
+      "expected_output": "a"
+    },
+    {
+      "input": "ab",
+      "expected_output": "ba"
+    },
+    {
+      "input": "abc",
+      "expected_output": "cba"
+    },
+    {
+      "input": "python",
+      "expected_output": "nohtyp"
+    },
+    {
+      "input": "ECHO",
+      "expected_output": "OHCE"
+    },
+    {
+      "input": "abcdefghij",
+      "expected_output": "jihgfedcba"
+    },
+    {
+      "input": "123456789",
+      "expected_output": "987654321"
+    },
+    {
+      "input": "madam",
+      "expected_output": "madam"
+    },
+    {
+      "input": "abba",
+      "expected_output": "abba"
+    },
+    {
+      "input": "Racecar",
+      "expected_output": "racecaR"
+    },
+    {
+      "input": "!@#$%^&*",
+      "expected_output": "*&^%$#@!"
+    },
+    {
+      "input": "   ",
+      "expected_output": "   "
+    },
+    {
+      "input": "hello world",
+      "expected_output": "dlrow olleh"
+    },
+    {
+      "input": "  test  ",
+      "expected_output": "  tset  "
+    },
+    {
+      "input": "aaaaa",
+      "expected_output": "aaaaa"
+    },
+    {
+      "input": "abccba",
+      "expected_output": "abccba"
+    },
+    {
+      "input": "abbcc",
+      "expected_output": "ccbba"
+    },
+    {
+      "input": "XYZ123!?",
+      "expected_output": "?!321ZYX"
+    },
+    {
+      "input": "longestringtotestmiddle",
+      "expected_output": "elddimtsetotgnirtsegrnol"
+    },
+    {
+      "input": "ProgrammingIsFun",
+      "expected_output": "nuFsIgnimmargorP"
+    },
+    {
+      "input": "aBcDeFgHiJkL",
+      "expected_output": "LkJihGfEdCbA"
+    },
+    {
+      "input": "the quick brown fox jumps over the lazy dog",
+      "expected_output": "god yzal eht revo spmuj xof nworb kciuq eht"
+    },
+    {
+      "input": "1a2b3c4d5e6f7g8h9i0j",
+      "expected_output": "j0i9h8g7f6e5d4c3b2a1"
+    }
+  ]
+}

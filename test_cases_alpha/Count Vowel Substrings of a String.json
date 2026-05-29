@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "aeiouu",
+      "expected_output": "2"
+    },
+    {
+      "input": "unicornarihan",
+      "expected_output": "0"
+    },
+    {
+      "input": "cuaieuouac",
+      "expected_output": "7"
+    },
+    {
+      "input": "aeiou",
+      "expected_output": "1"
+    },
+    {
+      "input": "ouiae",
+      "expected_output": "1"
+    },
+    {
+      "input": "euaoi",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaaaa",
+      "expected_output": "0"
+    },
+    {
+      "input": "aeio",
+      "expected_output": "0"
+    },
+    {
+      "input": "aeioua",
+      "expected_output": "3"
+    },
+    {
+      "input": "aeiouaeiou",
+      "expected_output": "21"
+    },
+    {
+      "input": "rhythm",
+      "expected_output": "0"
+    },
+    {
+      "input": "z",
+      "expected_output": "0"
+    },
+    {
+      "input": "a",
+      "expected_output": "0"
+    },
+    {
+      "input": "aeiouz",
+      "expected_output": "1"
+    },
+    {
+      "input": "zaeiou",
+      "expected_output": "1"
+    },
+    {
+      "input": "zaeiouz",
+      "expected_output": "1"
+    },
+    {
+      "input": "aeioubcaeiou",
+      "expected_output": "2"
+    },
+    {
+      "input": "aeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiou",
+      "expected_output": "4656"
+    },
+    {
+      "input": "bbaaaeiouuaeiouuccc",
+      "expected_output": "66"
+    },
+    {
+      "input": "aoeui",
+      "expected_output": "1"
+    },
+    {
+      "input": "aeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiou",
+      "expected_output": "4186"
+    },
+    {
+      "input": "aeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeioua",
+      "expected_output": "3828"
+    },
+    {
+      "input": "aeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeio",
+      "expected_output": "3321"
+    },
+    {
+      "input": "zyxwuaeiouzyxw",
+      "expected_output": "3"
+    },
+    {
+      "input": "aeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiou",
+      "expected_output": "4186"
+    },
+    {
+      "input": "aeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiozz",
+      "expected_output": "3321"
+    },
+    {
+      "input": "bacaaeioui",
+      "expected_output": "3"
+    },
+    {
+      "input": "aaaeio",
+      "expected_output": "0"
+    },
+    {
+      "input": "aeioun",
+      "expected_output": "1"
+    },
+    {
+      "input": "naeiou",
+      "expected_output": "1"
+    },
+    {
+      "input": "naeioun",
+      "expected_output": "1"
+    },
+    {
+      "input": "longwordwithnocompletevowelsubstring",
+      "expected_output": "0"
+    },
+    {
+      "input": "aeiouuuuuuaeiouu",
+      "expected_output": "23"
+    },
+    {
+      "input": "aeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiozzzz",
+      "expected_output": "3321"
+    },
+    {
+      "input": "iueoa",
+      "expected_output": "1"
+    },
+    {
+      "input": "iueoaa",
+      "expected_output": "3"
+    },
+    {
+      "input": "iiiiiooooouuuuaaaeeee",
+      "expected_output": "0"
+    },
+    {
+      "input": "aebcdiou",
+      "expected_output": "0"
+    },
+    {
+      "input": "aaaaaeeeeeiiiiiiooooouuuuu",
+      "expected_output": "25"
+    },
+    {
+      "input": "aeioa",
+      "expected_output": "0"
+    },
+    {
+      "input": "aeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeio",
+      "expected_output": "4186"
+    },
+    {
+      "input": "aeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeioua",
+      "expected_output": "4656"
+    },
+    {
+      "input": "oeuia",
+      "expected_output": "1"
+    },
+    {
+      "input": "aeiouoeuia",
+      "expected_output": "11"
+    },
+    {
+      "input": "aeiouuuuuuioo",
+      "expected_output": "9"
+    },
+    {
+      "input": "e",
+      "expected_output": "0"
+    },
+    {
+      "input": "zazazazazazaza",
+      "expected_output": "0"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "0"
+    },
+    {
+      "input": "zzzaeiuoo",
+      "expected_output": "2"
+    },
+    {
+      "input": "aeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiouaeiou",
+      "expected_output": "4656"
+    }
+  ]
+}

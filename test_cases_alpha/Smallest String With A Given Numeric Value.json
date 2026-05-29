@@ -1,0 +1,144 @@
+{
+  "test_cases": [
+    {
+      "input": "n = 1, k = 1",
+      "expected_output": "a"
+    },
+    {
+      "input": "n = 1, k = 26",
+      "expected_output": "z"
+    },
+    {
+      "input": "n = 2, k = 2",
+      "expected_output": "aa"
+    },
+    {
+      "input": "n = 2, k = 3",
+      "expected_output": "ab"
+    },
+    {
+      "input": "n = 2, k = 27",
+      "expected_output": "az"
+    },
+    {
+      "input": "n = 2, k = 28",
+      "expected_output": "bz"
+    },
+    {
+      "input": "n = 3, k = 3",
+      "expected_output": "aaa"
+    },
+    {
+      "input": "n = 3, k = 4",
+      "expected_output": "aab"
+    },
+    {
+      "input": "n = 3, k = 27",
+      "expected_output": "aay"
+    },
+    {
+      "input": "n = 3, k = 28",
+      "expected_output": "aaz"
+    },
+    {
+      "input": "n = 3, k = 29",
+      "expected_output": "abz"
+    },
+    {
+      "input": "n = 3, k = 52",
+      "expected_output": "azz"
+    },
+    {
+      "input": "n = 3, k = 78",
+      "expected_output": "zzz"
+    },
+    {
+      "input": "n = 5, k = 5",
+      "expected_output": "aaaaa"
+    },
+    {
+      "input": "n = 5, k = 6",
+      "expected_output": "aaaab"
+    },
+    {
+      "input": "n = 5, k = 29",
+      "expected_output": "aaaay"
+    },
+    {
+      "input": "n = 5, k = 73",
+      "expected_output": "aaszz"
+    },
+    {
+      "input": "n = 5, k = 130",
+      "expected_output": "zzzzz"
+    },
+    {
+      "input": "n = 10, k = 10",
+      "expected_output": "aaaaaaaaaa"
+    },
+    {
+      "input": "n = 10, k = 11",
+      "expected_output": "aaaaaaaaab"
+    },
+    {
+      "input": "n = 10, k = 34",
+      "expected_output": "aaaaaaaaay"
+    },
+    {
+      "input": "n = 10, k = 260",
+      "expected_output": "zzzzzzzzzz"
+    },
+    {
+      "input": "n = 10, k = 259",
+      "expected_output": "yzzzzzzzzz"
+    },
+    {
+      "input": "n = 10, k = 235",
+      "expected_output": "azzzzzzzzz"
+    },
+    {
+      "input": "n = 10, k = 30",
+      "expected_output": "aaaaaaaaau"
+    },
+    {
+      "input": "n = 25, k = 25",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "input": "n = 25, k = 650",
+      "expected_output": "zzzzzzzzzzzzzzzzzzzzzzzzz"
+    },
+    {
+      "input": "n = 25, k = 649",
+      "expected_output": "yzzzzzzzzzzzzzzzzzzzzzzzzz"
+    },
+    {
+      "input": "n = 25, k = 50",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaz"
+    },
+    {
+      "input": "n = 50, k = 50",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "input": "n = 50, k = 75",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaz"
+    },
+    {
+      "input": "n = 50, k = 1300",
+      "expected_output": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz"
+    },
+    {
+      "input": "n = 50, k = 1299",
+      "expected_output": "yzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz"
+    },
+    {
+      "input": "n = 50, k = 675",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaazzzzzzzzzzzzzzzzzzzzzzzzzz"
+    },
+    {
+      "input": "n = 1000, k = 1000",
+      "expected_output": "a"
+    }
+  ]
+}

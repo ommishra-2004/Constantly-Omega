@@ -1,0 +1,228 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "b",
+      "expected_output": "2"
+    },
+    {
+      "input": "z",
+      "expected_output": "2"
+    },
+    {
+      "input": "m",
+      "expected_output": "13"
+    },
+    {
+      "input": "n",
+      "expected_output": "14"
+    },
+    {
+      "input": "abc",
+      "expected_output": "5"
+    },
+    {
+      "input": "bza",
+      "expected_output": "7"
+    },
+    {
+      "input": "zjpc",
+      "expected_output": "34"
+    },
+    {
+      "input": "aaa",
+      "expected_output": "3"
+    },
+    {
+      "input": "zzz",
+      "expected_output": "4"
+    },
+    {
+      "input": "bbb",
+      "expected_output": "4"
+    },
+    {
+      "input": "mmmmm",
+      "expected_output": "17"
+    },
+    {
+      "input": "nnnnn",
+      "expected_output": "18"
+    },
+    {
+      "input": "abcdef",
+      "expected_output": "11"
+    },
+    {
+      "input": "fedcba",
+      "expected_output": "16"
+    },
+    {
+      "input": "zyxwvu",
+      "expected_output": "12"
+    },
+    {
+      "input": "am",
+      "expected_output": "14"
+    },
+    {
+      "input": "an",
+      "expected_output": "15"
+    },
+    {
+      "input": "ma",
+      "expected_output": "27"
+    },
+    {
+      "input": "na",
+      "expected_output": "28"
+    },
+    {
+      "input": "gts",
+      "expected_output": "23"
+    },
+    {
+      "input": "tpg",
+      "expected_output": "35"
+    },
+    {
+      "input": "azaz",
+      "expected_output": "7"
+    },
+    {
+      "input": "bac",
+      "expected_output": "7"
+    },
+    {
+      "input": "xya",
+      "expected_output": "7"
+    },
+    {
+      "input": "typist",
+      "expected_output": "57"
+    },
+    {
+      "input": "azbyc",
+      "expected_output": "15"
+    },
+    {
+      "input": "axbycz",
+      "expected_output": "119"
+    },
+    {
+      "input": "aabacaba",
+      "expected_output": "11"
+    },
+    {
+      "input": "a",
+      "expected_output": "100"
+    },
+    {
+      "input": "b",
+      "expected_output": "101"
+    },
+    {
+      "input": "z",
+      "expected_output": "101"
+    },
+    {
+      "input": "ab",
+      "expected_output": "199"
+    },
+    {
+      "input": "az",
+      "expected_output": "199"
+    },
+    {
+      "input": "am",
+      "expected_output": "1288"
+    },
+    {
+      "input": "an",
+      "expected_output": "1387"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "51"
+    },
+    {
+      "input": "zyxwuvtsrqponmlkjihgfedcba",
+      "expected_output": "51"
+    },
+    {
+      "input": "madam",
+      "expected_output": "47"
+    },
+    {
+      "input": "level",
+      "expected_output": "64"
+    },
+    {
+      "input": "mmnnoo",
+      "expected_output": "20"
+    },
+    {
+      "input": "acegikmoqsuwy",
+      "expected_output": "37"
+    },
+    {
+      "input": "bdfhjlnprtvxz",
+      "expected_output": "38"
+    },
+    {
+      "input": "zy",
+      "expected_output": "4"
+    },
+    {
+      "input": "yz",
+      "expected_output": "4"
+    },
+    {
+      "input": "ay",
+      "expected_output": "4"
+    },
+    {
+      "input": "ya",
+      "expected_output": "5"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstu",
+      "expected_output": "197"
+    },
+    {
+      "input": "azzzza",
+      "expected_output": "8"
+    },
+    {
+      "input": "zaaaaz",
+      "expected_output": "9"
+    },
+    {
+      "input": "cccccc",
+      "expected_output": "7"
+    },
+    {
+      "input": "wwwwww",
+      "expected_output": "28"
+    },
+    {
+      "input": "amanca",
+      "expected_output": "65"
+    },
+    {
+      "input": "rhythm",
+      "expected_output": "55"
+    },
+    {
+      "input": "puzzle",
+      "expected_output": "59"
+    },
+    {
+      "input": "xylophone",
+      "expected_output": "89"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "[\"abcd\",\"cdab\",\"cbad\",\"xyzz\",\"zzxy\",\"zzyx\"]",
+      "expected_output": "3"
+    },
+    {
+      "input": "[\"abc\",\"acb\",\"bac\",\"bca\",\"cab\",\"cba\"]",
+      "expected_output": "3"
+    },
+    {
+      "input": "[\"a\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"ab\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"abc\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"a\",\"a\",\"a\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"abcd\",\"abcd\",\"abcd\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"a\",\"b\",\"c\"]",
+      "expected_output": "3"
+    },
+    {
+      "input": "[\"ab\",\"ac\",\"ad\"]",
+      "expected_output": "3"
+    },
+    {
+      "input": "[\"axby\",\"aybx\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"axby\",\"cxdy\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"axby\",\"aybz\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"axby\",\"cxby\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"ab\",\"ba\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"aa\",\"ab\",\"ba\",\"bb\"]",
+      "expected_output": "4"
+    },
+    {
+      "input": "[\"aaaaaaaaaaaaaaaaaaaa\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"abababababababababab\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"abababababababababab\",\"babababababababababa\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"abcdefghijklmnopqrst\",\"cdabefghijklmnopqrst\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"topcoder\",\"potcoder\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"race\",\"care\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"listen\",\"silent\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"word\",\"wrdo\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"a\",\"b\",\"a\",\"b\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"ab\",\"cd\",\"ef\",\"gh\"]",
+      "expected_output": "4"
+    },
+    {
+      "input": "[\"zzxy\",\"xyzz\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"zzyx\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"topcoder\",\"optrcode\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"aaaa\",\"bbbb\",\"cccc\"]",
+      "expected_output": "3"
+    },
+    {
+      "input": "[\"aaaa\",\"aaab\",\"abaa\",\"baaa\"]",
+      "expected_output": "3"
+    },
+    {
+      "input": "[\"g\",\"g\",\"h\",\"h\",\"i\"]",
+      "expected_output": "3"
+    },
+    {
+      "input": "[\"aabbaa\",\"bbaaaa\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"abacaba\",\"aabbaac\",\"bcaabaa\"]",
+      "expected_output": "3"
+    },
+    {
+      "input": "[\"xxzzyy\",\"xxyyzz\",\"xyzxyz\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"rkkz\",\"zkrk\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"abcde\",\"acebd\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"topcoderopen\",\"pptcodeoreno\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"abc\",\"xyz\",\"acb\"]",
+      "expected_output": "3"
+    },
+    {
+      "input": "[\"r\",\"s\",\"t\",\"u\",\"v\",\"w\",\"x\",\"y\",\"z\"]",
+      "expected_output": "9"
+    },
+    {
+      "input": "[\"abcdef\",\"fedcba\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"abcdef\",\"acebdf\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"abacaba\",\"bcaabaa\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"top\",\"pot\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"aaabbb\",\"bababa\",\"bbbaaa\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"px\",\"py\",\"qx\",\"qy\"]",
+      "expected_output": "4"
+    },
+    {
+      "input": "[\"abcdefghijkl\",\"bdfhjkacegli\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"abcdefghij\",\"bdacfhgeji\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"aaab\",\"abac\",\"baca\",\"caab\",\"aabc\"]",
+      "expected_output": "4"
+    },
+    {
+      "input": "[\"aaaaa\",\"bbbbb\",\"ccccc\",\"ddddd\",\"eeeee\",\"fffff\",\"ggggg\",\"hhhhh\",\"iiiii\",\"jjjjj\",\"kkkkk\"]",
+      "expected_output": "11"
+    },
+    {
+      "input": "[\"apple\",\"pleap\",\"apply\",\"pylea\"]",
+      "expected_output": "4"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "abc",
+      "expected_output": "3"
+    },
+    {
+      "input": "aaaaa",
+      "expected_output": "1"
+    },
+    {
+      "input": "banana",
+      "expected_output": "3"
+    },
+    {
+      "input": "abacaba",
+      "expected_output": "3"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "26"
+    },
+    {
+      "input": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+      "expected_output": "1"
+    },
+    {
+      "input": "topcoderopen",
+      "expected_output": "8"
+    },
+    {
+      "input": "mississippi",
+      "expected_output": "4"
+    },
+    {
+      "input": "bookkeeper",
+      "expected_output": "6"
+    },
+    {
+      "input": "qwertyuiopasdfghjklzxcvbnmmnbvcxzlkjhgfdsapoiuytrewq",
+      "expected_output": "26"
+    },
+    {
+      "input": "helloworld",
+      "expected_output": "8"
+    },
+    {
+      "input": "racecar",
+      "expected_output": "5"
+    },
+    {
+      "input": "level",
+      "expected_output": "3"
+    },
+    {
+      "input": "aaaaabbbbb",
+      "expected_output": "2"
+    },
+    {
+      "input": "ababaaabababaaabababaaabababaaabababaaabababaaabababaaabababaaabababaaabababaa",
+      "expected_output": "2"
+    },
+    {
+      "input": "zyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxw",
+      "expected_output": "4"
+    },
+    {
+      "input": "abcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghij",
+      "expected_output": "10"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzaabcdefghijklmnopqrstuvwxyzaabcdefghijklmnopqrstuvwxyzaabcdefghijklmnopqrstuv",
+      "expected_output": "26"
+    },
+    {
+      "input": "zzzaaaccceeefff",
+      "expected_output": "6"
+    }
+  ]
+}

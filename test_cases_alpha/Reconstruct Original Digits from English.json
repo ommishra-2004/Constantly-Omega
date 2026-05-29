@@ -1,0 +1,184 @@
+{
+  "test_cases": [
+    {
+      "input": "owoztneoer",
+      "expected_output": "012"
+    },
+    {
+      "input": "fviefuro",
+      "expected_output": "45"
+    },
+    {
+      "input": "zero",
+      "expected_output": "0"
+    },
+    {
+      "input": "one",
+      "expected_output": "1"
+    },
+    {
+      "input": "two",
+      "expected_output": "2"
+    },
+    {
+      "input": "three",
+      "expected_output": "3"
+    },
+    {
+      "input": "four",
+      "expected_output": "4"
+    },
+    {
+      "input": "five",
+      "expected_output": "5"
+    },
+    {
+      "input": "six",
+      "expected_output": "6"
+    },
+    {
+      "input": "seven",
+      "expected_output": "7"
+    },
+    {
+      "input": "eight",
+      "expected_output": "8"
+    },
+    {
+      "input": "nine",
+      "expected_output": "9"
+    },
+    {
+      "input": "zeroonetwothreefourfivesixseveneightnine",
+      "expected_output": "0123456789"
+    },
+    {
+      "input": "nineeightsevenfourtwothreeonesixfivezero",
+      "expected_output": "0123456789"
+    },
+    {
+      "input": "zerozero",
+      "expected_output": "00"
+    },
+    {
+      "input": "threethree",
+      "expected_output": "33"
+    },
+    {
+      "input": "fourfour",
+      "expected_output": "44"
+    },
+    {
+      "input": "sixsix",
+      "expected_output": "66"
+    },
+    {
+      "input": "eighteight",
+      "expected_output": "88"
+    },
+    {
+      "input": "ninenine",
+      "expected_output": "99"
+    },
+    {
+      "input": "zeroone",
+      "expected_output": "01"
+    },
+    {
+      "input": "eightthree",
+      "expected_output": "38"
+    },
+    {
+      "input": "fourfive",
+      "expected_output": "45"
+    },
+    {
+      "input": "sixseven",
+      "expected_output": "67"
+    },
+    {
+      "input": "zerotwoonefour",
+      "expected_output": "0124"
+    },
+    {
+      "input": "foursixfiveeightnine",
+      "expected_output": "45689"
+    },
+    {
+      "input": "onefivethreesevennine",
+      "expected_output": "13579"
+    },
+    {
+      "input": "zerotwofoursixeight",
+      "expected_output": "02468"
+    },
+    {
+      "input": "zerozerozerothreethree",
+      "expected_output": "00033"
+    },
+    {
+      "input": "oneoneonetwofour",
+      "expected_output": "11124"
+    },
+    {
+      "input": "fivefiveeighteightnine",
+      "expected_output": "55889"
+    },
+    {
+      "input": "twotwothreefourfour",
+      "expected_output": "22344"
+    },
+    {
+      "input": "sevensevenninenine",
+      "expected_output": "7799"
+    },
+    {
+      "input": "fourfourfoureight",
+      "expected_output": "4448"
+    },
+    {
+      "input": "zeroonefourfiveeightnine",
+      "expected_output": "014589"
+    },
+    {
+      "input": "threefourfivesixseven",
+      "expected_output": "34567"
+    },
+    {
+      "input": "zeroonetwothreefourfivesixseveneightninezeroonetwothreefourfivesixseveneightnine",
+      "expected_output": "00112233445566778899"
+    },
+    {
+      "input": "eighteighteighteighteighteighteighteighteighteighteighteighteighteighteighteighteighteighteighteight",
+      "expected_output": "88888888888888888888"
+    },
+    {
+      "input": "zerozerozerozerozerozerozerozerozerozerozerozerozerozerozerozerozerozerozerozerozerozerozerozerozero",
+      "expected_output": "0000000000000000000000000"
+    },
+    {
+      "input": "sevensevensevensevensevensevensevensevensevensevensevensevensevensevensevensevensevensevensevenseven",
+      "expected_output": "77777777777777777777"
+    },
+    {
+      "input": "threeeight",
+      "expected_output": "38"
+    },
+    {
+      "input": "fivefour",
+      "expected_output": "45"
+    },
+    {
+      "input": "sevenfive",
+      "expected_output": "57"
+    },
+    {
+      "input": "onezerotwofour",
+      "expected_output": "0124"
+    },
+    {
+      "input": "nineeightsixfive",
+      "expected_output": "5689"
+    }
+  ]
+}

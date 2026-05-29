@@ -1,0 +1,160 @@
+{
+  "test_cases": [
+    {
+      "input": "event1 = [\"09:00\",\"10:00\"], event2 = [\"11:00\",\"12:00\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "event1 = [\"11:00\",\"12:00\"], event2 = [\"09:00\",\"10:00\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "event1 = [\"09:00\",\"09:59\"], event2 = [\"10:00\",\"11:00\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "event1 = [\"10:00\",\"11:00\"], event2 = [\"09:00\",\"09:59\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "event1 = [\"01:15\",\"02:00\"], event2 = [\"02:00\",\"03:00\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"02:00\",\"03:00\"], event2 = [\"01:15\",\"02:00\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"01:00\",\"02:00\"], event2 = [\"01:20\",\"03:00\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"01:20\",\"03:00\"], event2 = [\"01:00\",\"02:00\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"01:00\",\"04:00\"], event2 = [\"02:00\",\"03:00\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"02:00\",\"03:00\"], event2 = [\"01:00\",\"04:00\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"10:00\",\"11:00\"], event2 = [\"10:00\",\"11:00\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"00:00\",\"00:30\"], event2 = [\"01:00\",\"01:30\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "event1 = [\"00:00\",\"01:00\"], event2 = [\"00:30\",\"01:30\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"22:00\",\"23:00\"], event2 = [\"23:30\",\"23:59\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "event1 = [\"22:00\",\"23:00\"], event2 = [\"22:30\",\"23:59\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"00:00\",\"23:59\"], event2 = [\"10:00\",\"11:00\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"10:00\",\"11:00\"], event2 = [\"00:00\",\"23:59\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"00:00\",\"23:59\"], event2 = [\"00:00\",\"23:59\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"10:00\",\"10:00\"], event2 = [\"09:00\",\"11:00\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"09:00\",\"11:00\"], event2 = [\"10:00\",\"10:00\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"10:00\",\"10:00\"], event2 = [\"10:00\",\"10:00\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"10:00\",\"10:00\"], event2 = [\"10:01\",\"11:00\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "event1 = [\"10:01\",\"11:00\"], event2 = [\"10:00\",\"10:00\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "event1 = [\"10:00\",\"10:00\"], event2 = [\"10:00\",\"11:00\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"11:00\",\"11:00\"], event2 = [\"10:00\",\"11:00\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"23:59\",\"23:59\"], event2 = [\"23:59\",\"23:59\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"00:00\",\"23:59\"], event2 = [\"00:00\",\"00:00\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"00:00\",\"00:00\"], event2 = [\"00:00\",\"23:59\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"00:00\",\"00:00\"], event2 = [\"23:59\",\"23:59\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "event1 = [\"09:59\",\"10:30\"], event2 = [\"09:00\",\"10:00\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"09:00\",\"10:00\"], event2 = [\"09:59\",\"10:30\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"10:01\",\"11:00\"], event2 = [\"09:00\",\"10:00\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "event1 = [\"09:00\",\"10:00\"], event2 = [\"10:01\",\"11:00\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "event1 = [\"07:30\",\"08:15\"], event2 = [\"07:00\",\"08:45\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"07:00\",\"08:45\"], event2 = [\"07:30\",\"08:15\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"13:45\",\"15:00\"], event2 = [\"14:00\",\"16:30\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"14:00\",\"16:30\"], event2 = [\"13:45\",\"15:00\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "event1 = [\"12:00\",\"12:01\"], event2 = [\"13:00\",\"18:00\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "event1 = [\"13:00\",\"18:00\"], event2 = [\"12:00\",\"12:01\"]",
+      "expected_output": "false"
+    }
+  ]
+}

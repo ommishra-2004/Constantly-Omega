@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "ab-cd",
+      "expected_output": "dc-ba"
+    },
+    {
+      "input": "a-bC-dEf-ghIj",
+      "expected_output": "j-Ih-gfE-dCba"
+    },
+    {
+      "input": "Test1ng-Leet=code-Q!",
+      "expected_output": "Qedo1ct-eeLg=ntse-T!"
+    },
+    {
+      "input": "abc",
+      "expected_output": "cba"
+    },
+    {
+      "input": "XYZ",
+      "expected_output": "ZYX"
+    },
+    {
+      "input": "aBcDeFg",
+      "expected_output": "gFeDcBa"
+    },
+    {
+      "input": "!",
+      "expected_output": "!"
+    },
+    {
+      "input": "a",
+      "expected_output": "a"
+    },
+    {
+      "input": "12345",
+      "expected_output": "12345"
+    },
+    {
+      "input": "@#$%",
+      "expected_output": "@#$%"
+    },
+    {
+      "input": "ab!cd",
+      "expected_output": "dc!ba"
+    },
+    {
+      "input": "!abcd",
+      "expected_output": "!dcba"
+    },
+    {
+      "input": "abcd!",
+      "expected_output": "dcba!"
+    },
+    {
+      "input": "ab-c-d",
+      "expected_output": "d-c-ba"
+    },
+    {
+      "input": "a-b-C-d",
+      "expected_output": "d-C-b-a"
+    },
+    {
+      "input": "Racecar",
+      "expected_output": "racecaR"
+    },
+    {
+      "input": "Madam",
+      "expected_output": "madaM"
+    },
+    {
+      "input": "A",
+      "expected_output": "A"
+    },
+    {
+      "input": "B",
+      "expected_output": "B"
+    },
+    {
+      "input": "x",
+      "expected_output": "x"
+    },
+    {
+      "input": "1",
+      "expected_output": "1"
+    },
+    {
+      "input": "&",
+      "expected_output": "&"
+    },
+    {
+      "input": "ab-c-d-e-f-g-h",
+      "expected_output": "h-g-f-e-d-c-ba"
+    },
+    {
+      "input": "zyxw.vuts@rp.qo",
+      "expected_output": "oq.pr@stu.vwxyz"
+    },
+    {
+      "input": "hello-world",
+      "expected_output": "dlrow-olleh"
+    },
+    {
+      "input": "H1el2lo3",
+      "expected_output": "o3ll2e1H"
+    },
+    {
+      "input": "A!B@C#D$E%F^G&H*I(J)K",
+      "expected_output": "K!J@I#H$G%F^E&D(C)BA"
+    },
+    {
+      "input": "!@#$%^&*()_+-=",
+      "expected_output": "!@#$%^&*()_+-="
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "zyxwuvtsrqponmlkjihgfedcba"
+    },
+    {
+      "input": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "expected_output": "ZYXWVUTSRQPONMLKJIHGFEDCBA"
+    },
+    {
+      "input": "aB-Cd_Ef~Gh|Ij",
+      "expected_output": "jI-hG_fE~dC|Ba"
+    },
+    {
+      "input": "a1b2c3d4e5f6g7h8i9j0k",
+      "expected_output": "k1j2i3h4g5f6e7d8c9b0a"
+    },
+    {
+      "input": "zyxwuvtsrqponmlkjihgfedcbaABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "expected_output": "ZYXWVUTSRQPONMLKJIHGFEDCBAabcdefghijklmnopqrstuvwxyz"
+    },
+    {
+      "input": "!@#$%^&*()abcABC12345",
+      "expected_output": "!@#$%^&*()CBAcba12345"
+    },
+    {
+      "input": "a!@#$%",
+      "expected_output": "a!@#$%"
+    },
+    {
+      "input": "!@#$a%^&",
+      "expected_output": "!@#$a%^&"
+    },
+    {
+      "input": "!@#$%^&*a",
+      "expected_output": "!@#$%^&*a"
+    },
+    {
+      "input": "abc!def",
+      "expected_output": "fed!cba"
+    },
+    {
+      "input": "abc!de",
+      "expected_output": "edc!ba"
+    },
+    {
+      "input": "AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz",
+      "expected_output": "ZzYyXxWwVvUuTtSsRrQqPpOoNnMmLlKkJjIiHhGgFfEeDdCcBbAa"
+    },
+    {
+      "input": "`~!@#$%^&*()_+-=[]{};:`,.<>?/1234567890",
+      "expected_output": "`~!@#$%^&*()_+-=[]{};:`,.<>?/1234567890"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ!@#$%^&*()_+-=[]{};:`,.<>?/1234567890abcdefghij",
+      "expected_output": "jihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBAzyxwuvtsrqponmlkjihgfedcba!@#$%^&*()_+-=[]{};:`,.<>?/1234567890zyxwuvtsrq"
+    },
+    {
+      "input": "abcdefghijklmnoPQRSTUVWXYZabcdefghijklmnoPQRSTUVWXYZ1234567890!@#$%^&*()+-=",
+      "expected_output": "ZYXWVUTSRQPONMLKJIHGFEDCBAonmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA1234567890!@#$%^&*()+-="
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+    },
+    {
+      "input": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "expected_output": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzzyxwuvtsrqponmlkjihgfedcba",
+      "expected_output": "abcdefghijklmnopqrstuvwxyzzyxwuvtsrqponmlkjihgfedcba"
+    },
+    {
+      "input": "AbCdEfGhIjKlMnOpQrStUvWxYz-ZaYxWvUtSrQpOnMlKjIhGfEdCbA",
+      "expected_output": "AcBdEfGhIjKlMnOpQrStUvWxYzA-aBcDeFgHiJkLmNoPqRsTuVwXyZ"
+    },
+    {
+      "input": "a@b#c$d%e^f&g*h(i)j",
+      "expected_output": "j@i#h$g%f^e&d*c(b)a"
+    },
+    {
+      "input": "x-y_z+X=Y-Z",
+      "expected_output": "Z-Y_X+z=y-x"
+    },
+    {
+      "input": "Q!W@E#R$T%Y^U&I*O(P)",
+      "expected_output": "P!O@I#U$Y%T^R&E*W(Q)"
+    }
+  ]
+}

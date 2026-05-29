@@ -1,0 +1,192 @@
+{
+  "test_cases": [
+    {
+      "input": "numOnes = 3, numZeros = 2, numNegOnes = 0, k = 2",
+      "expected_output": "2"
+    },
+    {
+      "input": "numOnes = 3, numZeros = 2, numNegOnes = 0, k = 4",
+      "expected_output": "3"
+    },
+    {
+      "input": "numOnes = 1, numZeros = 1, numNegOnes = 1, k = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "numOnes = 1, numZeros = 1, numNegOnes = 1, k = 2",
+      "expected_output": "1"
+    },
+    {
+      "input": "numOnes = 1, numZeros = 1, numNegOnes = 1, k = 3",
+      "expected_output": "0"
+    },
+    {
+      "input": "numOnes = 0, numZeros = 0, numNegOnes = 0, k = 0",
+      "expected_output": "0"
+    },
+    {
+      "input": "numOnes = 5, numZeros = 5, numNegOnes = 5, k = 0",
+      "expected_output": "0"
+    },
+    {
+      "input": "numOnes = 10, numZeros = 10, numNegOnes = 10, k = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "numOnes = 10, numZeros = 10, numNegOnes = 10, k = 10",
+      "expected_output": "10"
+    },
+    {
+      "input": "numOnes = 10, numZeros = 10, numNegOnes = 10, k = 11",
+      "expected_output": "10"
+    },
+    {
+      "input": "numOnes = 10, numZeros = 10, numNegOnes = 10, k = 20",
+      "expected_output": "10"
+    },
+    {
+      "input": "numOnes = 10, numZeros = 10, numNegOnes = 10, k = 21",
+      "expected_output": "9"
+    },
+    {
+      "input": "numOnes = 10, numZeros = 10, numNegOnes = 10, k = 30",
+      "expected_output": "0"
+    },
+    {
+      "input": "numOnes = 10, numZeros = 0, numNegOnes = 0, k = 5",
+      "expected_output": "5"
+    },
+    {
+      "input": "numOnes = 10, numZeros = 0, numNegOnes = 0, k = 10",
+      "expected_output": "10"
+    },
+    {
+      "input": "numOnes = 0, numZeros = 10, numNegOnes = 0, k = 5",
+      "expected_output": "0"
+    },
+    {
+      "input": "numOnes = 0, numZeros = 10, numNegOnes = 0, k = 10",
+      "expected_output": "0"
+    },
+    {
+      "input": "numOnes = 0, numZeros = 0, numNegOnes = 10, k = 5",
+      "expected_output": "-5"
+    },
+    {
+      "input": "numOnes = 0, numZeros = 0, numNegOnes = 10, k = 10",
+      "expected_output": "-10"
+    },
+    {
+      "input": "numOnes = 5, numZeros = 5, numNegOnes = 0, k = 3",
+      "expected_output": "3"
+    },
+    {
+      "input": "numOnes = 5, numZeros = 5, numNegOnes = 0, k = 7",
+      "expected_output": "5"
+    },
+    {
+      "input": "numOnes = 5, numZeros = 5, numNegOnes = 0, k = 10",
+      "expected_output": "5"
+    },
+    {
+      "input": "numOnes = 5, numZeros = 0, numNegOnes = 5, k = 3",
+      "expected_output": "3"
+    },
+    {
+      "input": "numOnes = 5, numZeros = 0, numNegOnes = 5, k = 7",
+      "expected_output": "3"
+    },
+    {
+      "input": "numOnes = 5, numZeros = 0, numNegOnes = 5, k = 10",
+      "expected_output": "0"
+    },
+    {
+      "input": "numOnes = 0, numZeros = 5, numNegOnes = 5, k = 3",
+      "expected_output": "0"
+    },
+    {
+      "input": "numOnes = 0, numZeros = 5, numNegOnes = 5, k = 7",
+      "expected_output": "-2"
+    },
+    {
+      "input": "numOnes = 0, numZeros = 5, numNegOnes = 5, k = 10",
+      "expected_output": "-5"
+    },
+    {
+      "input": "numOnes = 50, numZeros = 50, numNegOnes = 50, k = 0",
+      "expected_output": "0"
+    },
+    {
+      "input": "numOnes = 50, numZeros = 50, numNegOnes = 50, k = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "numOnes = 50, numZeros = 50, numNegOnes = 50, k = 50",
+      "expected_output": "50"
+    },
+    {
+      "input": "numOnes = 50, numZeros = 50, numNegOnes = 50, k = 51",
+      "expected_output": "50"
+    },
+    {
+      "input": "numOnes = 50, numZeros = 50, numNegOnes = 50, k = 100",
+      "expected_output": "50"
+    },
+    {
+      "input": "numOnes = 50, numZeros = 50, numNegOnes = 50, k = 101",
+      "expected_output": "49"
+    },
+    {
+      "input": "numOnes = 50, numZeros = 50, numNegOnes = 50, k = 150",
+      "expected_output": "0"
+    },
+    {
+      "input": "numOnes = 2, numZeros = 40, numNegOnes = 5, k = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "numOnes = 2, numZeros = 40, numNegOnes = 5, k = 2",
+      "expected_output": "2"
+    },
+    {
+      "input": "numOnes = 2, numZeros = 40, numNegOnes = 5, k = 42",
+      "expected_output": "2"
+    },
+    {
+      "input": "numOnes = 2, numZeros = 40, numNegOnes = 5, k = 47",
+      "expected_output": "-3"
+    },
+    {
+      "input": "numOnes = 40, numZeros = 2, numNegOnes = 5, k = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "numOnes = 40, numZeros = 2, numNegOnes = 5, k = 40",
+      "expected_output": "40"
+    },
+    {
+      "input": "numOnes = 40, numZeros = 2, numNegOnes = 5, k = 42",
+      "expected_output": "40"
+    },
+    {
+      "input": "numOnes = 40, numZeros = 2, numNegOnes = 5, k = 47",
+      "expected_output": "35"
+    },
+    {
+      "input": "numOnes = 5, numZeros = 2, numNegOnes = 40, k = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "numOnes = 5, numZeros = 2, numNegOnes = 40, k = 5",
+      "expected_output": "5"
+    },
+    {
+      "input": "numOnes = 5, numZeros = 2, numNegOnes = 40, k = 7",
+      "expected_output": "5"
+    },
+    {
+      "input": "numOnes = 5, numZeros = 2, numNegOnes = 40, k = 47",
+      "expected_output": "-35"
+    }
+  ]
+}

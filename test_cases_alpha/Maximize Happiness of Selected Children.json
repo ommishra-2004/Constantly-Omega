@@ -1,0 +1,84 @@
+{
+  "test_cases": [
+    {
+      "input": "happiness = [1,2,3], k = 2",
+      "expected_output": "4"
+    },
+    {
+      "input": "happiness = [1,1,1,1], k = 2",
+      "expected_output": "1"
+    },
+    {
+      "input": "happiness = [2,3,4,5], k = 1",
+      "expected_output": "5"
+    },
+    {
+      "input": "happiness = [10, 20, 5], k = 1",
+      "expected_output": "20"
+    },
+    {
+      "input": "happiness = [5, 2, 8], k = 3",
+      "expected_output": "12"
+    },
+    {
+      "input": "happiness = [1, 2], k = 2",
+      "expected_output": "2"
+    },
+    {
+      "input": "happiness = [1,1,1], k = 3",
+      "expected_output": "1"
+    },
+    {
+      "input": "happiness = [100, 200, 300], k = 1",
+      "expected_output": "300"
+    },
+    {
+      "input": "happiness = [100, 200, 300, 400, 500], k = 3",
+      "expected_output": "1197"
+    },
+    {
+      "input": "happiness = [10, 1, 1, 1, 1], k = 5",
+      "expected_output": "10"
+    },
+    {
+      "input": "happiness = [5,4,3,2,1], k = 3",
+      "expected_output": "9"
+    },
+    {
+      "input": "happiness = [1,2,3,4,5], k = 3",
+      "expected_output": "9"
+    },
+    {
+      "input": "happiness = [7, 2, 9, 4, 1, 8], k = 4",
+      "expected_output": "22"
+    },
+    {
+      "input": "happiness = [100, 100, 100, 100, 100, 100, 100, 100, 100, 100], k = 5",
+      "expected_output": "490"
+    },
+    {
+      "input": "happiness = [5, 5, 5, 5, 5, 5, 5, 5, 5, 5], k = 10",
+      "expected_output": "15"
+    },
+    {
+      "input": "happiness = [1, 2, 3, 4, 5], k = 5",
+      "expected_output": "9"
+    },
+    {
+      "input": "happiness = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100], k = 2",
+      "expected_output": "189"
+    },
+    {
+      "input": "happiness = [1, 2, 3, 4, 5], k = 4",
+      "expected_output": "9"
+    },
+    {
+      "input": "happiness = [1, 100000, 50, 200000], k = 3",
+      "expected_output": "300047"
+    },
+    {
+      "input": "happiness = [1, 2, 3], k = 3",
+      "expected_output": "4"
+    }
+  ]
+}

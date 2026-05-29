@@ -1,0 +1,132 @@
+{
+  "test_cases": [
+    {
+      "input": "tomatoSlices = 0, cheeseSlices = 0",
+      "expected_output": "[0,0]"
+    },
+    {
+      "input": "tomatoSlices = 2, cheeseSlices = 1",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "tomatoSlices = 4, cheeseSlices = 1",
+      "expected_output": "[1,0]"
+    },
+    {
+      "input": "tomatoSlices = 6, cheeseSlices = 2",
+      "expected_output": "[1,1]"
+    },
+    {
+      "input": "tomatoSlices = 16, cheeseSlices = 7",
+      "expected_output": "[1,6]"
+    },
+    {
+      "input": "tomatoSlices = 20, cheeseSlices = 8",
+      "expected_output": "[2,6]"
+    },
+    {
+      "input": "tomatoSlices = 10, cheeseSlices = 5",
+      "expected_output": "[0,5]"
+    },
+    {
+      "input": "tomatoSlices = 20, cheeseSlices = 5",
+      "expected_output": "[5,0]"
+    },
+    {
+      "input": "tomatoSlices = 17, cheeseSlices = 4",
+      "expected_output": "[]"
+    },
+    {
+      "input": "tomatoSlices = 1, cheeseSlices = 0",
+      "expected_output": "[]"
+    },
+    {
+      "input": "tomatoSlices = 1, cheeseSlices = 1",
+      "expected_output": "[]"
+    },
+    {
+      "input": "tomatoSlices = 3, cheeseSlices = 1",
+      "expected_output": "[]"
+    },
+    {
+      "input": "tomatoSlices = 4, cheeseSlices = 17",
+      "expected_output": "[]"
+    },
+    {
+      "input": "tomatoSlices = 0, cheeseSlices = 1",
+      "expected_output": "[]"
+    },
+    {
+      "input": "tomatoSlices = 2, cheeseSlices = 2",
+      "expected_output": "[]"
+    },
+    {
+      "input": "tomatoSlices = 10, cheeseSlices = 1",
+      "expected_output": "[]"
+    },
+    {
+      "input": "tomatoSlices = 8, cheeseSlices = 1",
+      "expected_output": "[]"
+    },
+    {
+      "input": "tomatoSlices = 10000000, cheeseSlices = 2500000",
+      "expected_output": "[2500000,0]"
+    },
+    {
+      "input": "tomatoSlices = 10000000, cheeseSlices = 5000000",
+      "expected_output": "[0,5000000]"
+    },
+    {
+      "input": "tomatoSlices = 10000000, cheeseSlices = 3000000",
+      "expected_output": "[2000000,1000000]"
+    },
+    {
+      "input": "tomatoSlices = 9999998, cheeseSlices = 4999999",
+      "expected_output": "[0,4999999]"
+    },
+    {
+      "input": "tomatoSlices = 9999998, cheeseSlices = 2499999",
+      "expected_output": "[]"
+    },
+    {
+      "input": "tomatoSlices = 9999999, cheeseSlices = 1000000",
+      "expected_output": "[]"
+    },
+    {
+      "input": "tomatoSlices = 10000000, cheeseSlices = 2499999",
+      "expected_output": "[]"
+    },
+    {
+      "input": "tomatoSlices = 10000000, cheeseSlices = 5000001",
+      "expected_output": "[]"
+    },
+    {
+      "input": "tomatoSlices = 0, cheeseSlices = 10000000",
+      "expected_output": "[]"
+    },
+    {
+      "input": "tomatoSlices = 10000000, cheeseSlices = 0",
+      "expected_output": "[]"
+    },
+    {
+      "input": "tomatoSlices = 22, cheeseSlices = 9",
+      "expected_output": "[2,7]"
+    },
+    {
+      "input": "tomatoSlices = 9999998, cheeseSlices = 2500000",
+      "expected_output": "[2499999,1]"
+    },
+    {
+      "input": "tomatoSlices = 2000000, cheeseSlices = 1000000",
+      "expected_output": "[0,1000000]"
+    },
+    {
+      "input": "tomatoSlices = 4000000, cheeseSlices = 1000000",
+      "expected_output": "[1000000,0]"
+    },
+    {
+      "input": "tomatoSlices = 3000000, cheeseSlices = 1000000",
+      "expected_output": "[500000,500000]"
+    }
+  ]
+}

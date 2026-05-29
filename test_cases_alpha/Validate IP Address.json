@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "192.168.1.1",
+      "expected_output": "IPv4"
+    },
+    {
+      "input": "0.0.0.0",
+      "expected_output": "IPv4"
+    },
+    {
+      "input": "255.255.255.255",
+      "expected_output": "IPv4"
+    },
+    {
+      "input": "10.200.3.40",
+      "expected_output": "IPv4"
+    },
+    {
+      "input": "1.2.3.4",
+      "expected_output": "IPv4"
+    },
+    {
+      "input": "192.168.01.1",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "192.168.1.00",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "256.256.256.256",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "1.2.3",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "1.2.3.4.5",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "192.168.1.a",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "192.168.1.",
+      "expected_output": "Neither"
+    },
+    {
+      "input": ".192.168.1.1",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "192.168..1.1",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "192.168.300.1",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "192.168.10.1000",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "0.0.0.00",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "01.0.0.0",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "127.0.0.1x",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "1.1.1a.1",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "2001:0db8:85a3:0000:0000:8a2e:0370:7334",
+      "expected_output": "IPv6"
+    },
+    {
+      "input": "2001:db8:85a3:0:0:8A2E:0370:7334",
+      "expected_output": "IPv6"
+    },
+    {
+      "input": "0:0:0:0:0:0:0:0",
+      "expected_output": "IPv6"
+    },
+    {
+      "input": "FFFF:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF:FFFF",
+      "expected_output": "IPv6"
+    },
+    {
+      "input": "1:2:3:4:5:6:7:8",
+      "expected_output": "IPv6"
+    },
+    {
+      "input": "2001:0db8:85a3:00000:0000:8a2e:0370:7334",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "2001:0db8:85a3:00g0:0000:8a2e:0370:7334",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "2001:0db8:85a3:000:0:8a2e:0370",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "2001:0db8:85a3:0000:0000:8a2e:0370:7334:1",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "2001:0db8:85a3:000:0:8a2e:0370:",
+      "expected_output": "Neither"
+    },
+    {
+      "input": ":2001:0db8:85a3:0000:0000:8a2e:0370:7334",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "2001:0db8:85a3::0000:8a2e:0370:7334",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "2001:0db8:85a3:.:0000:8a2e:0370:7334",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "2001:0db8:85a3:Z:0000:8a2e:0370:7334",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "12345:1:1:1:1:1:1:1",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "1:1:1:1:1:1:1:G",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "2001:0db8:85a3:0000:0000:8a2e:0370:733",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "2001:0db8:85a3:0000:0000:8a2e:0370:73340",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "2001:0db8:85a3:0000:0000:8a2e:0370:7334a",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "1:2:3:4:5:6:7:",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "...",
+      "expected_output": "Neither"
+    },
+    {
+      "input": ":::",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "192.168.1:1",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "2001.0db8.85a3.0000.0000.8a2e.0370.7334",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "hello.world",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "IP.v4",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "IPv6",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "justsometext",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "12345",
+      "expected_output": "Neither"
+    }
+  ]
+}

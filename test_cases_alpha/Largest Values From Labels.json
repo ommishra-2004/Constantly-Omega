@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "values = [5, 4, 3, 2, 1], labels = [1, 1, 2, 2, 3], numWanted = 3, useLimit = 1",
+      "expected_output": "9"
+    },
+    {
+      "input": "values = [5, 4, 3, 2, 1], labels = [1, 3, 3, 3, 2], numWanted = 3, useLimit = 2",
+      "expected_output": "12"
+    },
+    {
+      "input": "values = [9, 8, 8, 7, 6], labels = [0, 0, 0, 1, 1], numWanted = 3, useLimit = 1",
+      "expected_output": "16"
+    },
+    {
+      "input": "values = [10], labels = [0], numWanted = 1, useLimit = 1",
+      "expected_output": "10"
+    },
+    {
+      "input": "values = [10, 9, 8, 7], labels = [0, 0, 0, 0], numWanted = 3, useLimit = 1",
+      "expected_output": "10"
+    },
+    {
+      "input": "values = [10, 9, 8, 7], labels = [0, 0, 0, 0], numWanted = 3, useLimit = 2",
+      "expected_output": "19"
+    },
+    {
+      "input": "values = [10, 9, 8, 7], labels = [0, 0, 0, 0], numWanted = 3, useLimit = 4",
+      "expected_output": "27"
+    },
+    {
+      "input": "values = [1, 2, 3, 4, 5], labels = [1, 1, 1, 1, 1], numWanted = 5, useLimit = 5",
+      "expected_output": "15"
+    },
+    {
+      "input": "values = [1, 2, 3, 4, 5], labels = [1, 1, 1, 1, 1], numWanted = 2, useLimit = 5",
+      "expected_output": "9"
+    },
+    {
+      "input": "values = [10, 9, 8, 7], labels = [0, 1, 2, 3], numWanted = 2, useLimit = 1",
+      "expected_output": "19"
+    },
+    {
+      "input": "values = [10, 9, 8, 7], labels = [0, 1, 2, 3], numWanted = 4, useLimit = 10",
+      "expected_output": "34"
+    },
+    {
+      "input": "values = [1, 2, 3, 4, 5], labels = [0, 1, 2, 3, 4], numWanted = 5, useLimit = 1",
+      "expected_output": "15"
+    },
+    {
+      "input": "values = [10, 1, 1], labels = [0, 0, 1], numWanted = 1, useLimit = 1",
+      "expected_output": "10"
+    },
+    {
+      "input": "values = [100, 50, 200, 10], labels = [0, 1, 0, 2], numWanted = 1, useLimit = 1",
+      "expected_output": "200"
+    },
+    {
+      "input": "values = [20, 15, 10, 5], labels = [0, 0, 1, 1], numWanted = 2, useLimit = 1",
+      "expected_output": "30"
+    },
+    {
+      "input": "values = [5, 0, 3], labels = [0, 1, 0], numWanted = 2, useLimit = 1",
+      "expected_output": "5"
+    },
+    {
+      "input": "values = [5, 10, 3, 0], labels = [0, 1, 0, 2], numWanted = 3, useLimit = 1",
+      "expected_output": "15"
+    },
+    {
+      "input": "values = [20000, 19999, 10000, 9999], labels = [0, 0, 1, 1], numWanted = 2, useLimit = 1",
+      "expected_output": "30000"
+    },
+    {
+      "input": "values = [20000, 19999, 10000, 9999], labels = [0, 0, 1, 1], numWanted = 4, useLimit = 2",
+      "expected_output": "59998"
+    },
+    {
+      "input": "values = [10, 9, 8], labels = [10000, 10001, 10002], numWanted = 2, useLimit = 1",
+      "expected_output": "19"
+    },
+    {
+      "input": "values = [10, 9, 8, 7, 6, 5], labels = [0, 0, 0, 1, 1, 1], numWanted = 3, useLimit = 1",
+      "expected_output": "17"
+    },
+    {
+      "input": "values = [10, 9, 8, 7, 6, 5], labels = [0, 0, 0, 1, 1, 1], numWanted = 3, useLimit = 2",
+      "expected_output": "26"
+    },
+    {
+      "input": "values = [10, 9, 8, 7, 6], labels = [0, 0, 1, 1, 2], numWanted = 3, useLimit = 1",
+      "expected_output": "24"
+    },
+    {
+      "input": "values = [100, 90, 80, 70, 60, 50], labels = [0, 0, 0, 1, 1, 1], numWanted = 4, useLimit = 2",
+      "expected_output": "320"
+    },
+    {
+      "input": "values = [5, 5, 5, 5], labels = [0, 0, 1, 1], numWanted = 3, useLimit = 1",
+      "expected_output": "10"
+    },
+    {
+      "input": "values = [5, 5, 5, 5], labels = [0, 0, 1, 1], numWanted = 3, useLimit = 2",
+      "expected_output": "15"
+    },
+    {
+      "input": "values = [10, 8, 6, 4, 2], labels = [1, 2, 1, 3, 2], numWanted = 5, useLimit = 2",
+      "expected_output": "30"
+    },
+    {
+      "input": "values = [10, 20, 30], labels = [0, 1, 0], numWanted = 2, useLimit = 1",
+      "expected_output": "50"
+    },
+    {
+      "input": "values = [1, 2, 3, 4, 5], labels = [0, 0, 0, 0, 0], numWanted = 5, useLimit = 1",
+      "expected_output": "5"
+    },
+    {
+      "input": "values = [100, 90, 80, 70, 60, 50, 40, 30], labels = [0, 0, 1, 1, 2, 2, 3, 3], numWanted = 5, useLimit = 2",
+      "expected_output": "400"
+    },
+    {
+      "input": "values = [100, 99, 98, 97, 96, 95, 94, 93, 92, 91, 90, 89, 88, 87, 86, 85, 84, 83, 82, 81, 80, 79, 78, 77, 76, 75, 74, 73, 72, 71, 70, 69, 68, 67, 66, 65, 64, 63, 62, 61, 60, 59, 58, 57, 56, 55, 54, 53, 52, 51, 50, 49, 48, 47, 46, 45, 44, 43, 42, 41, 40, 39, 38, 37, 36, 35, 34, 33, 32, 31, 30, 29, 28, 27, 26, 25, 24, 23, 22, 21, 20, 19, 18, 17, 16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1], labels = [0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4, 0, 1, 2, 3, 4], numWanted = 20, useLimit = 3",
+      "expected_output": "1395"
+    },
+    {
+      "input": "values = [10, 10, 10, 10, 9, 9, 9, 9, 8, 8, 8, 8], labels = [0, 1, 2, 3, 0, 1, 2, 3, 0, 1, 2, 3], numWanted = 8, useLimit = 2",
+      "expected_output": "76"
+    },
+    {
+      "input": "values = [100, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1], labels = [0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1], numWanted = 10, useLimit = 2",
+      "expected_output": "121"
+    },
+    {
+      "input": "values = [20, 19, 18, 17, 16, 15], labels = [0, 0, 1, 1, 2, 2], numWanted = 4, useLimit = 1",
+      "expected_output": "54"
+    },
+    {
+      "input": "values = [100, 10, 9, 8], labels = [0, 1, 1, 1], numWanted = 3, useLimit = 1",
+      "expected_output": "110"
+    },
+    {
+      "input": "values = [10, 20, 30, 40], labels = [0, 1, 2, 3], numWanted = 2, useLimit = 1",
+      "expected_output": "70"
+    },
+    {
+      "input": "values = [0, 0, 0], labels = [0, 1, 2], numWanted = 2, useLimit = 1",
+      "expected_output": "0"
+    },
+    {
+      "input": "values = [10, 20], labels = [0, 1], numWanted = 2, useLimit = 1",
+      "expected_output": "30"
+    },
+    {
+      "input": "values = [10, 20], labels = [0, 0], numWanted = 1, useLimit = 1",
+      "expected_output": "20"
+    },
+    {
+      "input": "values = [10, 20], labels = [0, 0], numWanted = 2, useLimit = 2",
+      "expected_output": "30"
+    },
+    {
+      "input": "values = [10, 20], labels = [0, 0], numWanted = 2, useLimit = 1",
+      "expected_output": "20"
+    },
+    {
+      "input": "values = [100, 1], labels = [0, 0], numWanted = 1, useLimit = 1",
+      "expected_output": "100"
+    },
+    {
+      "input": "values = [100, 1], labels = [0, 1], numWanted = 1, useLimit = 1",
+      "expected_output": "100"
+    },
+    {
+      "input": "values = [100, 50, 20], labels = [0, 0, 0], numWanted = 1, useLimit = 5",
+      "expected_output": "100"
+    },
+    {
+      "input": "values = [100, 50, 20, 10, 5, 1], labels = [0, 0, 1, 1, 2, 2], numWanted = 10, useLimit = 1",
+      "expected_output": "125"
+    },
+    {
+      "input": "values = [5, 5, 5, 5, 5], labels = [0, 0, 1, 1, 2], numWanted = 3, useLimit = 1",
+      "expected_output": "15"
+    },
+    {
+      "input": "values = [5, 5, 5, 5, 5], labels = [0, 0, 1, 1, 2], numWanted = 4, useLimit = 2",
+      "expected_output": "20"
+    },
+    {
+      "input": "values = [10, 9, 8, 7, 6, 5], labels = [0, 0, 1, 1, 0, 1], numWanted = 4, useLimit = 2",
+      "expected_output": "34"
+    },
+    {
+      "input": "values = [1, 2, 3, 4, 5], labels = [0, 0, 1, 1, 2], numWanted = 3, useLimit = 1",
+      "expected_output": "11"
+    },
+    {
+      "input": "values = [1, 2, 3, 4, 5], labels = [0, 0, 1, 1, 2], numWanted = 3, useLimit = 2",
+      "expected_output": "12"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "test_cases": [
+    {
+      "input": "[1]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[1, 1]",
+      "expected_output": "[1]"
+    },
+    {
+      "input": "[1, 2]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[1, 2, 1]",
+      "expected_output": "[1]"
+    },
+    {
+      "input": "[2, 3, 2]",
+      "expected_output": "[2]"
+    },
+    {
+      "input": "[1, 2, 3]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[1, 1, 2, 2]",
+      "expected_output": "[1, 2]"
+    },
+    {
+      "input": "[3, 1, 2, 3, 2, 1]",
+      "expected_output": "[1, 2, 3]"
+    },
+    {
+      "input": "[4, 3, 2, 7, 8, 2, 3, 1]",
+      "expected_output": "[2, 3]"
+    },
+    {
+      "input": "[1, 1, 2]",
+      "expected_output": "[1]"
+    },
+    {
+      "input": "[5, 1, 3, 2, 4]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[1, 1, 3, 4, 5, 3]",
+      "expected_output": "[1, 3]"
+    },
+    {
+      "input": "[1, 2, 3, 4, 4]",
+      "expected_output": "[4]"
+    },
+    {
+      "input": "[1, 1, 7, 2, 3, 4, 7]",
+      "expected_output": "[1, 7]"
+    },
+    {
+      "input": "[6, 5, 4, 3, 2, 1, 6, 5, 4, 3, 2, 1]",
+      "expected_output": "[1, 2, 3, 4, 5, 6]"
+    },
+    {
+      "input": "[1, 3, 2, 5, 4, 1, 3, 2]",
+      "expected_output": "[1, 2, 3]"
+    },
+    {
+      "input": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[10, 9, 8, 7, 6, 5, 4, 3, 2, 1]",
+      "expected_output": "[]"
+    }
+  ]
+}

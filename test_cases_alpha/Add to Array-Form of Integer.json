@@ -1,0 +1,104 @@
+{
+  "test_cases": [
+    {
+      "input": "num = [1,2,0,0], k = 34",
+      "expected_output": "[1,2,3,4]"
+    },
+    {
+      "input": "num = [2,7,4], k = 181",
+      "expected_output": "[4,5,5]"
+    },
+    {
+      "input": "num = [2,1,5], k = 806",
+      "expected_output": "[1,0,2,1]"
+    },
+    {
+      "input": "num = [0], k = 1",
+      "expected_output": "[1]"
+    },
+    {
+      "input": "num = [0], k = 9999",
+      "expected_output": "[9,9,9,9]"
+    },
+    {
+      "input": "num = [1], k = 1",
+      "expected_output": "[2]"
+    },
+    {
+      "input": "num = [9], k = 1",
+      "expected_output": "[1,0]"
+    },
+    {
+      "input": "num = [9], k = 9999",
+      "expected_output": "[1,0,0,0,8]"
+    },
+    {
+      "input": "num = [1,0], k = 1",
+      "expected_output": "[1,1]"
+    },
+    {
+      "input": "num = [9,9], k = 1",
+      "expected_output": "[1,0,0]"
+    },
+    {
+      "input": "num = [1,2,3], k = 456",
+      "expected_output": "[5,7,9]"
+    },
+    {
+      "input": "num = [1,2,3], k = 987",
+      "expected_output": "[1,1,1,0]"
+    },
+    {
+      "input": "num = [1,0,0,0], k = 10000",
+      "expected_output": "[1,1,0,0,0]"
+    },
+    {
+      "input": "num = [9,9,9,9], k = 10000",
+      "expected_output": "[1,9,9,9,9]"
+    },
+    {
+      "input": "num = [1,2,3,4,5,6,7,8,9,0,1,2,3,4,5], k = 1",
+      "expected_output": "[1,2,3,4,5,6,7,8,9,0,1,2,3,4,6]"
+    },
+    {
+      "input": "num = [1,2,3,4,5,6,7,8,9,0,1,2,3,4,9], k = 1",
+      "expected_output": "[1,2,3,4,5,6,7,8,9,0,1,2,3,5,0]"
+    },
+    {
+      "input": "num = [9,9,9,9,9,9,9,9,9,9,9,9,9,9,9], k = 1",
+      "expected_output": "[1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]"
+    },
+    {
+      "input": "num = [1,0,0,0,0,0,0,0,0,0,0,0,0,0,0], k = 9999",
+      "expected_output": "[1,0,0,0,0,0,0,0,0,0,0,9,9,9,9]"
+    },
+    {
+      "input": "num = [1,2,3,4,5], k = 12345",
+      "expected_output": "[2,4,6,9,0]"
+    },
+    {
+      "input": "num = [9,0,0,0,0], k = 9999",
+      "expected_output": "[9,9,9,9,9]"
+    },
+    {
+      "input": "num = [1,2,3,4,5], k = 87654",
+      "expected_output": "[9,9,9,9,9]"
+    },
+    {
+      "input": "num = [5,0,0], k = 500",
+      "expected_output": "[1,0,0,0]"
+    },
+    {
+      "input": "num = [1,0,0,0], k = 999",
+      "expected_output": "[1,9,9,9]"
+    },
+    {
+      "input": "num = [1,2,3,4,5,6,7,8,9,0], k = 9876",
+      "expected_output": "[1,2,3,4,5,7,7,7,6,6]"
+    },
+    {
+      "input": "num = [8,9,9], k = 101",
+      "expected_output": "[1,0,0,0]"
+    }
+  ]
+}

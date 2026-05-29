@@ -1,0 +1,160 @@
+{
+  "test_cases": [
+    {
+      "input": "A",
+      "expected_output": "1"
+    },
+    {
+      "input": "D",
+      "expected_output": "4"
+    },
+    {
+      "input": "Z",
+      "expected_output": "26"
+    },
+    {
+      "input": "AA",
+      "expected_output": "27"
+    },
+    {
+      "input": "AB",
+      "expected_output": "28"
+    },
+    {
+      "input": "AZ",
+      "expected_output": "52"
+    },
+    {
+      "input": "CC",
+      "expected_output": "81"
+    },
+    {
+      "input": "BA",
+      "expected_output": "53"
+    },
+    {
+      "input": "ZY",
+      "expected_output": "701"
+    },
+    {
+      "input": "ZZ",
+      "expected_output": "702"
+    },
+    {
+      "input": "AAA",
+      "expected_output": "703"
+    },
+    {
+      "input": "ABC",
+      "expected_output": "731"
+    },
+    {
+      "input": "AZZ",
+      "expected_output": "1378"
+    },
+    {
+      "input": "BAA",
+      "expected_output": "1379"
+    },
+    {
+      "input": "CBA",
+      "expected_output": "2081"
+    },
+    {
+      "input": "MNO",
+      "expected_output": "9167"
+    },
+    {
+      "input": "ZZZ",
+      "expected_output": "18278"
+    },
+    {
+      "input": "AAAA",
+      "expected_output": "18279"
+    },
+    {
+      "input": "ABCC",
+      "expected_output": "19009"
+    },
+    {
+      "input": "AZAZ",
+      "expected_output": "35204"
+    },
+    {
+      "input": "HJKL",
+      "expected_output": "147666"
+    },
+    {
+      "input": "WXYZ",
+      "expected_output": "421148"
+    },
+    {
+      "input": "ZZZZ",
+      "expected_output": "475254"
+    },
+    {
+      "input": "AAAAA",
+      "expected_output": "475255"
+    },
+    {
+      "input": "AZZZZ",
+      "expected_output": "932230"
+    },
+    {
+      "input": "BAAAA",
+      "expected_output": "932231"
+    },
+    {
+      "input": "FXSHR",
+      "expected_output": "3176750"
+    },
+    {
+      "input": "LMNOP",
+      "expected_output": "5722070"
+    },
+    {
+      "input": "ZZZZZ",
+      "expected_output": "12356604"
+    },
+    {
+      "input": "AAAAAA",
+      "expected_output": "12356605"
+    },
+    {
+      "input": "AABBAA",
+      "expected_output": "12377883"
+    },
+    {
+      "input": "FXSHRX",
+      "expected_output": "82595524"
+    },
+    {
+      "input": "QWERTY",
+      "expected_output": "212645441"
+    },
+    {
+      "input": "RGHJKN",
+      "expected_output": "217265268"
+    },
+    {
+      "input": "ZZZZZZ",
+      "expected_output": "321271704"
+    },
+    {
+      "input": "AAAAAAA",
+      "expected_output": "321271705"
+    },
+    {
+      "input": "BZZZZZZ",
+      "expected_output": "939333982"
+    },
+    {
+      "input": "FXSHRXV",
+      "expected_output": "2147483646"
+    },
+    {
+      "input": "FXSHRXW",
+      "expected_output": "2147483647"
+    }
+  ]
+}

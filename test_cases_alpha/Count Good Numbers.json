@@ -1,0 +1,136 @@
+{
+  "test_cases": [
+    {
+      "input": "1",
+      "expected_output": "5"
+    },
+    {
+      "input": "2",
+      "expected_output": "20"
+    },
+    {
+      "input": "3",
+      "expected_output": "100"
+    },
+    {
+      "input": "4",
+      "expected_output": "400"
+    },
+    {
+      "input": "5",
+      "expected_output": "2000"
+    },
+    {
+      "input": "50",
+      "expected_output": "564908303"
+    },
+    {
+      "input": "10",
+      "expected_output": "3200000"
+    },
+    {
+      "input": "11",
+      "expected_output": "16000000"
+    },
+    {
+      "input": "1000000000000000",
+      "expected_output": "632049818"
+    },
+    {
+      "input": "999999999999999",
+      "expected_output": "788640700"
+    },
+    {
+      "input": "999999999999998",
+      "expected_output": "316024909"
+    },
+    {
+      "input": "100",
+      "expected_output": "936610738"
+    },
+    {
+      "input": "101",
+      "expected_output": "718105740"
+    },
+    {
+      "input": "1000",
+      "expected_output": "485501817"
+    },
+    {
+      "input": "10000",
+      "expected_output": "181676602"
+    },
+    {
+      "input": "100000",
+      "expected_output": "611681329"
+    },
+    {
+      "input": "123456789",
+      "expected_output": "160351325"
+    },
+    {
+      "input": "98765432",
+      "expected_output": "865187441"
+    },
+    {
+      "input": "64",
+      "expected_output": "251658432"
+    },
+    {
+      "input": "63",
+      "expected_output": "389650422"
+    },
+    {
+      "input": "1000000",
+      "expected_output": "577232230"
+    },
+    {
+      "input": "999999",
+      "expected_output": "151121015"
+    },
+    {
+      "input": "10000000",
+      "expected_output": "782298918"
+    },
+    {
+      "input": "9999999",
+      "expected_output": "305710643"
+    },
+    {
+      "input": "100000000",
+      "expected_output": "611681329"
+    },
+    {
+      "input": "99999999",
+      "expected_output": "151121015"
+    },
+    {
+      "input": "1000000000",
+      "expected_output": "485501817"
+    },
+    {
+      "input": "999999999",
+      "expected_output": "305710643"
+    },
+    {
+      "input": "789123456789",
+      "expected_output": "93623912"
+    },
+    {
+      "input": "200000000000000",
+      "expected_output": "784347781"
+    },
+    {
+      "input": "200000000000001",
+      "expected_output": "423871212"
+    },
+    {
+      "input": "500000000000000",
+      "expected_output": "887012543"
+    },
+    {
+      "input": "500000000000001",
+      "expected_output": "406935759"
+    }
+  ]
+}

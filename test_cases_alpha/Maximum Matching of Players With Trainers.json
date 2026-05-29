@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "{\"players\": [4,7,9], \"trainers\": [8,2,5,8]}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"players\": [1,1,1], \"trainers\": [10]}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"players\": [5], \"trainers\": [5]}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"players\": [5], \"trainers\": [3]}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"players\": [1, 2], \"trainers\": [3, 4, 5]}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"players\": [10, 20, 30], \"trainers\": [10, 20, 30]}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"players\": [100, 200], \"trainers\": [1, 2]}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"players\": [50], \"trainers\": [10, 20, 30]}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"players\": [1, 5, 10], \"trainers\": [6, 8]}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"players\": [1, 2, 3, 4], \"trainers\": [10, 20]}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"players\": [5, 5, 5], \"trainers\": [4, 6, 8]}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"players\": [1, 5, 7], \"trainers\": [6, 6, 6]}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"players\": [7, 7, 7], \"trainers\": [7, 7, 7]}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"players\": [1], \"trainers\": [1]}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"players\": [1000000000], \"trainers\": [1000000000]}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"players\": [1, 1000000000], \"trainers\": [500000000, 1000000000]}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"players\": [10, 20, 30], \"trainers\": [50, 5, 15, 25]}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"players\": [30, 10, 20], \"trainers\": [5, 15, 25, 50]}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"players\": [30, 20, 10], \"trainers\": [50, 25, 15, 5]}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"players\": [10, 12, 14, 16], \"trainers\": [11, 13, 15, 17]}",
+      "expected_output": "4"
+    },
+    {
+      "input": "{\"players\": [10, 15, 20], \"trainers\": [12, 18, 19]}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"players\": [1, 2, 3], \"trainers\": [10, 11, 12]}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"players\": [10, 20, 30], \"trainers\": [5, 15, 30]}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"players\": [10, 11, 12], \"trainers\": [10, 15, 20]}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"players\": [10, 15, 20], \"trainers\": [10, 11, 12]}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"players\": [10, 20], \"trainers\": [15, 100]}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"players\": [10, 16], \"trainers\": [15, 20]}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"players\": [10, 16], \"trainers\": [12, 15]}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"players\": [1, 2, 3, 10, 20, 30], \"trainers\": [5, 10, 15, 25, 35, 40]}",
+      "expected_output": "6"
+    },
+    {
+      "input": "{\"players\": [10, 11, 12, 13, 14, 15], \"trainers\": [1, 2, 3, 4, 5, 6]}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"players\": [1, 2, 3, 4, 5, 6], \"trainers\": [10, 11, 12, 13, 14, 15]}",
+      "expected_output": "6"
+    },
+    {
+      "input": "{\"players\": [50], \"trainers\": [10, 20, 30, 40, 50, 60, 70]}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"players\": [10, 20, 30, 40, 50, 60, 70], \"trainers\": [50]}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"players\": [5,5,5,5], \"trainers\": [5,5,5,5]}",
+      "expected_output": "4"
+    },
+    {
+      "input": "{\"players\": [1,2,3,4], \"trainers\": [2,3,4,5]}",
+      "expected_output": "4"
+    },
+    {
+      "input": "{\"players\": [1,2,3,4], \"trainers\": [10,11,12,13]}",
+      "expected_output": "4"
+    },
+    {
+      "input": "{\"players\": [10,11,12,13], \"trainers\": [1,2,3,4]}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"players\": [1, 2, 3, 10, 11, 12], \"trainers\": [4, 5, 6, 7]}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"players\": [10, 20, 30, 40, 50], \"trainers\": [15, 25, 35, 45, 55, 65]}",
+      "expected_output": "5"
+    },
+    {
+      "input": "{\"players\": [5, 10, 15], \"trainers\": [6, 8, 16]}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"players\": [1, 1, 1], \"trainers\": [1, 1, 1]}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"players\": [1000000000, 1000000000], \"trainers\": [1000000000, 1000000000]}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"players\": [1, 1, 1], \"trainers\": [1000000000, 1000000000, 1000000000]}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"players\": [1000000000, 1000000000], \"trainers\": [1, 1]}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"players\": [1, 100, 1000000000], \"trainers\": [1, 500, 1000000000]}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"players\": [1, 100, 1000000000], \"trainers\": [1, 500]}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"players\": [1, 100], \"trainers\": [1, 500, 1000000000]}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"players\": [100, 200], \"trainers\": [10, 10, 10, 10, 100, 200]}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"players\": [100, 100, 100, 100, 100, 100], \"trainers\": [50, 100, 150]}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"players\": [10, 20, 30, 40], \"trainers\": [15, 25, 35, 39]}",
+      "expected_output": "3"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": "a"
+    },
+    {
+      "input": "z",
+      "expected_output": "z"
+    },
+    {
+      "input": "a0",
+      "expected_output": "aa"
+    },
+    {
+      "input": "a1",
+      "expected_output": "ab"
+    },
+    {
+      "input": "a9",
+      "expected_output": "aj"
+    },
+    {
+      "input": "y1",
+      "expected_output": "yz"
+    },
+    {
+      "input": "z0",
+      "expected_output": "zz"
+    },
+    {
+      "input": "a1c1e1",
+      "expected_output": "abcdef"
+    },
+    {
+      "input": "a1b2c3d4e",
+      "expected_output": "abbdcfdhe"
+    },
+    {
+      "input": "x1y0z0",
+      "expected_output": "xyyyzz"
+    },
+    {
+      "input": "m5z0",
+      "expected_output": "mrzz"
+    },
+    {
+      "input": "a9b8c7d6e5",
+      "expected_output": "ajbjcjdjej"
+    },
+    {
+      "input": "a0b1c2d3e4f5g6h7i8j9",
+      "expected_output": "aabccedg eifk gmho iqjs"
+    },
+    {
+      "input": "a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0a0",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "input": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+      "expected_output": "ababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab"
+    },
+    {
+      "input": "z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0z0",
+      "expected_output": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz"
+    },
+    {
+      "input": "z0y0x0w0v0u0t0s0r0q0p0o0n0m0l0k0j0i0h0g0f0e0d0c0b0a0",
+      "expected_output": "zzyyxxwwvvuuttssrrooppnnmmllkkjjiihhggffeeddccbbaa"
+    },
+    {
+      "input": "q9",
+      "expected_output": "qz"
+    },
+    {
+      "input": "b9k0p4",
+      "expected_output": "bkktpt"
+    },
+    {
+      "input": "a1b1c1d1e1f1g1h1i1j1k1l1m1n1o1p1q1r1s1t1u1v1w1x1y1z0",
+      "expected_output": "abcdefghijklmnopqrstuvwxyz"
+    }
+  ]
+}

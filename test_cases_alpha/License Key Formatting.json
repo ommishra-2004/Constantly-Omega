@@ -1,0 +1,180 @@
+{
+  "test_cases": [
+    {
+      "input": "5F3Z-2e-9-w",
+      "expected_output": "5F3Z-2E9W"
+    },
+    {
+      "input": "2-5g-3-J",
+      "expected_output": "2-5G-3J"
+    },
+    {
+      "input": "abcdefg",
+      "expected_output": "A-BC-DE-FG"
+    },
+    {
+      "input": "abcdefg",
+      "expected_output": "ABC-DEFG"
+    },
+    {
+      "input": "abcdefg",
+      "expected_output": "ABCDEFG"
+    },
+    {
+      "input": "abcdefg",
+      "expected_output": "ABCDEFG"
+    },
+    {
+      "input": "---abc-d--efg---",
+      "expected_output": "A-BCDE-FG"
+    },
+    {
+      "input": "a-b-c-d-e",
+      "expected_output": "A-B-C-D-E"
+    },
+    {
+      "input": "1-2-3-4-5",
+      "expected_output": "1-2-3-4-5"
+    },
+    {
+      "input": "Hello-World",
+      "expected_output": "HELLOWORLD"
+    },
+    {
+      "input": "-a-",
+      "expected_output": "A"
+    },
+    {
+      "input": "b",
+      "expected_output": "B"
+    },
+    {
+      "input": "ABC-DEF-GHIJKL",
+      "expected_output": "ABCD-EFGH-IJKL"
+    },
+    {
+      "input": "ABC-DEF-GHIJ",
+      "expected_output": "AB-CDEF-GHIJ"
+    },
+    {
+      "input": "AAAA-BBBB-CCCC",
+      "expected_output": "AA-AABBBBCCCC"
+    },
+    {
+      "input": "a1b-2c3-D4e5f",
+      "expected_output": "A-1B-2C-3D-4E-5F"
+    },
+    {
+      "input": "a1b-2c3-D4e5f",
+      "expected_output": "A1B2C3D4E5F"
+    },
+    {
+      "input": "0123456789ABCDE",
+      "expected_output": "0-1-2-3-4-5-6-7-8-9-A-B-C-D-E"
+    },
+    {
+      "input": "0123456789ABCDEFGHIJKLMNOP",
+      "expected_output": "0123456789ABC-DEFGHIJKLMNOP"
+    },
+    {
+      "input": "----------A----------B----------C----------",
+      "expected_output": "A-B-C"
+    },
+    {
+      "input": "----------A----------B----------C----------",
+      "expected_output": "ABC"
+    },
+    {
+      "input": "a-b-c-d",
+      "expected_output": "ABCD"
+    },
+    {
+      "input": "a-b-c",
+      "expected_output": "ABC"
+    },
+    {
+      "input": "abcd",
+      "expected_output": "ABCD"
+    },
+    {
+      "input": "a-B1-cD2-eF3-gH4",
+      "expected_output": "AB1-CD2-EF3-GH4"
+    },
+    {
+      "input": "abcde",
+      "expected_output": "ABCDE"
+    },
+    {
+      "input": "abcd",
+      "expected_output": "ABCD"
+    },
+    {
+      "input": "abcdef",
+      "expected_output": "A-BCDEF"
+    },
+    {
+      "input": "abcdefghij",
+      "expected_output": "ABCDE-FGHIJ"
+    },
+    {
+      "input": "abcdefghi",
+      "expected_output": "ABCD-EFGHI"
+    },
+    {
+      "input": "abcdefghijk",
+      "expected_output": "A-BCDEF-GHIJK"
+    },
+    {
+      "input": "a--b-c--d-e---f",
+      "expected_output": "A-BC-DE-F"
+    },
+    {
+      "input": "a--b-c--d-e---f",
+      "expected_output": "ABC-DEF"
+    },
+    {
+      "input": "x-x-x-x-x-x-x",
+      "expected_output": "X-X-X-X-X-X-X"
+    },
+    {
+      "input": "x-x-x-x-x-x-x",
+      "expected_output": "X-XX-XX-XX"
+    },
+    {
+      "input": "x-x-x-x-x-x-x",
+      "expected_output": "X-XXXXXX"
+    },
+    {
+      "input": "a1B2C3d4E5f",
+      "expected_output": "A1B-2C3D-4E5F"
+    },
+    {
+      "input": "abcdeFGHIjkl1234567890",
+      "expected_output": "AB-CDEF-GHIJ-KL12-3456-7890"
+    },
+    {
+      "input": "ab",
+      "expected_output": "AB"
+    },
+    {
+      "input": "---a---",
+      "expected_output": "A"
+    },
+    {
+      "input": "---a---",
+      "expected_output": "A"
+    },
+    {
+      "input": "A-A-A-A",
+      "expected_output": "AA-AA"
+    },
+    {
+      "input": "A-A-A-A-A",
+      "expected_output": "A-AA-AA"
+    },
+    {
+      "input": "1a2b3c",
+      "expected_output": "1A2-B3C"
+    }
+  ]
+}

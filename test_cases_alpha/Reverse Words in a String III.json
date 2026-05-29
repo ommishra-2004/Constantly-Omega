@@ -1,0 +1,188 @@
+{
+  "test_cases": [
+    {
+      "input": "Let's take LeetCode contest",
+      "expected_output": "s'teL ekat edoCteeL tsetnoc"
+    },
+    {
+      "input": "Mr Ding",
+      "expected_output": "rM gniD"
+    },
+    {
+      "input": "Hello",
+      "expected_output": "olleH"
+    },
+    {
+      "input": "a",
+      "expected_output": "a"
+    },
+    {
+      "input": "ab",
+      "expected_output": "ba"
+    },
+    {
+      "input": "abc",
+      "expected_output": "cba"
+    },
+    {
+      "input": "Hello world",
+      "expected_output": "olleH dlrow"
+    },
+    {
+      "input": "a b c",
+      "expected_output": "a b c"
+    },
+    {
+      "input": "ab cd ef",
+      "expected_output": "ba dc fe"
+    },
+    {
+      "input": "This is a test",
+      "expected_output": "sihT si a tset"
+    },
+    {
+      "input": "Python is great",
+      "expected_output": "nohtyP si taerg"
+    },
+    {
+      "input": "Programming contest is fun",
+      "expected_output": "gnimmarborP tsetnoc si nuf"
+    },
+    {
+      "input": "123 456 789",
+      "expected_output": "321 654 987"
+    },
+    {
+      "input": "Word!",
+      "expected_output": "!droW"
+    },
+    {
+      "input": "Hello,World",
+      "expected_output": "dlroW,olleH"
+    },
+    {
+      "input": "Don't stop believing",
+      "expected_output": "t'noD pots gnivileb"
+    },
+    {
+      "input": "The quick brown fox jumps over the lazy dog",
+      "expected_output": "ehT kciuq nworb xof spmuj revo eht yzal god"
+    },
+    {
+      "input": "a B c D e F",
+      "expected_output": "a B c D e F"
+    },
+    {
+      "input": "Aa Bb Cc",
+      "expected_output": "aA bB cC"
+    },
+    {
+      "input": "!@#",
+      "expected_output": "#@!"
+    },
+    {
+      "input": "a! b? c.",
+      "expected_output": "!a ?b .c"
+    },
+    {
+      "input": "racecar",
+      "expected_output": "racecar"
+    },
+    {
+      "input": "level madam",
+      "expected_output": "level madam"
+    },
+    {
+      "input": "noon",
+      "expected_output": "noon"
+    },
+    {
+      "input": "example",
+      "expected_output": "elpmaxe"
+    },
+    {
+      "input": "spaces between words",
+      "expected_output": "secaps neewteb sdrow"
+    },
+    {
+      "input": "1",
+      "expected_output": "1"
+    },
+    {
+      "input": "Hi!",
+      "expected_output": "!iH"
+    },
+    {
+      "input": "A B",
+      "expected_output": "A B"
+    },
+    {
+      "input": "a b c d e f g h i j k l m n o p q r s t u v w x y z",
+      "expected_output": "a b c d e f g h i j k l m n o p q r s t u v w x y z"
+    },
+    {
+      "input": "ABCDE FGHIJ",
+      "expected_output": "EDCBA JIHGF"
+    },
+    {
+      "input": "Test-Driven Development",
+      "expected_output": "nevirD-tseT tnemkcoleveD"
+    },
+    {
+      "input": "HTTP/1.1 200 OK",
+      "expected_output": "PTTH/1.1 002 KO"
+    },
+    {
+      "input": "User-agent: Mozilla/5.0",
+      "expected_output": "tnega-resU: allizoM/0.5"
+    },
+    {
+      "input": "The year is 2023.",
+      "expected_output": "ehT raey si .3202"
+    },
+    {
+      "input": "Python_3.9",
+      "expected_output": "9.3_nohtyP"
+    },
+    {
+      "input": "abc.def",
+      "expected_output": "cba.fed"
+    },
+    {
+      "input": "a.b.c",
+      "expected_output": "c.b.a"
+    },
+    {
+      "input": "One two three four five six seven eight nine ten",
+      "expected_output": "enO owt eerht ruof evif xis neves thgie enin net"
+    },
+    {
+      "input": "longerwordswithsomecharacters",
+      "expected_output": "sretcarahcemosthwsdrowregnol"
+    },
+    {
+      "input": "a word. with punctuation!",
+      "expected_output": "a .drow htiw !noitautcnup"
+    },
+    {
+      "input": "Hello, World!",
+      "expected_output": ",olleH !dlroW"
+    },
+    {
+      "input": "One. Two. Three.",
+      "expected_output": ".enO .owT .eerhT"
+    },
+    {
+      "input": "What's up?",
+      "expected_output": "s'tahW pu?"
+    },
+    {
+      "input": "1st 2nd 3rd",
+      "expected_output": "ts1 dn2 dr3"
+    },
+    {
+      "input": "a test with many words to fill up some space and verify if the solution handles longer inputs correctly and efficiently",
+      "expected_output": "a tset htiw ynam sdrow ot llif pu emos ecaps dna yfirev fi eht noitulos seldnah regnol stupni yltcerroc dna yltneiciffe"
+    }
+  ]
+}

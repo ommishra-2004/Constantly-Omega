@@ -1,0 +1,116 @@
+{
+  "test_cases": [
+    {
+      "input": "nums1 = [55,30,5,4,2], nums2 = [100,20,10,10,5]",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums1 = [2,2,2], nums2 = [10,10,1]",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums1 = [30,29,19,5], nums2 = [25,25,25,25,25]",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums1 = [5], nums2 = [10]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [10], nums2 = [5]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [1], nums2 = [10,5,2]",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums1 = [10], nums2 = [5,4,3]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [10,5,2], nums2 = [5]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [2,1], nums2 = [10]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [10,9,8,7,6], nums2 = [5,4,3,2,1]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [5,4,3,2,1], nums2 = [10,9,8,7,6]",
+      "expected_output": "4"
+    },
+    {
+      "input": "nums1 = [10,10,10], nums2 = [10,10,10]",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums1 = [10,5,1], nums2 = [10,5,1]",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums1 = [10,5,1], nums2 = [20,15,10]",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums1 = [55,30,5,4,2], nums2 = [100,20,10]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [55,30,5], nums2 = [100,20,10,10,5]",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums1 = [10,8,8,5], nums2 = [12,10,8,8,6]",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums1 = [10,8,8,5], nums2 = [10,8,8,5]",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums1 = [1], nums2 = [1,1,1,1,1]",
+      "expected_output": "4"
+    },
+    {
+      "input": "nums1 = [100], nums2 = [100,90,80,70,60]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [100000], nums2 = [1]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [1], nums2 = [100000]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [10,5,1], nums2 = [100,50,10,5,1]",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums1 = [10,5,1], nums2 = [1,1,1]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [1,1,1], nums2 = [10,5,1]",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums1 = [100,100,100,100,100], nums2 = [100,100,100,100,100]",
+      "expected_output": "4"
+    },
+    {
+      "input": "nums1 = [100,100,100,100,100], nums2 = [10,10,10,10,10]",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums1 = [10,9,8,7,6], nums2 = [6,5,4,3,2]",
+      "expected_output": "0"
+    }
+  ]
+}

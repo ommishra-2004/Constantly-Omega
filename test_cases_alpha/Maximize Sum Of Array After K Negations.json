@@ -1,0 +1,144 @@
+{
+  "test_cases": [
+    {
+      "input": "nums = [4,2,3], k = 1",
+      "expected_output": "5"
+    },
+    {
+      "input": "nums = [3,-1,0,2], k = 3",
+      "expected_output": "6"
+    },
+    {
+      "input": "nums = [2,-3,-1,5,-4], k = 2",
+      "expected_output": "13"
+    },
+    {
+      "input": "nums = [-1,-2,-3], k = 1",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums = [-1,-2,-3], k = 2",
+      "expected_output": "4"
+    },
+    {
+      "input": "nums = [-1,-2,-3], k = 3",
+      "expected_output": "6"
+    },
+    {
+      "input": "nums = [-1,-2,-3], k = 4",
+      "expected_output": "4"
+    },
+    {
+      "input": "nums = [-1,-2,-3], k = 5",
+      "expected_output": "6"
+    },
+    {
+      "input": "nums = [1,2,3], k = 1",
+      "expected_output": "4"
+    },
+    {
+      "input": "nums = [1,2,3], k = 2",
+      "expected_output": "6"
+    },
+    {
+      "input": "nums = [-1,0,2], k = 1",
+      "expected_output": "3"
+    },
+    {
+      "input": "nums = [-1,0,2], k = 2",
+      "expected_output": "3"
+    },
+    {
+      "input": "nums = [0], k = 1",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums = [0], k = 100",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums = [5], k = 1",
+      "expected_output": "-5"
+    },
+    {
+      "input": "nums = [-5], k = 1",
+      "expected_output": "5"
+    },
+    {
+      "input": "nums = [-5], k = 2",
+      "expected_output": "-5"
+    },
+    {
+      "input": "nums = [-5,-5,-5], k = 1",
+      "expected_output": "-5"
+    },
+    {
+      "input": "nums = [-5,-5,-5], k = 3",
+      "expected_output": "15"
+    },
+    {
+      "input": "nums = [-5,-5,-5], k = 4",
+      "expected_output": "5"
+    },
+    {
+      "input": "nums = [5,5,5], k = 1",
+      "expected_output": "5"
+    },
+    {
+      "input": "nums = [-100, 1, 2], k = 1",
+      "expected_output": "103"
+    },
+    {
+      "input": "nums = [-100, -1, 100], k = 2",
+      "expected_output": "201"
+    },
+    {
+      "input": "nums = [-100, -50, -1, 1, 50, 100], k = 3",
+      "expected_output": "302"
+    },
+    {
+      "input": "nums = [-100, -50, -1, 1, 50, 100], k = 4",
+      "expected_output": "300"
+    },
+    {
+      "input": "nums = [-100, -100, 100, 100], k = 1",
+      "expected_output": "200"
+    },
+    {
+      "input": "nums = [-100, -100, 100, 100], k = 2",
+      "expected_output": "400"
+    },
+    {
+      "input": "nums = [-100, -100, 100, 100], k = 3",
+      "expected_output": "200"
+    },
+    {
+      "input": "nums = [-1, 1], k = 1000",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums = [-1, 1], k = 1001",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums = [1, 2], k = 9999",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [1, 2], k = 10000",
+      "expected_output": "3"
+    },
+    {
+      "input": "nums = [-100, -100, -100, -100, -100], k = 1",
+      "expected_output": "-300"
+    },
+    {
+      "input": "nums = [100, 100, 100, 100, 100], k = 1",
+      "expected_output": "300"
+    },
+    {
+      "input": "nums = [100, 100, 100, 100, 100], k = 2",
+      "expected_output": "500"
+    }
+  ]
+}

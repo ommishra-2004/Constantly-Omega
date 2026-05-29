@@ -1,0 +1,176 @@
+{
+  "test_cases": [
+    {
+      "input": "aaAbcBC",
+      "expected_output": "3"
+    },
+    {
+      "input": "abc",
+      "expected_output": "0"
+    },
+    {
+      "input": "abBCab",
+      "expected_output": "1"
+    },
+    {
+      "input": "a",
+      "expected_output": "0"
+    },
+    {
+      "input": "Z",
+      "expected_output": "0"
+    },
+    {
+      "input": "ab",
+      "expected_output": "0"
+    },
+    {
+      "input": "AB",
+      "expected_output": "0"
+    },
+    {
+      "input": "aB",
+      "expected_output": "0"
+    },
+    {
+      "input": "abcdef",
+      "expected_output": "0"
+    },
+    {
+      "input": "GHIJKL",
+      "expected_output": "0"
+    },
+    {
+      "input": "aBcDeF",
+      "expected_output": "0"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "0"
+    },
+    {
+      "input": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "expected_output": "0"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzaBCDEFGHIJKLMNOPQRSTU",
+      "expected_output": "0"
+    },
+    {
+      "input": "aA",
+      "expected_output": "1"
+    },
+    {
+      "input": "xAaY",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaAAa",
+      "expected_output": "1"
+    },
+    {
+      "input": "zZzZz",
+      "expected_output": "1"
+    },
+    {
+      "input": "HelloWorld",
+      "expected_output": "1"
+    },
+    {
+      "input": "aAbB",
+      "expected_output": "2"
+    },
+    {
+      "input": "CcDdEe",
+      "expected_output": "3"
+    },
+    {
+      "input": "aAbBcCdDeEfFgGhHiIjJkKlL",
+      "expected_output": "12"
+    },
+    {
+      "input": "aAbBcCdDeEfFgGhHiIjJkKlLmMnNoOpPqQrRsStTuUvVwWxXyY",
+      "expected_output": "25"
+    },
+    {
+      "input": "AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYy",
+      "expected_output": "25"
+    },
+    {
+      "input": "aAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAaAa",
+      "expected_output": "1"
+    },
+    {
+      "input": "ProgrammingIsFun",
+      "expected_output": "2"
+    },
+    {
+      "input": "CoMPUtErSCiEnCe",
+      "expected_output": "1"
+    },
+    {
+      "input": "AZBYCXDWEVFUGTHSIRJQKPLOMNqwert",
+      "expected_output": "0"
+    },
+    {
+      "input": "mIsSiSsIpPi",
+      "expected_output": "1"
+    },
+    {
+      "input": "AllUpperCaseIsFun",
+      "expected_output": "0"
+    },
+    {
+      "input": "alllowercaseisfun",
+      "expected_output": "0"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyZ",
+      "expected_output": "0"
+    },
+    {
+      "input": "zYxWvUtSrQpOnMlKjIhGfEdCbA",
+      "expected_output": "0"
+    },
+    {
+      "input": "ABCDEabcde",
+      "expected_output": "5"
+    },
+    {
+      "input": "edcbaEDCBA",
+      "expected_output": "5"
+    },
+    {
+      "input": "aBcDeFgHiJkLmNoPqRsTuVwXyZ",
+      "expected_output": "0"
+    },
+    {
+      "input": "AAAAAAAAbbbbbbbBBBBBB",
+      "expected_output": "1"
+    },
+    {
+      "input": "aAbcdeFGHijKlmnoPQRSTuvwxyz",
+      "expected_output": "1"
+    },
+    {
+      "input": "aBcDeFgHiJkLmNoPqRsTuVwXyZaBcDeFgHiJkLmNoPqRsTu",
+      "expected_output": "0"
+    },
+    {
+      "input": "aaaaaaabbbbbbbccccccccddddddddeeeeeeee",
+      "expected_output": "0"
+    },
+    {
+      "input": "AAAAAAAAAAAAAAAAABBBBBBBBBBBBBCCCCCCCCCCC",
+      "expected_output": "0"
+    },
+    {
+      "input": "ABCcDEffGgHhiIJjKkLlmMnnOoPpQqRrSsTtUuVvWwXxYyZz",
+      "expected_output": "22"
+    },
+    {
+      "input": "AaBBCCddEEffGGhhIIJJkkLLmmNNOO",
+      "expected_output": "7"
+    }
+  ]
+}

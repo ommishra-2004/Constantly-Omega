@@ -1,0 +1,124 @@
+{
+  "test_cases": [
+    {
+      "input": "word = \"leetcodeleet\", k = 4",
+      "expected_output": "1"
+    },
+    {
+      "input": "word = \"leetcoleet\", k = 2",
+      "expected_output": "3"
+    },
+    {
+      "input": "word = \"aaaaa\", k = 1",
+      "expected_output": "0"
+    },
+    {
+      "input": "word = \"abcde\", k = 1",
+      "expected_output": "4"
+    },
+    {
+      "input": "word = \"ababa\", k = 1",
+      "expected_output": "2"
+    },
+    {
+      "input": "word = \"abcde\", k = 5",
+      "expected_output": "0"
+    },
+    {
+      "input": "word = \"aaaaaa\", k = 2",
+      "expected_output": "0"
+    },
+    {
+      "input": "word = \"abcdef\", k = 2",
+      "expected_output": "2"
+    },
+    {
+      "input": "word = \"abcabccba\", k = 3",
+      "expected_output": "1"
+    },
+    {
+      "input": "word = \"ababaabcab\", k = 2",
+      "expected_output": "2"
+    },
+    {
+      "input": "word = \"singleblock\", k = 11",
+      "expected_output": "0"
+    },
+    {
+      "input": "word = \"abccba\", k = 3",
+      "expected_output": "1"
+    },
+    {
+      "input": "word = \"abab\", k = 2",
+      "expected_output": "0"
+    },
+    {
+      "input": "word = \"xyzxyz\", k = 3",
+      "expected_output": "0"
+    },
+    {
+      "input": "word = \"abcabcabcabc\", k = 3",
+      "expected_output": "0"
+    },
+    {
+      "input": "word = \"abacabac\", k = 2",
+      "expected_output": "2"
+    },
+    {
+      "input": "word = \"topcoderopen\", k = 4",
+      "expected_output": "2"
+    },
+    {
+      "input": "word = \"abracadabra\", k = 1",
+      "expected_output": "6"
+    },
+    {
+      "input": "word = \"data_data_data_extra\", k = 5",
+      "expected_output": "1"
+    },
+    {
+      "input": "word = \"testtesttestabctest\", k = 4",
+      "expected_output": "2"
+    },
+    {
+      "input": "word = \"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz\", k = 26",
+      "expected_output": "0"
+    },
+    {
+      "input": "word = \"abcdefghijklmnopqrstuvwxyzzyxwuvtsrqponmlkjihgfedcba\", k = 26",
+      "expected_output": "1"
+    },
+    {
+      "input": "word = \"aaabbbccc\", k = 3",
+      "expected_output": "2"
+    },
+    {
+      "input": "word = \"abacaba_abacaba_abacaba_\", k = 9",
+      "expected_output": "0"
+    },
+    {
+      "input": "word = \"topcodertopcoderabcxyz\", k = 6",
+      "expected_output": "1"
+    },
+    {
+      "input": "word = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", k = 10",
+      "expected_output": "0"
+    },
+    {
+      "input": "word = \"a\" * 50000 + \"b\" * 50000, k = 1",
+      "expected_output": "50000"
+    },
+    {
+      "input": "word = \"a\" * 100000, k = 100000",
+      "expected_output": "0"
+    },
+    {
+      "input": "word = \"a\" * 33334 + \"b\" * 33333 + \"c\" * 33333, k = 1",
+      "expected_output": "66666"
+    },
+    {
+      "input": "word = (\"x\" * 10000) + (\"y\" * 10000) + (\"x\" * 10000) + (\"z\" * 10000) + (\"x\" * 10000) + (\"y\" * 10000) + (\"x\" * 10000) + (\"z\" * 10000) + (\"x\" * 10000) + (\"a\" * 10000), k = 10000",
+      "expected_output": "5"
+    }
+  ]
+}

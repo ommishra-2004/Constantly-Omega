@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "z",
+      "expected_output": "1"
+    },
+    {
+      "input": "aa",
+      "expected_output": "2"
+    },
+    {
+      "input": "bb",
+      "expected_output": "2"
+    },
+    {
+      "input": "abc",
+      "expected_output": "1"
+    },
+    {
+      "input": "xyz",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaaaa",
+      "expected_output": "5"
+    },
+    {
+      "input": "zzzzz",
+      "expected_output": "5"
+    },
+    {
+      "input": "abbcccc",
+      "expected_output": "5"
+    },
+    {
+      "input": "abcd",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaaa",
+      "expected_output": "4"
+    },
+    {
+      "input": "aaabbc",
+      "expected_output": "4"
+    },
+    {
+      "input": "aabbcc",
+      "expected_output": "4"
+    },
+    {
+      "input": "aab",
+      "expected_output": "2"
+    },
+    {
+      "input": "abb",
+      "expected_output": "2"
+    },
+    {
+      "input": "abcc",
+      "expected_output": "2"
+    },
+    {
+      "input": "aaabbbaaccc",
+      "expected_output": "8"
+    },
+    {
+      "input": "abaca",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaabaaa",
+      "expected_output": "6"
+    },
+    {
+      "input": "topcoderopen",
+      "expected_output": "1"
+    },
+    {
+      "input": "google",
+      "expected_output": "2"
+    },
+    {
+      "input": "mississippi",
+      "expected_output": "4"
+    },
+    {
+      "input": "banana",
+      "expected_output": "1"
+    },
+    {
+      "input": "challenge",
+      "expected_output": "1"
+    },
+    {
+      "input": "test",
+      "expected_output": "1"
+    },
+    {
+      "input": "testing",
+      "expected_output": "1"
+    },
+    {
+      "input": "success",
+      "expected_output": "2"
+    },
+    {
+      "input": "level",
+      "expected_output": "1"
+    },
+    {
+      "input": "bookkeeper",
+      "expected_output": "3"
+    },
+    {
+      "input": "apple",
+      "expected_output": "2"
+    },
+    {
+      "input": "programming",
+      "expected_output": "2"
+    },
+    {
+      "input": "wood",
+      "expected_output": "2"
+    },
+    {
+      "input": "committee",
+      "expected_output": "3"
+    },
+    {
+      "input": "hellooo",
+      "expected_output": "3"
+    },
+    {
+      "input": "oooooh",
+      "expected_output": "5"
+    },
+    {
+      "input": "aaabbbcccddd",
+      "expected_output": "9"
+    },
+    {
+      "input": "abcdeffghiiijjjjkkkkk",
+      "expected_output": "11"
+    },
+    {
+      "input": "zxcvbnm",
+      "expected_output": "1"
+    },
+    {
+      "input": "qwertyuiopasdfghjklzxcvbnm",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "100"
+    },
+    {
+      "input": "aabbccddeeffgghhiijjkkllmmnnooppqqrrssttuuvvwwxxyyzz",
+      "expected_output": "27"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwx",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaabbbcccdddeeefffggghhhiii",
+      "expected_output": "19"
+    },
+    {
+      "input": "ababa",
+      "expected_output": "1"
+    },
+    {
+      "input": "ababaa",
+      "expected_output": "2"
+    },
+    {
+      "input": "ababb",
+      "expected_output": "2"
+    },
+    {
+      "input": "aaabaabbbaaa",
+      "expected_output": "8"
+    },
+    {
+      "input": "aaaaabbbbbcccccccddddddddeeeeeeeee",
+      "expected_output": "31"
+    },
+    {
+      "input": "aabcdeffghii",
+      "expected_output": "5"
+    },
+    {
+      "input": "bbaaccc",
+      "expected_output": "5"
+    }
+  ]
+}

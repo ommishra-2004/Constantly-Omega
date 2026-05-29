@@ -1,0 +1,200 @@
+{
+  "test_cases": [
+    {
+      "input": "[\"lc\",\"cl\",\"gg\"]",
+      "expected_output": "6"
+    },
+    {
+      "input": "[\"ab\",\"ty\",\"yt\",\"lc\",\"cl\",\"ab\"]",
+      "expected_output": "8"
+    },
+    {
+      "input": "[\"cc\",\"ll\",\"xx\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"aa\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"ab\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[\"aa\",\"bb\",\"cc\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"aa\",\"aa\",\"bb\"]",
+      "expected_output": "6"
+    },
+    {
+      "input": "[\"aa\",\"bb\",\"cc\",\"dd\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"aa\",\"aa\",\"bb\",\"bb\"]",
+      "expected_output": "8"
+    },
+    {
+      "input": "[\"ab\",\"cd\",\"ef\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[\"ab\",\"ba\"]",
+      "expected_output": "4"
+    },
+    {
+      "input": "[\"ab\",\"ba\",\"cd\",\"dc\"]",
+      "expected_output": "8"
+    },
+    {
+      "input": "[\"ab\",\"ab\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[\"ab\",\"ba\",\"ab\",\"ba\"]",
+      "expected_output": "8"
+    },
+    {
+      "input": "[\"ab\",\"cd\",\"ab\",\"dc\"]",
+      "expected_output": "4"
+    },
+    {
+      "input": "[\"aa\",\"aa\",\"ab\",\"ba\"]",
+      "expected_output": "8"
+    },
+    {
+      "input": "[\"aa\",\"bb\",\"cc\",\"dd\",\"ef\",\"fe\",\"gh\",\"hg\"]",
+      "expected_output": "10"
+    },
+    {
+      "input": "[\"aa\",\"aa\",\"aa\",\"aa\",\"aa\"]",
+      "expected_output": "10"
+    },
+    {
+      "input": "[\"ab\",\"ba\",\"ab\",\"ba\",\"ab\",\"ba\"]",
+      "expected_output": "12"
+    },
+    {
+      "input": "[\"aa\",\"bb\",\"ab\",\"ba\"]",
+      "expected_output": "8"
+    },
+    {
+      "input": "[\"aa\",\"bb\",\"cc\",\"dd\",\"ee\",\"ff\",\"gg\",\"hh\",\"ii\",\"jj\",\"kk\",\"ll\",\"mm\",\"nn\",\"oo\",\"pp\",\"qq\",\"rr\",\"ss\",\"tt\",\"uu\",\"vv\",\"ww\",\"xx\",\"yy\",\"zz\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"aa\",\"ab\",\"ba\",\"bb\",\"bc\",\"cb\",\"cc\"]",
+      "expected_output": "12"
+    },
+    {
+      "input": "[\"zy\",\"yz\"]",
+      "expected_output": "4"
+    },
+    {
+      "input": "[\"az\",\"za\"]",
+      "expected_output": "4"
+    },
+    {
+      "input": "[\"zz\",\"zz\",\"aa\",\"bb\"]",
+      "expected_output": "8"
+    },
+    {
+      "input": "[\"zz\",\"zz\",\"aa\",\"bb\",\"cc\"]",
+      "expected_output": "8"
+    },
+    {
+      "input": "[\"zz\",\"zz\",\"aa\",\"bb\",\"cc\",\"dd\",\"ee\"]",
+      "expected_output": "8"
+    },
+    {
+      "input": "[\"ap\",\"pa\",\"pa\",\"ap\",\"qw\",\"wq\",\"zz\"]",
+      "expected_output": "14"
+    },
+    {
+      "input": "[\"ap\",\"pa\",\"pa\",\"ap\",\"qw\",\"wq\",\"zz\",\"zz\"]",
+      "expected_output": "16"
+    },
+    {
+      "input": "[\"ap\",\"pa\",\"pa\",\"ap\",\"qw\",\"wq\",\"zz\",\"zz\",\"zz\"]",
+      "expected_output": "18"
+    },
+    {
+      "input": "[\"aa\",\"ab\",\"bb\"]",
+      "expected_output": "4"
+    },
+    {
+      "input": "[\"ac\",\"ca\",\"bb\",\"bb\",\"ca\",\"ac\"]",
+      "expected_output": "12"
+    },
+    {
+      "input": "[\"ac\",\"ca\",\"bb\",\"bb\",\"ca\",\"ac\",\"dd\"]",
+      "expected_output": "14"
+    },
+    {
+      "input": "[\"ac\",\"ca\",\"bb\",\"bb\",\"ca\",\"ac\",\"dd\",\"dd\"]",
+      "expected_output": "16"
+    },
+    {
+      "input": "[\"aa\",\"bb\",\"cc\",\"dd\",\"ee\",\"ff\",\"gg\",\"hh\",\"ii\",\"jj\",\"kk\",\"ll\",\"mm\",\"nn\",\"oo\",\"pp\",\"qq\",\"rr\",\"ss\",\"tt\",\"uu\",\"vv\",\"ww\",\"xx\",\"yy\",\"zz\",\"aa\",\"aa\",\"aa\",\"aa\"]",
+      "expected_output": "10"
+    },
+    {
+      "input": "[\"ab\",\"ba\",\"cd\",\"dc\",\"ef\",\"fe\",\"gh\",\"hg\",\"ij\",\"ji\",\"kl\",\"lk\",\"mn\",\"nm\",\"op\",\"po\",\"qr\",\"rq\",\"st\",\"ts\",\"uv\",\"vu\",\"wx\",\"xw\",\"yz\",\"zy\",\"aa\",\"bb\",\"cc\",\"dd\",\"ee\",\"ff\",\"gg\",\"hh\",\"ii\",\"jj\",\"kk\",\"ll\",\"mm\",\"nn\",\"oo\",\"pp\",\"qq\",\"rr\",\"ss\",\"tt\",\"uu\",\"vv\",\"ww\",\"xx\",\"yy\",\"zz\"]",
+      "expected_output": "124"
+    },
+    {
+      "input": "[\"aa\",\"aa\",\"bb\",\"bb\",\"cc\",\"cc\",\"aa\"]",
+      "expected_output": "14"
+    },
+    {
+      "input": "[\"aa\",\"aa\",\"aa\",\"bb\",\"bb\",\"bb\",\"cc\",\"cc\",\"cc\"]",
+      "expected_output": "14"
+    },
+    {
+      "input": "[\"aa\",\"aa\",\"aa\",\"bb\",\"bb\",\"bb\",\"cc\",\"cc\",\"cc\",\"dd\"]",
+      "expected_output": "18"
+    },
+    {
+      "input": "[\"ab\",\"ab\",\"ab\",\"ba\",\"ba\",\"ba\"]",
+      "expected_output": "12"
+    },
+    {
+      "input": "[\"az\",\"za\",\"az\"]",
+      "expected_output": "4"
+    },
+    {
+      "input": "[\"zz\",\"az\",\"za\"]",
+      "expected_output": "6"
+    },
+    {
+      "input": "[\"xy\",\"yx\",\"az\",\"za\",\"qq\"]",
+      "expected_output": "10"
+    },
+    {
+      "input": "[\"gh\",\"hg\",\"gg\"]",
+      "expected_output": "6"
+    },
+    {
+      "input": "[\"aa\",\"aa\",\"bb\",\"bb\",\"cc\",\"dd\",\"ee\",\"ff\",\"gg\"]",
+      "expected_output": "18"
+    },
+    {
+      "input": "[\"aa\",\"bb\",\"cc\",\"dd\",\"ee\",\"ff\",\"gg\",\"hh\",\"ii\",\"jj\",\"kk\",\"ll\",\"mm\",\"nn\",\"oo\",\"pp\",\"qq\",\"rr\",\"ss\",\"tt\",\"uu\",\"vv\",\"ww\",\"xx\",\"yy\",\"zz\",\"ab\",\"ba\"]",
+      "expected_output": "6"
+    },
+    {
+      "input": "[\"za\",\"az\",\"ab\",\"ba\",\"zy\",\"yz\",\"zz\"]",
+      "expected_output": "14"
+    },
+    {
+      "input": "[\"qq\",\"qq\",\"ww\",\"ww\",\"ee\",\"ee\",\"rr\",\"rr\",\"tt\",\"tt\",\"yy\",\"yy\"]",
+      "expected_output": "48"
+    },
+    {
+      "input": "[\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\",\"aa\"]",
+      "expected_output": "100"
+    }
+  ]
+}

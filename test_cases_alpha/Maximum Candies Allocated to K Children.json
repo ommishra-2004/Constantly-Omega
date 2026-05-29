@@ -1,0 +1,180 @@
+{
+  "test_cases": [
+    {
+      "input": "candies=[5,8,6], k=3",
+      "expected_output": "5"
+    },
+    {
+      "input": "candies=[2,5], k=11",
+      "expected_output": "0"
+    },
+    {
+      "input": "candies=[10], k=1",
+      "expected_output": "10"
+    },
+    {
+      "input": "candies=[10], k=2",
+      "expected_output": "5"
+    },
+    {
+      "input": "candies=[10], k=10",
+      "expected_output": "1"
+    },
+    {
+      "input": "candies=[10], k=11",
+      "expected_output": "0"
+    },
+    {
+      "input": "candies=[1,1,1], k=1",
+      "expected_output": "1"
+    },
+    {
+      "input": "candies=[1,1,1], k=3",
+      "expected_output": "1"
+    },
+    {
+      "input": "candies=[1,1,1], k=4",
+      "expected_output": "0"
+    },
+    {
+      "input": "candies=[10000000,10000000], k=1",
+      "expected_output": "10000000"
+    },
+    {
+      "input": "candies=[10000000,10000000], k=2",
+      "expected_output": "10000000"
+    },
+    {
+      "input": "candies=[10000000,10000000], k=4",
+      "expected_output": "5000000"
+    },
+    {
+      "input": "candies=[10000000,10000000], k=20000000",
+      "expected_output": "1"
+    },
+    {
+      "input": "candies=[10000000,10000000], k=20000001",
+      "expected_output": "0"
+    },
+    {
+      "input": "candies=[10,20,30], k=1",
+      "expected_output": "30"
+    },
+    {
+      "input": "candies=[10,20,30], k=2",
+      "expected_output": "20"
+    },
+    {
+      "input": "candies=[10,20,30], k=3",
+      "expected_output": "15"
+    },
+    {
+      "input": "candies=[10,20,30], k=6",
+      "expected_output": "10"
+    },
+    {
+      "input": "candies=[10,20,30], k=7",
+      "expected_output": "7"
+    },
+    {
+      "input": "candies=[7,7,7], k=3",
+      "expected_output": "7"
+    },
+    {
+      "input": "candies=[14,21,28], k=3",
+      "expected_output": "14"
+    },
+    {
+      "input": "candies=[3,4,5,6], k=5",
+      "expected_output": "3"
+    },
+    {
+      "input": "candies=[3,4,5,6], k=10",
+      "expected_output": "1"
+    },
+    {
+      "input": "candies=[1,2,3], k=6",
+      "expected_output": "1"
+    },
+    {
+      "input": "candies=[1,10000000], k=2",
+      "expected_output": "5000000"
+    },
+    {
+      "input": "candies=[1,10000000], k=10000000",
+      "expected_output": "1"
+    },
+    {
+      "input": "candies=[100,100,100,100,100], k=3",
+      "expected_output": "100"
+    },
+    {
+      "input": "candies=[1000,1000,1000], k=2999",
+      "expected_output": "1"
+    },
+    {
+      "input": "candies=[10000000,10000000,10000000,10000000,10000000], k=10",
+      "expected_output": "5000000"
+    },
+    {
+      "input": "candies=[50,50,50], k=151",
+      "expected_output": "0"
+    },
+    {
+      "input": "candies=[30,20,10], k=3",
+      "expected_output": "15"
+    },
+    {
+      "input": "candies=[1000], k=1000000000000",
+      "expected_output": "0"
+    },
+    {
+      "input": "candies=[100,100,100,100], k=400",
+      "expected_output": "1"
+    },
+    {
+      "input": "candies=[1,1,1,1,1000], k=5",
+      "expected_output": "200"
+    },
+    {
+      "input": "candies=[6,6], k=4",
+      "expected_output": "3"
+    },
+    {
+      "input": "candies=[1,20,30], k=3",
+      "expected_output": "15"
+    },
+    {
+      "input": "candies=[1,1,1,1,1,1,1,1,1,100], k=100",
+      "expected_output": "1"
+    },
+    {
+      "input": "candies=[1,2,3,4,5], k=1",
+      "expected_output": "5"
+    },
+    {
+      "input": "candies=[1,2,3,4,5], k=5",
+      "expected_output": "2"
+    },
+    {
+      "input": "candies=[1], k=1",
+      "expected_output": "1"
+    },
+    {
+      "input": "candies=[10,20,30,40,50], k=10",
+      "expected_output": "12"
+    },
+    {
+      "input": "candies=[17,23], k=2",
+      "expected_output": "17"
+    },
+    {
+      "input": "candies=[4,4,4,4], k=6",
+      "expected_output": "2"
+    },
+    {
+      "input": "candies=[10000000], k=5000000",
+      "expected_output": "2"
+    }
+  ]
+}

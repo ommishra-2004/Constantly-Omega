@@ -1,0 +1,112 @@
+{
+  "test_cases": [
+    {
+      "input": "m = 3, n = 3, ops = []",
+      "expected_output": "9"
+    },
+    {
+      "input": "m = 1, n = 1, ops = []",
+      "expected_output": "1"
+    },
+    {
+      "input": "m = 1000, n = 1, ops = []",
+      "expected_output": "1000"
+    },
+    {
+      "input": "m = 1, n = 1000, ops = []",
+      "expected_output": "1000"
+    },
+    {
+      "input": "m = 40000, n = 40000, ops = []",
+      "expected_output": "1600000000"
+    },
+    {
+      "input": "m = 3, n = 3, ops = [[3,3]]",
+      "expected_output": "9"
+    },
+    {
+      "input": "m = 3, n = 3, ops = [[1,1]]",
+      "expected_output": "1"
+    },
+    {
+      "input": "m = 5, n = 7, ops = [[3,4]]",
+      "expected_output": "12"
+    },
+    {
+      "input": "m = 40000, n = 40000, ops = [[20000,20000]]",
+      "expected_output": "400000000"
+    },
+    {
+      "input": "m = 40000, n = 1, ops = [[12345,1]]",
+      "expected_output": "12345"
+    },
+    {
+      "input": "m = 1, n = 40000, ops = [[1,30000]]",
+      "expected_output": "30000"
+    },
+    {
+      "input": "m = 3, n = 3, ops = [[2,2],[3,3]]",
+      "expected_output": "4"
+    },
+    {
+      "input": "m = 3, n = 3, ops = [[2,2],[3,3],[3,3],[3,3],[2,2],[3,3],[3,3],[3,3],[2,2],[3,3],[3,3],[3,3]]",
+      "expected_output": "4"
+    },
+    {
+      "input": "m = 10, n = 10, ops = [[8,8],[5,5],[2,2]]",
+      "expected_output": "4"
+    },
+    {
+      "input": "m = 10, n = 10, ops = [[2,2],[5,5],[8,8]]",
+      "expected_output": "4"
+    },
+    {
+      "input": "m = 10, n = 10, ops = [[10,1],[1,10],[5,5]]",
+      "expected_output": "1"
+    },
+    {
+      "input": "m = 10, n = 10, ops = [[1,1],[10,10],[10,1],[1,10]]",
+      "expected_output": "1"
+    },
+    {
+      "input": "m = 5, n = 5, ops = [[3,3],[3,3],[3,3]]",
+      "expected_output": "9"
+    },
+    {
+      "input": "m = 100, n = 100, ops = [[90,90],[80,70],[70,80],[50,50]]",
+      "expected_output": "2500"
+    },
+    {
+      "input": "m = 100, n = 100, ops = [[1,100],[100,1],[50,50]]",
+      "expected_output": "1"
+    },
+    {
+      "input": "m = 1000, n = 1000, ops = [[999,999],[1000,1000],[500,500]]",
+      "expected_output": "250000"
+    },
+    {
+      "input": "m = 40000, n = 40000, ops = [[100,100],[50,50],[1,1],[30000,30000]]",
+      "expected_output": "1"
+    },
+    {
+      "input": "m = 40000, n = 40000, ops = [[30000,35000],[32000,30000],[25000,38000]]",
+      "expected_output": "750000000"
+    },
+    {
+      "input": "m = 40000, n = 40000, ops = [[1000,20000],[500,40000],[10000,1]]",
+      "expected_output": "1"
+    },
+    {
+      "input": "m = 40000, n = 40000, ops = [[20000,1000],[40000,500],[1,10000]]",
+      "expected_output": "1"
+    },
+    {
+      "input": "m = 5, n = 5, ops = [[5,3],[3,5],[5,5]]",
+      "expected_output": "9"
+    },
+    {
+      "input": "m = 2, n = 2, ops = [[2,2],[1,2],[2,1]]",
+      "expected_output": "1"
+    }
+  ]
+}

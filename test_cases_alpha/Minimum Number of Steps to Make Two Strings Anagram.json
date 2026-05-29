@@ -1,0 +1,140 @@
+{
+  "test_cases": [
+    {
+      "input": "s = \"bab\", t = \"aba\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"leetcode\", t = \"practice\"",
+      "expected_output": "5"
+    },
+    {
+      "input": "s = \"anagram\", t = \"mangaar\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"a\", t = \"a\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"a\", t = \"b\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"abc\", t = \"def\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s = \"aaaa\", t = \"bbbb\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "s = \"abcdefg\", t = \"hijklmn\"",
+      "expected_output": "7"
+    },
+    {
+      "input": "s = \"listen\", t = \"silent\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"hello\", t = \"olleh\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"aabbc\", t = \"abcab\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"racecar\", t = \"racecar\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"apple\", t = \"apply\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"aaaa\", t = \"aaab\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"abcde\", t = \"abcef\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"cat\", t = \"cot\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"mississippi\", t = \"mississippu\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"aabbc\", t = \"bacde\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "s = \"zzzaac\", t = \"aaabbb\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "s = \"programming\", t = \"algorithms\"",
+      "expected_output": "5"
+    },
+    {
+      "input": "s = \"topcoderopen\", t = \"codetoperpon\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"aaaaaaaaaa\", t = \"bbbbbbcccc\"",
+      "expected_output": "10"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyz\", t = \"abcdefghijklmnopqrstuvwxyy\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "s = \"abcabc\", t = \"bcacba\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"qwerty\", t = \"ytrewq\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"helloo\", t = \"holley\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"abcdefgh\", t = \"hgfedcba\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"zzzyyxxw\", t = \"wwxxyyzz\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"abcde\", t = \"abcde\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"zzzzzzzzzz\", t = \"zzzzzzzzzy\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"abcdefghij\", t = \"klmnopqrst\"",
+      "expected_output": "10"
+    },
+    {
+      "input": "s = \"aaabbbccc\", t = \"cccaaabbb\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"abcdefghij\", t = \"abxdeafgyj\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s = \"aaaaabbbbb\", t = \"aaabbbcccc\"",
+      "expected_output": "4"
+    }
+  ]
+}

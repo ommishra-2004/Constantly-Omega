@@ -1,0 +1,124 @@
+{
+  "test_cases": [
+    {
+      "input": "{\"money\": 1, \"children\": 2}",
+      "expected_output": "-1"
+    },
+    {
+      "input": "{\"money\": 5, \"children\": 6}",
+      "expected_output": "-1"
+    },
+    {
+      "input": "{\"money\": 29, \"children\": 30}",
+      "expected_output": "-1"
+    },
+    {
+      "input": "{\"money\": 10, \"children\": 20}",
+      "expected_output": "-1"
+    },
+    {
+      "input": "{\"money\": 2, \"children\": 2}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"money\": 30, \"children\": 30}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"money\": 16, \"children\": 2}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"money\": 24, \"children\": 3}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"money\": 200, \"children\": 25}",
+      "expected_output": "25"
+    },
+    {
+      "input": "{\"money\": 12, \"children\": 2}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"money\": 20, \"children\": 3}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"money\": 196, \"children\": 25}",
+      "expected_output": "23"
+    },
+    {
+      "input": "{\"money\": 17, \"children\": 2}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"money\": 200, \"children\": 24}",
+      "expected_output": "23"
+    },
+    {
+      "input": "{\"money\": 3, \"children\": 2}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"money\": 4, \"children\": 2}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"money\": 7, \"children\": 2}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"money\": 8, \"children\": 2}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"money\": 9, \"children\": 2}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"money\": 15, \"children\": 2}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"money\": 31, \"children\": 30}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"money\": 38, \"children\": 30}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"money\": 200, \"children\": 30}",
+      "expected_output": "24"
+    },
+    {
+      "input": "{\"money\": 12, \"children\": 3}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"money\": 16, \"children\": 4}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"money\": 100, \"children\": 10}",
+      "expected_output": "9"
+    },
+    {
+      "input": "{\"money\": 150, \"children\": 15}",
+      "expected_output": "14"
+    },
+    {
+      "input": "{\"money\": 200, \"children\": 10}",
+      "expected_output": "9"
+    },
+    {
+      "input": "{\"money\": 199, \"children\": 2}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"money\": 199, \"children\": 30}",
+      "expected_output": "24"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "{\"name\": \"alex\", \"typed\": \"aaleex\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"saeed\", \"typed\": \"ssaaedd\"}",
+      "expected_output": "false"
+    },
+    {
+      "input": "{\"name\": \"leeeetcode\", \"typed\": \"leeeetcode\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"pycode\", \"typed\": \"ppycodee\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"alex\", \"typed\": \"alex\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"a\", \"typed\": \"a\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"a\", \"typed\": \"aa\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"b\", \"typed\": \"bbbb\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"alex\", \"typed\": \"ale\"}",
+      "expected_output": "false"
+    },
+    {
+      "input": "{\"name\": \"aa\", \"typed\": \"a\"}",
+      "expected_output": "false"
+    },
+    {
+      "input": "{\"name\": \"alex\", \"typed\": \"abex\"}",
+      "expected_output": "false"
+    },
+    {
+      "input": "{\"name\": \"alex\", \"typed\": \"alx\"}",
+      "expected_output": "false"
+    },
+    {
+      "input": "{\"name\": \"alex\", \"typed\": \"aalexx\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"alex\", \"typed\": \"aaleexa\"}",
+      "expected_output": "false"
+    },
+    {
+      "input": "{\"name\": \"alex\", \"typed\": \"aaleexb\"}",
+      "expected_output": "false"
+    },
+    {
+      "input": "{\"name\": \"a\", \"typed\": \"b\"}",
+      "expected_output": "false"
+    },
+    {
+      "input": "{\"name\": \"alex\", \"typed\": \"aalleex\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"alex\", \"typed\": \"aallex\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"alex\", \"typed\": \"alexx\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"alex\", \"typed\": \"aaalexxx\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"kik\", \"typed\": \"kiikk\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"kik\", \"typed\": \"kikk\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"kik\", \"typed\": \"kkikk\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"kik\", \"typed\": \"kkiik\"}",
+      "expected_output": "false"
+    },
+    {
+      "input": "{\"name\": \"kik\", \"typed\": \"kiiki\"}",
+      "expected_output": "false"
+    },
+    {
+      "input": "{\"name\": \"kik\", \"typed\": \"kiikkj\"}",
+      "expected_output": "false"
+    },
+    {
+      "input": "{\"name\": \"a\", \"typed\": \"ab\"}",
+      "expected_output": "false"
+    },
+    {
+      "input": "{\"name\": \"ab\", \"typed\": \"a\"}",
+      "expected_output": "false"
+    },
+    {
+      "input": "{\"name\": \"ab\", \"typed\": \"aa\"}",
+      "expected_output": "false"
+    },
+    {
+      "input": "{\"name\": \"ab\", \"typed\": \"abb\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"ab\", \"typed\": \"aab\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"ab\", \"typed\": \"aabb\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"abc\", \"typed\": \"aaabbbccc\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"abc\", \"typed\": \"aaabbc\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"abc\", \"typed\": \"abccc\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"aaaaa\", \"typed\": \"aaaaa\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"aaaaa\", \"typed\": \"aaaaaaaaaa\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"aaaaa\", \"typed\": \"aaaaab\"}",
+      "expected_output": "false"
+    },
+    {
+      "input": "{\"name\": \"b\", \"typed\": \"ab\"}",
+      "expected_output": "false"
+    },
+    {
+      "input": "{\"name\": \"aa\", \"typed\": \"aba\"}",
+      "expected_output": "false"
+    },
+    {
+      "input": "{\"name\": \"abc\", \"typed\": \"axc\"}",
+      "expected_output": "false"
+    },
+    {
+      "input": "{\"name\": \"world\", \"typed\": \"woorldd\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"hello\", \"typed\": \"hheelloo\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"test\", \"typed\": \"ttessstt\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"queue\", \"typed\": \"qqquueee\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"bob\", \"typed\": \"boobbb\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"true\", \"typed\": \"truee\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"false\", \"typed\": \"ffalsse\"}",
+      "expected_output": "true"
+    },
+    {
+      "input": "{\"name\": \"code\", \"typed\": \"ccod\"}",
+      "expected_output": "false"
+    },
+    {
+      "input": "{\"name\": \"abacaba\", \"typed\": \"aabaacaabaa\"}",
+      "expected_output": "true"
+    }
+  ]
+}

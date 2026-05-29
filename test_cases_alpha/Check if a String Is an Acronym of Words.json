@@ -1,0 +1,200 @@
+{
+  "test_cases": [
+    {
+      "input": "words = [\"alice\",\"bob\",\"charlie\"], s = \"abc\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"an\",\"apple\"], s = \"a\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"never\",\"gonna\",\"give\",\"up\",\"on\",\"you\"], s = \"ngguoy\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"apple\"], s = \"a\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"banana\"], s = \"b\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"grape\"], s = \"g\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"apple\"], s = \"x\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"banana\"], s = \"ba\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"cherry\"], s = \"cch\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"a\",\"b\",\"c\"], s = \"abc\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"a\",\"b\",\"c\"], s = \"ab\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"a\",\"b\",\"c\"], s = \"abcd\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"a\",\"b\",\"c\"], s = \"axc\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"apple\",\"banana\",\"cherry\"], s = \"abc\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"apple\",\"apricot\",\"avocado\"], s = \"aaa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"apple\",\"apricot\",\"avocado\"], s = \"aab\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"bear\",\"bee\",\"banana\"], s = \"bbb\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"bear\",\"bee\",\"banana\"], s = \"bbc\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"zebra\",\"xylophone\",\"yak\"], s = \"zxy\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"hello\",\"world\"], s = \"hw\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"hello\",\"world\"], s = \"hx\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"test\",\"case\"], s = \"tc\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"programming\",\"is\",\"fun\"], s = \"pif\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"data\",\"structures\",\"and\",\"algorithms\"], s = \"dsaa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"one\",\"two\",\"three\",\"four\",\"five\"], s = \"ottff\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"one\",\"two\",\"three\",\"four\",\"five\"], s = \"ottfx\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"longworda\",\"longwordb\",\"longwordc\"], s = \"llc\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"abcdefghij\",\"klmnopqrst\",\"uvwxyz\"], s = \"aku\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"abcdefghij\",\"klmnopqrst\",\"uvwxyz\"], s = \"akv\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"a\",\"longword\",\"for\",\"test\"], s = \"alft\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"x\",\"y\",\"z\"], s = \"xyz\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"x\",\"y\",\"z\"], s = \"xzy\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"apple\",\"banana\",\"orange\",\"grape\",\"kiwi\"], s = \"abogk\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"apple\",\"banana\",\"orange\",\"grape\",\"kiwi\"], s = \"abogg\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"this\",\"is\",\"a\",\"test\"], s = \"tist\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"short\",\"words\",\"only\"], s = \"swo\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"aaaaa\",\"bbbbb\",\"ccccc\"], s = \"abc\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"aaaaa\",\"bbbbb\",\"ccccc\"], s = \"abb\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"z\",\"z\",\"z\",\"z\",\"z\"], s = \"zzzzz\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"z\",\"z\",\"z\",\"z\",\"z\"], s = \"zzzzx\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"hello\",\"world\",\"how\",\"are\",\"you\"], s = \"hwhay\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"h\",\"i\",\"j\"], s = \"abcdefghij\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"h\",\"i\",\"j\"], s = \"abcdegfhij\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"longestwordexample\",\"anotherone\",\"thirdentry\",\"fourthitem\",\"fifth\"], s = \"latff\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"longestwordexample\",\"anotherone\",\"thirdentry\",\"fourthitem\",\"fifth\"], s = \"latfx\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"abc\",\"def\",\"ghi\",\"jkl\",\"mno\",\"pqr\",\"stu\",\"vwx\",\"yz\"], s = \"abcdefghijy\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"a\",\"aa\",\"aaa\",\"aaaa\",\"aaaaa\"], s = \"aaaaa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "words = [\"apple\",\"apricot\",\"banana\",\"berry\",\"cherry\"], s = \"aabcd\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "words = [\"apple\",\"apricot\",\"banana\",\"berry\",\"cherry\"], s = \"aabbc\"",
+      "expected_output": "true"
+    }
+  ]
+}

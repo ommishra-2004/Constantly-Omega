@@ -1,0 +1,176 @@
+{
+  "test_cases": [
+    {
+      "input": "hello world|ad",
+      "expected_output": "1"
+    },
+    {
+      "input": "leet code|lt",
+      "expected_output": "1"
+    },
+    {
+      "input": "leet code|e",
+      "expected_output": "0"
+    },
+    {
+      "input": "hello world|",
+      "expected_output": "2"
+    },
+    {
+      "input": "a b c d e f|",
+      "expected_output": "6"
+    },
+    {
+      "input": "apple banana cherry|abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "0"
+    },
+    {
+      "input": "a|a",
+      "expected_output": "0"
+    },
+    {
+      "input": "word|w",
+      "expected_output": "0"
+    },
+    {
+      "input": "word|d",
+      "expected_output": "0"
+    },
+    {
+      "input": "word|r",
+      "expected_output": "0"
+    },
+    {
+      "input": "word|",
+      "expected_output": "1"
+    },
+    {
+      "input": "singleword|x",
+      "expected_output": "1"
+    },
+    {
+      "input": "singleword|s",
+      "expected_output": "0"
+    },
+    {
+      "input": "a aa aaa aaaa|x",
+      "expected_output": "4"
+    },
+    {
+      "input": "a aa aaa aaaa|a",
+      "expected_output": "0"
+    },
+    {
+      "input": "test case|txz",
+      "expected_output": "1"
+    },
+    {
+      "input": "abc|xyz",
+      "expected_output": "1"
+    },
+    {
+      "input": "hello|qwert",
+      "expected_output": "1"
+    },
+    {
+      "input": "bubble gum|b",
+      "expected_output": "1"
+    },
+    {
+      "input": "mississippi river|i",
+      "expected_output": "0"
+    },
+    {
+      "input": "wordone wordtwo wordthree wordfour wordfive wordtwenty|o",
+      "expected_output": "0"
+    },
+    {
+      "input": "apple banana cat dog elephant fox gorilla|x",
+      "expected_output": "7"
+    },
+    {
+      "input": "a|b",
+      "expected_output": "1"
+    },
+    {
+      "input": "hello world how are you|x",
+      "expected_output": "5"
+    },
+    {
+      "input": "apple banana|a",
+      "expected_output": "0"
+    },
+    {
+      "input": "cat dog mouse|cgd",
+      "expected_output": "0"
+    },
+    {
+      "input": "this is a test|is",
+      "expected_output": "2"
+    },
+    {
+      "input": "programming challenge|ag",
+      "expected_output": "0"
+    },
+    {
+      "input": "abcde fghij klmno pqrst uvwxyz|a",
+      "expected_output": "5"
+    },
+    {
+      "input": "one two three four five|oe",
+      "expected_output": "0"
+    },
+    {
+      "input": "alpha beta gamma delta|abgd",
+      "expected_output": "0"
+    },
+    {
+      "input": "apple|ple",
+      "expected_output": "0"
+    },
+    {
+      "input": "apple|a",
+      "expected_output": "0"
+    },
+    {
+      "input": "apple|p",
+      "expected_output": "0"
+    },
+    {
+      "input": "apple|l",
+      "expected_output": "0"
+    },
+    {
+      "input": "apple|e",
+      "expected_output": "0"
+    },
+    {
+      "input": "keyboard keys broke|ek",
+      "expected_output": "0"
+    },
+    {
+      "input": "coding is fun|abcdefghijklmnopqrstuvwxy",
+      "expected_output": "0"
+    },
+    {
+      "input": "quick brown fox jumps over the lazy dog|abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "0"
+    },
+    {
+      "input": "quick brown fox jumps over the lazy dog|",
+      "expected_output": "9"
+    },
+    {
+      "input": "test|t",
+      "expected_output": "0"
+    },
+    {
+      "input": "rest|t",
+      "expected_output": "1"
+    },
+    {
+      "input": "a b c d e f g h i j k l m n o p q r s t u v w x y z|abcdefghijklmn",
+      "expected_output": "12"
+    }
+  ]
+}

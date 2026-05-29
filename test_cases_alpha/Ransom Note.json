@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "a|b",
+      "expected_output": "false"
+    },
+    {
+      "input": "aa|ab",
+      "expected_output": "false"
+    },
+    {
+      "input": "aa|aab",
+      "expected_output": "true"
+    },
+    {
+      "input": "a|a",
+      "expected_output": "true"
+    },
+    {
+      "input": "b|a",
+      "expected_output": "false"
+    },
+    {
+      "input": "abc|ab",
+      "expected_output": "false"
+    },
+    {
+      "input": "hello|ohell",
+      "expected_output": "true"
+    },
+    {
+      "input": "aabb|aab",
+      "expected_output": "false"
+    },
+    {
+      "input": "cat|dog",
+      "expected_output": "false"
+    },
+    {
+      "input": "aaa|aaaa",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaaa|aaa",
+      "expected_output": "false"
+    },
+    {
+      "input": "zyxw|wxyz",
+      "expected_output": "true"
+    },
+    {
+      "input": "apple|apple",
+      "expected_output": "true"
+    },
+    {
+      "input": "apple|eppla",
+      "expected_output": "true"
+    },
+    {
+      "input": "apple|appl",
+      "expected_output": "false"
+    },
+    {
+      "input": "abacaba|aabbccab",
+      "expected_output": "true"
+    },
+    {
+      "input": "abacaba|aabbcacb",
+      "expected_output": "false"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz|abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz|zyxwuvtsrqponmlkjihgfedcba",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz|abcdefghijklmnopqrstuvwxy",
+      "expected_output": "false"
+    },
+    {
+      "input": "z|abcdefghijklmnopqrstuvwxy",
+      "expected_output": "false"
+    },
+    {
+      "input": "a|aaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaa|a",
+      "expected_output": "false"
+    },
+    {
+      "input": "topcoder|contest",
+      "expected_output": "false"
+    },
+    {
+      "input": "ransom|magazine",
+      "expected_output": "false"
+    },
+    {
+      "input": "aabbcc|abcabc",
+      "expected_output": "true"
+    },
+    {
+      "input": "aabbcc|abacaba",
+      "expected_output": "false"
+    },
+    {
+      "input": "thequickbrownfox|thequickbrownfoxjumpsoverthelazydog",
+      "expected_output": "true"
+    },
+    {
+      "input": "jumpthefox|thequickbrownfoxjumpsoverthelazydog",
+      "expected_output": "true"
+    },
+    {
+      "input": "loremipsum|ipsumlorem",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzzzaaa|abcdefghijklmnopqrstuvwxyzzzaaa",
+      "expected_output": "true"
+    },
+    {
+      "input": "qwertyuiopasdfghjklzxcvbnm|mnbvcxzlkjhgfdsaopoiuytrewq",
+      "expected_output": "true"
+    },
+    {
+      "input": "qwertyuiopasdfghjklzxcvbnm|mnbvcxzlkjhgfdsaopoiuytrewqq",
+      "expected_output": "true"
+    },
+    {
+      "input": "zzzz|zzza",
+      "expected_output": "false"
+    },
+    {
+      "input": "zzza|zzzz",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa|aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa|aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+      "expected_output": "false"
+    },
+    {
+      "input": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb|aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "false"
+    },
+    {
+      "input": "abcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabca|abcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcab",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcab|abcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabca",
+      "expected_output": "false"
+    },
+    {
+      "input": "abcdefg|aaaaabbbbbccdddeeffgg",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcdefgh|aaaaabbbbbccdddeeffgg",
+      "expected_output": "false"
+    },
+    {
+      "input": "aaaaaaaaaa|bbbbbbbbbb",
+      "expected_output": "false"
+    },
+    {
+      "input": "abacaba|baacbaa",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcdef|abcdeff",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcdef|abcdefg",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcdef|abcdefaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "true"
+    },
+    {
+      "input": "zzzzz|zzzzzzzzza",
+      "expected_output": "true"
+    },
+    {
+      "input": "azbycxdw|zzzaaccc",
+      "expected_output": "false"
+    },
+    {
+      "input": "abc|abc",
+      "expected_output": "true"
+    }
+  ]
+}

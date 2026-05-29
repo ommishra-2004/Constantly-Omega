@@ -1,0 +1,172 @@
+{
+  "test_cases": [
+    {
+      "input": "buses = [10,20], passengers = [2,17,18,19], capacity = 2",
+      "expected_output": "16"
+    },
+    {
+      "input": "buses = [20,30,10], passengers = [19,13,26,4,25,11,21], capacity = 2",
+      "expected_output": "20"
+    },
+    {
+      "input": "buses = [10], passengers = [5], capacity = 1",
+      "expected_output": "4"
+    },
+    {
+      "input": "buses = [10], passengers = [5], capacity = 2",
+      "expected_output": "10"
+    },
+    {
+      "input": "buses = [10], passengers = [2,5], capacity = 2",
+      "expected_output": "4"
+    },
+    {
+      "input": "buses = [10], passengers = [2,5,8], capacity = 2",
+      "expected_output": "4"
+    },
+    {
+      "input": "buses = [10], passengers = [2,5], capacity = 3",
+      "expected_output": "10"
+    },
+    {
+      "input": "buses = [10, 20], passengers = [2, 3, 12, 13], capacity = 2",
+      "expected_output": "12"
+    },
+    {
+      "input": "buses = [10, 20], passengers = [2, 3, 12], capacity = 2",
+      "expected_output": "20"
+    },
+    {
+      "input": "buses = [10, 20], passengers = [], capacity = 2",
+      "expected_output": "20"
+    },
+    {
+      "input": "buses = [10, 20], passengers = [25, 30], capacity = 2",
+      "expected_output": "20"
+    },
+    {
+      "input": "buses = [10, 20, 30], passengers = [2, 3], capacity = 2",
+      "expected_output": "30"
+    },
+    {
+      "input": "buses = [10], passengers = [5, 4, 3], capacity = 1",
+      "expected_output": "2"
+    },
+    {
+      "input": "buses = [10], passengers = [10], capacity = 2",
+      "expected_output": "9"
+    },
+    {
+      "input": "buses = [10], passengers = [2], capacity = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "buses = [1000000000], passengers = [2], capacity = 2",
+      "expected_output": "1000000000"
+    },
+    {
+      "input": "buses = [10, 20], passengers = [18, 2, 17, 19], capacity = 2",
+      "expected_output": "16"
+    },
+    {
+      "input": "buses = [20, 10], passengers = [2, 17, 18, 19], capacity = 2",
+      "expected_output": "16"
+    },
+    {
+      "input": "buses = [10], passengers = [10], capacity = 1",
+      "expected_output": "9"
+    },
+    {
+      "input": "buses = [10, 20, 30], passengers = [2, 9, 11, 19], capacity = 1",
+      "expected_output": "10"
+    },
+    {
+      "input": "buses = [100], passengers = [2,3,4,5], capacity = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "buses = [100, 200, 300], passengers = [5, 15, 25, 105, 115], capacity = 100",
+      "expected_output": "300"
+    },
+    {
+      "input": "buses = [10, 100], passengers = [5, 9, 99], capacity = 1",
+      "expected_output": "8"
+    },
+    {
+      "input": "buses = [1000000000], passengers = [2, 3, 4], capacity = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "buses = [10, 20], passengers = [100000000, 200000000], capacity = 2",
+      "expected_output": "20"
+    },
+    {
+      "input": "buses = [10, 20], passengers = [9, 19], capacity = 1",
+      "expected_output": "18"
+    },
+    {
+      "input": "buses = [10, 20], passengers = [10, 20], capacity = 1",
+      "expected_output": "19"
+    },
+    {
+      "input": "buses = [5, 15, 25], passengers = [3, 4, 10, 11, 20, 21, 22], capacity = 2",
+      "expected_output": "19"
+    },
+    {
+      "input": "buses = [2], passengers = [2], capacity = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "buses = [2], passengers = [], capacity = 1",
+      "expected_output": "2"
+    },
+    {
+      "input": "buses = [10], passengers = [2, 5, 8], capacity = 3",
+      "expected_output": "7"
+    },
+    {
+      "input": "buses = [100], passengers = [], capacity = 1",
+      "expected_output": "100"
+    },
+    {
+      "input": "buses = [10, 20, 30], passengers = [25, 26], capacity = 1",
+      "expected_output": "24"
+    },
+    {
+      "input": "buses = [10, 20, 30], passengers = [25], capacity = 2",
+      "expected_output": "30"
+    },
+    {
+      "input": "buses = [10], passengers = [2,3], capacity = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "buses = [10], passengers = [2,4], capacity = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "buses = [10], passengers = [3,4], capacity = 1",
+      "expected_output": "2"
+    },
+    {
+      "input": "buses = [10, 15, 20], passengers = [2,3], capacity = 1",
+      "expected_output": "20"
+    },
+    {
+      "input": "buses = [10], passengers = [11], capacity = 2",
+      "expected_output": "10"
+    },
+    {
+      "input": "buses = [10], passengers = [11,12], capacity = 3",
+      "expected_output": "10"
+    },
+    {
+      "input": "buses = [10,20,30,40], passengers = [35], capacity = 1",
+      "expected_output": "34"
+    },
+    {
+      "input": "buses = [10,20,30,40], passengers = [30], capacity = 2",
+      "expected_output": "40"
+    }
+  ]
+}

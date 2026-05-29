@@ -1,0 +1,160 @@
+{
+  "test_cases": [
+    {
+      "input": "num1 = 1, num2 = 1, num3 = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "num1 = 1, num2 = 2, num3 = 3",
+      "expected_output": "1"
+    },
+    {
+      "input": "num1 = 9, num2 = 8, num3 = 7",
+      "expected_output": "7"
+    },
+    {
+      "input": "num1 = 11, num2 = 11, num3 = 11",
+      "expected_output": "11"
+    },
+    {
+      "input": "num1 = 10, num2 = 20, num3 = 30",
+      "expected_output": "10"
+    },
+    {
+      "input": "num1 = 77, num2 = 88, num3 = 99",
+      "expected_output": "77"
+    },
+    {
+      "input": "num1 = 111, num2 = 111, num3 = 111",
+      "expected_output": "111"
+    },
+    {
+      "input": "num1 = 100, num2 = 200, num3 = 300",
+      "expected_output": "100"
+    },
+    {
+      "input": "num1 = 798, num2 = 879, num3 = 987",
+      "expected_output": "777"
+    },
+    {
+      "input": "num1 = 987, num2 = 879, num3 = 798",
+      "expected_output": "777"
+    },
+    {
+      "input": "num1 = 1111, num2 = 1111, num3 = 1111",
+      "expected_output": "1111"
+    },
+    {
+      "input": "num1 = 1000, num2 = 2000, num3 = 3000",
+      "expected_output": "1000"
+    },
+    {
+      "input": "num1 = 7777, num2 = 8888, num3 = 9999",
+      "expected_output": "7777"
+    },
+    {
+      "input": "num1 = 1234, num2 = 5678, num3 = 9012",
+      "expected_output": "1012"
+    },
+    {
+      "input": "num1 = 1, num2 = 10, num3 = 1000",
+      "expected_output": "0"
+    },
+    {
+      "input": "num1 = 1, num2 = 10, num3 = 100",
+      "expected_output": "0"
+    },
+    {
+      "input": "num1 = 1, num2 = 100, num3 = 1000",
+      "expected_output": "0"
+    },
+    {
+      "input": "num1 = 10, num2 = 100, num3 = 1000",
+      "expected_output": "0"
+    },
+    {
+      "input": "num1 = 9, num2 = 99, num3 = 999",
+      "expected_output": "9"
+    },
+    {
+      "input": "num1 = 123, num2 = 45, num3 = 6",
+      "expected_output": "3"
+    },
+    {
+      "input": "num1 = 9876, num2 = 543, num3 = 21",
+      "expected_output": "21"
+    },
+    {
+      "input": "num1 = 1, num2 = 1, num3 = 1000",
+      "expected_output": "0"
+    },
+    {
+      "input": "num1 = 1000, num2 = 1, num3 = 1",
+      "expected_output": "0"
+    },
+    {
+      "input": "num1 = 9999, num2 = 1, num3 = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "num1 = 10, num2 = 100, num3 = 1",
+      "expected_output": "0"
+    },
+    {
+      "input": "num1 = 1000, num2 = 100, num3 = 10",
+      "expected_output": "0"
+    },
+    {
+      "input": "num1 = 2, num2 = 20, num3 = 200",
+      "expected_output": "0"
+    },
+    {
+      "input": "num1 = 100, num2 = 100, num3 = 1000",
+      "expected_output": "0"
+    },
+    {
+      "input": "num1 = 1000, num2 = 1000, num3 = 1",
+      "expected_output": "0"
+    },
+    {
+      "input": "num1 = 1111, num2 = 2020, num3 = 3300",
+      "expected_output": "1000"
+    },
+    {
+      "input": "num1 = 1100, num2 = 2010, num3 = 3001",
+      "expected_output": "1000"
+    },
+    {
+      "input": "num1 = 1010, num2 = 2020, num3 = 3030",
+      "expected_output": "1010"
+    },
+    {
+      "input": "num1 = 1001, num2 = 2002, num3 = 3003",
+      "expected_output": "1001"
+    },
+    {
+      "input": "num1 = 1023, num2 = 456, num3 = 789",
+      "expected_output": "23"
+    },
+    {
+      "input": "num1 = 123, num2 = 456, num3 = 789",
+      "expected_output": "123"
+    },
+    {
+      "input": "num1 = 987, num2 = 654, num3 = 321",
+      "expected_output": "321"
+    },
+    {
+      "input": "num1 = 1234, num2 = 567, num3 = 89",
+      "expected_output": "34"
+    },
+    {
+      "input": "num1 = 500, num2 = 50, num3 = 5",
+      "expected_output": "0"
+    },
+    {
+      "input": "num1 = 9999, num2 = 10, num3 = 100",
+      "expected_output": "0"
+    }
+  ]
+}

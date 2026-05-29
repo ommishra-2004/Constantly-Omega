@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "[\"bella\",\"label\",\"roller\"]",
+      "expected_output": "[\"e\",\"l\",\"l\"]"
+    },
+    {
+      "input": "[\"cool\",\"lock\",\"cook\"]",
+      "expected_output": "[\"c\",\"o\"]"
+    },
+    {
+      "input": "[\"apple\"]",
+      "expected_output": "[\"a\",\"e\",\"l\",\"p\",\"p\"]"
+    },
+    {
+      "input": "[\"a\"]",
+      "expected_output": "[\"a\"]"
+    },
+    {
+      "input": "[\"banana\"]",
+      "expected_output": "[\"a\",\"a\",\"a\",\"b\",\"n\",\"n\"]"
+    },
+    {
+      "input": "[\"abc\",\"def\",\"ghi\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"a\",\"b\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"apple\",\"banana\",\"cherry\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"xyz\",\"uvw\",\"rst\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"programming\",\"coding\",\"challenge\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"apple\",\"apple\",\"apple\"]",
+      "expected_output": "[\"a\",\"e\",\"l\",\"p\",\"p\"]"
+    },
+    {
+      "input": "[\"a\",\"a\"]",
+      "expected_output": "[\"a\"]"
+    },
+    {
+      "input": "[\"zz\",\"zz\",\"zz\",\"zz\"]",
+      "expected_output": "[\"z\",\"z\"]"
+    },
+    {
+      "input": "[\"test\",\"test\"]",
+      "expected_output": "[\"e\",\"s\",\"t\",\"t\"]"
+    },
+    {
+      "input": "[\"aa\",\"aa\"]",
+      "expected_output": "[\"a\",\"a\"]"
+    },
+    {
+      "input": "[\"aab\",\"aac\"]",
+      "expected_output": "[\"a\",\"a\"]"
+    },
+    {
+      "input": "[\"abca\",\"bbac\"]",
+      "expected_output": "[\"a\",\"b\",\"c\"]"
+    },
+    {
+      "input": "[\"aaaaa\",\"aaaab\",\"aaabb\"]",
+      "expected_output": "[\"a\",\"a\",\"a\"]"
+    },
+    {
+      "input": "[\"flower\",\"flow\",\"flight\"]",
+      "expected_output": "[\"f\",\"l\"]"
+    },
+    {
+      "input": "[\"abc\",\"acb\",\"bac\"]",
+      "expected_output": "[\"a\",\"b\",\"c\"]"
+    },
+    {
+      "input": "[\"apple\",\"apply\"]",
+      "expected_output": "[\"a\",\"l\",\"p\",\"p\"]"
+    },
+    {
+      "input": "[\"banana\",\"bandana\"]",
+      "expected_output": "[\"a\",\"a\",\"b\",\"n\"]"
+    },
+    {
+      "input": "[\"topcoder\",\"open\",\"contest\"]",
+      "expected_output": "[\"o\"]"
+    },
+    {
+      "input": "[\"massachusetts\",\"mississippi\"]",
+      "expected_output": "[\"m\",\"s\",\"s\",\"s\",\"s\"]"
+    },
+    {
+      "input": "[\"a\",\"b\",\"c\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"x\",\"x\",\"x\"]",
+      "expected_output": "[\"x\"]"
+    },
+    {
+      "input": "[\"longwordcontainingalllettersabcdefghijklmnopqrstuvwxyz\",\"longwordcontainingalllettersabcdefghijklmnopqrstuvwxyza\"]",
+      "expected_output": "[\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"h\",\"i\",\"j\",\"k\",\"l\",\"m\",\"n\",\"o\",\"p\",\"q\",\"r\",\"s\",\"t\",\"u\",\"v\",\"w\",\"x\",\"y\",\"z\"]"
+    },
+    {
+      "input": "[\"a\",\"aa\"]",
+      "expected_output": "[\"a\"]"
+    },
+    {
+      "input": "[\"aaa\",\"a\"]",
+      "expected_output": "[\"a\"]"
+    },
+    {
+      "input": "[\"superlongword\",\"super\"]",
+      "expected_output": "[\"e\",\"p\",\"r\",\"s\",\"u\"]"
+    },
+    {
+      "input": "[\"ab\",\"ac\",\"ad\"]",
+      "expected_output": "[\"a\"]"
+    },
+    {
+      "input": "[\"abcde\",\"ace\",\"ae\"]",
+      "expected_output": "[\"a\",\"e\"]"
+    },
+    {
+      "input": "[\"cc\",\"c\"]",
+      "expected_output": "[\"c\"]"
+    },
+    {
+      "input": "[\"cc\",\"ccc\"]",
+      "expected_output": "[\"c\",\"c\"]"
+    },
+    {
+      "input": "[\"aaaaaa\",\"aaaa\",\"aa\"]",
+      "expected_output": "[\"a\",\"a\"]"
+    },
+    {
+      "input": "[\"apple\",\"apply\",\"apron\"]",
+      "expected_output": "[\"a\",\"p\"]"
+    },
+    {
+      "input": "[\"interview\",\"inter\",\"internal\"]",
+      "expected_output": "[\"i\",\"n\",\"r\",\"t\"]"
+    },
+    {
+      "input": "[\"hello\",\"world\",\"java\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"zebra\",\"elephant\",\"rhino\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"commune\",\"community\",\"common\"]",
+      "expected_output": "[\"c\",\"m\",\"o\"]"
+    },
+    {
+      "input": "[\"aaaa\",\"aaaa\",\"aaab\",\"aaac\"]",
+      "expected_output": "[\"a\",\"a\",\"a\"]"
+    },
+    {
+      "input": "[\"aaaa\",\"bbbb\",\"cccc\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"aaaabbb\",\"aaaccc\",\"aaaddd\"]",
+      "expected_output": "[\"a\",\"a\",\"a\"]"
+    },
+    {
+      "input": "[\"abcdef\",\"abczzz\",\"abcppp\",\"abcxxx\"]",
+      "expected_output": "[\"a\",\"b\",\"c\"]"
+    },
+    {
+      "input": "[\"contest\",\"contest\",\"contest\",\"contest\",\"contest\"]",
+      "expected_output": "[\"c\",\"e\",\"n\",\"o\",\"s\",\"t\",\"t\"]"
+    },
+    {
+      "input": "[\"aabbc\",\"abbcc\",\"bbccd\"]",
+      "expected_output": "[\"b\",\"b\"]"
+    },
+    {
+      "input": "[\"xxyyzz\",\"xxzz\",\"xx\"]",
+      "expected_output": "[\"x\",\"x\"]"
+    },
+    {
+      "input": "[\"opensesame\",\"openhouse\",\"openworld\"]",
+      "expected_output": "[\"e\",\"n\",\"o\",\"p\"]"
+    },
+    {
+      "input": "[\"abcdef\",\"fedcba\"]",
+      "expected_output": "[\"a\",\"b\",\"c\",\"d\",\"e\",\"f\"]"
+    },
+    {
+      "input": "[\"race\",\"care\"]",
+      "expected_output": "[\"a\",\"c\",\"e\",\"r\"]"
+    }
+  ]
+}

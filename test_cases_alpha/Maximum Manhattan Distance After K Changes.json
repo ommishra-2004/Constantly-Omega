@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "s = \"N\", k = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"S\", k = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"E\", k = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"W\", k = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"N\", k = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"S\", k = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"NS\", k = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"EW\", k = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"NESW\", k = 0",
+      "expected_output": "2"
+    },
+    {
+      "input": "s = \"NNNN\", k = 0",
+      "expected_output": "4"
+    },
+    {
+      "input": "s = \"EEWW\", k = 0",
+      "expected_output": "2"
+    },
+    {
+      "input": "s = \"NNNNNSSSSSEEEEEWWWWW\", k = 0",
+      "expected_output": "5"
+    },
+    {
+      "input": "s = \"NWSE\", k = 1",
+      "expected_output": "3"
+    },
+    {
+      "input": "s = \"NSWWEW\", k = 3",
+      "expected_output": "6"
+    },
+    {
+      "input": "s = \"NWSE\", k = 4",
+      "expected_output": "4"
+    },
+    {
+      "input": "s = \"S\", k = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"NS\", k = 1",
+      "expected_output": "2"
+    },
+    {
+      "input": "s = \"SNS\", k = 1",
+      "expected_output": "3"
+    },
+    {
+      "input": "s = \"NENW\", k = 1",
+      "expected_output": "4"
+    },
+    {
+      "input": "s = \"SWENW\", k = 2",
+      "expected_output": "5"
+    },
+    {
+      "input": "s = \"SSSSS\", k = 1",
+      "expected_output": "5"
+    },
+    {
+      "input": "s = \"NNNNNSSSSSEEEEEWWWWW\", k = 2",
+      "expected_output": "9"
+    },
+    {
+      "input": "s = \"N\" * 5, k = 5",
+      "expected_output": "5"
+    },
+    {
+      "input": "s = \"S\" * 5, k = 5",
+      "expected_output": "5"
+    },
+    {
+      "input": "s = \"N\" * 10, k = 0",
+      "expected_output": "10"
+    },
+    {
+      "input": "s = \"S\" * 10, k = 10",
+      "expected_output": "10"
+    },
+    {
+      "input": "s = \"W\" * 10, k = 1",
+      "expected_output": "10"
+    },
+    {
+      "input": "s = \"NSNSNS\", k = 1",
+      "expected_output": "6"
+    },
+    {
+      "input": "s = \"EWEEW\", k = 1",
+      "expected_output": "5"
+    },
+    {
+      "input": "s = \"NNSSE\", k = 1",
+      "expected_output": "3"
+    },
+    {
+      "input": "s = \"WESW\", k = 1",
+      "expected_output": "3"
+    },
+    {
+      "input": "s = \"SNE\", k = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"SNE\", k = 1",
+      "expected_output": "3"
+    },
+    {
+      "input": "s = \"NWS\", k = 1",
+      "expected_output": "3"
+    },
+    {
+      "input": "s = \"N\" * 50000 + \"S\" * 50000, k = 0",
+      "expected_output": "50000"
+    },
+    {
+      "input": "s = \"N\" * 50000 + \"S\" * 50000, k = 1",
+      "expected_output": "50001"
+    },
+    {
+      "input": "s = \"N\" * 50000 + \"S\" * 50000, k = 50000",
+      "expected_output": "100000"
+    },
+    {
+      "input": "s = \"W\" * 50000 + \"E\" * 50000, k = 0",
+      "expected_output": "50000"
+    },
+    {
+      "input": "s = \"W\" * 50000 + \"E\" * 50000, k = 1",
+      "expected_output": "50001"
+    },
+    {
+      "input": "s = \"W\" * 50000 + \"E\" * 50000, k = 50000",
+      "expected_output": "100000"
+    },
+    {
+      "input": "s = \"NESW\" * 25000, k = 0",
+      "expected_output": "2"
+    },
+    {
+      "input": "s = \"NESW\" * 25000, k = 1",
+      "expected_output": "4"
+    },
+    {
+      "input": "s = \"NESW\" * 25000, k = 50000",
+      "expected_output": "100000"
+    },
+    {
+      "input": "s = \"N\" * 100000, k = 0",
+      "expected_output": "100000"
+    },
+    {
+      "input": "s = \"S\" * 100000, k = 0",
+      "expected_output": "100000"
+    },
+    {
+      "input": "s = \"S\" * 100000, k = 1",
+      "expected_output": "100000"
+    },
+    {
+      "input": "s = \"E\" * 100000, k = 0",
+      "expected_output": "100000"
+    },
+    {
+      "input": "s = \"W\" * 100000, k = 0",
+      "expected_output": "100000"
+    },
+    {
+      "input": "s = \"W\" * 100000, k = 100000",
+      "expected_output": "100000"
+    },
+    {
+      "input": "s = \"NESW\" * 25000, k = 2",
+      "expected_output": "6"
+    }
+  ]
+}

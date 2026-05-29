@@ -1,0 +1,152 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": ""
+    },
+    {
+      "input": "z",
+      "expected_output": ""
+    },
+    {
+      "input": "aa",
+      "expected_output": "ab"
+    },
+    {
+      "input": "bb",
+      "expected_output": "ab"
+    },
+    {
+      "input": "zz",
+      "expected_output": "az"
+    },
+    {
+      "input": "aaa",
+      "expected_output": "aab"
+    },
+    {
+      "input": "aba",
+      "expected_output": "abb"
+    },
+    {
+      "input": "aca",
+      "expected_output": "acb"
+    },
+    {
+      "input": "bab",
+      "expected_output": "aab"
+    },
+    {
+      "input": "zzz",
+      "expected_output": "azz"
+    },
+    {
+      "input": "aaaa",
+      "expected_output": "aaab"
+    },
+    {
+      "input": "abba",
+      "expected_output": "aaba"
+    },
+    {
+      "input": "baab",
+      "expected_output": "aaab"
+    },
+    {
+      "input": "zzzz",
+      "expected_output": "azzz"
+    },
+    {
+      "input": "zazz",
+      "expected_output": "aazz"
+    },
+    {
+      "input": "aaaaa",
+      "expected_output": "aaaab"
+    },
+    {
+      "input": "abcba",
+      "expected_output": "aacba"
+    },
+    {
+      "input": "racecar",
+      "expected_output": "aacecar"
+    },
+    {
+      "input": "madam",
+      "expected_output": "aadam"
+    },
+    {
+      "input": "level",
+      "expected_output": "aevel"
+    },
+    {
+      "input": "zzzzz",
+      "expected_output": "azzzz"
+    },
+    {
+      "input": "zazaz",
+      "expected_output": "aazaz"
+    },
+    {
+      "input": "abccba",
+      "expected_output": "aaccba"
+    },
+    {
+      "input": "aaaaaa",
+      "expected_output": "aaaaab"
+    },
+    {
+      "input": "baaaab",
+      "expected_output": "aaaab"
+    },
+    {
+      "input": "zzzzzz",
+      "expected_output": "azzzzz"
+    },
+    {
+      "input": "redder",
+      "expected_output": "aedder"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "aaaaaaaaaaaaaaaaaaab"
+    },
+    {
+      "input": "zzzaaammmmaaazz",
+      "expected_output": "azzaaammmmaaazz"
+    },
+    {
+      "input": "abcddcba",
+      "expected_output": "aacddcba"
+    },
+    {
+      "input": "abcdefggfedcba",
+      "expected_output": "aacdefggfedcba"
+    },
+    {
+      "input": "zzzaazzz",
+      "expected_output": "azzaazzz"
+    },
+    {
+      "input": "azaaaza",
+      "expected_output": "aaaaza"
+    },
+    {
+      "input": "aaabaaa",
+      "expected_output": "aaabaab"
+    },
+    {
+      "input": "aaabbaaa",
+      "expected_output": "aaaaabaa"
+    },
+    {
+      "input": "yby",
+      "expected_output": "aby"
+    },
+    {
+      "input": "xax",
+      "expected_output": "aax"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "test_cases": [
+    {
+      "input": "Hello",
+      "expected_output": "hello"
+    },
+    {
+      "input": "here",
+      "expected_output": "here"
+    },
+    {
+      "input": "LOVELY",
+      "expected_output": "lovely"
+    },
+    {
+      "input": "A",
+      "expected_output": "a"
+    },
+    {
+      "input": "a",
+      "expected_output": "a"
+    },
+    {
+      "input": "1",
+      "expected_output": "1"
+    },
+    {
+      "input": "@",
+      "expected_output": "@"
+    },
+    {
+      "input": "AbCdEf",
+      "expected_output": "abcdef"
+    },
+    {
+      "input": "aBcDeF",
+      "expected_output": "abcdef"
+    },
+    {
+      "input": "ALLCAPS",
+      "expected_output": "allcaps"
+    },
+    {
+      "input": "alllowercase",
+      "expected_output": "alllowercase"
+    },
+    {
+      "input": "MiXeD cAsE StRiNg WiTh NuMbErS 123 !@#$",
+      "expected_output": "mixed case string with numbers 123 !@#$"
+    },
+    {
+      "input": " ",
+      "expected_output": " "
+    },
+    {
+      "input": "   ",
+      "expected_output": "   "
+    },
+    {
+      "input": "12345",
+      "expected_output": "12345"
+    },
+    {
+      "input": "!@#$%",
+      "expected_output": "!@#$%"
+    },
+    {
+      "input": "TheQuickBrownFoxJumpedOverTheLazyDog",
+      "expected_output": "thequickbrownfoxjumpedoverthelazydog"
+    },
+    {
+      "input": "THE QUICK BROWN FOX JUMPED OVER THE LAZY DOG",
+      "expected_output": "the quick brown fox jumped over the lazy dog"
+    },
+    {
+      "input": "the quick brown fox jumped over the lazy dog",
+      "expected_output": "the quick brown fox jumped over the lazy dog"
+    },
+    {
+      "input": "A B C D E F G",
+      "expected_output": "a b c d e f g"
+    },
+    {
+      "input": "a b c d e f g",
+      "expected_output": "a b c d e f g"
+    },
+    {
+      "input": "Z",
+      "expected_output": "z"
+    },
+    {
+      "input": "z",
+      "expected_output": "z"
+    },
+    {
+      "input": "0",
+      "expected_output": "0"
+    },
+    {
+      "input": "9",
+      "expected_output": "9"
+    },
+    {
+      "input": "~",
+      "expected_output": "~"
+    },
+    {
+      "input": "HELLO WORLD",
+      "expected_output": "hello world"
+    },
+    {
+      "input": "hello world",
+      "expected_output": "hello world"
+    },
+    {
+      "input": "Hello World",
+      "expected_output": "hello world"
+    },
+    {
+      "input": " HELLO ",
+      "expected_output": " hello "
+    },
+    {
+      "input": " 1A2B3C ",
+      "expected_output": " 1a2b3c "
+    },
+    {
+      "input": "aBcDeFgHiJkLmNoPqRsTuVwXyZ",
+      "expected_output": "abcdefghijklmnopqrstuvwxyz"
+    },
+    {
+      "input": "AbCdEfGhIjKlMnOpQrStUvWxYz",
+      "expected_output": "abcdefghijklmnopqrstuvwxyz"
+    },
+    {
+      "input": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "expected_output": "abcdefghijklmnopqrstuvwxyz"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "abcdefghijklmnopqrstuvwxyz"
+    },
+    {
+      "input": "TESTING123",
+      "expected_output": "testing123"
+    },
+    {
+      "input": "tEsTiNg123",
+      "expected_output": "testing123"
+    },
+    {
+      "input": "TESTING!@#$",
+      "expected_output": "testing!@#$"
+    },
+    {
+      "input": "tEsTiNg!@#$",
+      "expected_output": "testing!@#$"
+    },
+    {
+      "input": "SOME TEXT WITH Punctuation.",
+      "expected_output": "some text with punctuation."
+    },
+    {
+      "input": "SOME TEXT WITH pUnCtUaTiOn.",
+      "expected_output": "some text with punctuation."
+    },
+    {
+      "input": "ALL CAPS TEST WITH NUMBERS AND SYMBOLS LIKE !@#$%^&*()_+{}[]:;\"'<>,.?/\\",
+      "expected_output": "all caps test with numbers and symbols like !@#$%^&*()_+{}[]:;\"'<>,.?/\\"
+    },
+    {
+      "input": "aLl LoWeR cAsE tExT WiTh NuMbErS AnD SyMbOlS LiKe !@#$%^&*()_+{}[]:;\"'<>,.?/\\",
+      "expected_output": "all lower case text with numbers and symbols like !@#$%^&*()_+{}[]:;\"'<>,.?/\\"
+    },
+    {
+      "input": "THIS IS A TEST STRING OF LENGTH 50 1234567890!@#$%^&*()",
+      "expected_output": "this is a test string of length 50 1234567890!@#$%^&*()"
+    },
+    {
+      "input": "this is a test string of length 50 1234567890!@#$%^&*()",
+      "expected_output": "this is a test string of length 50 1234567890!@#$%^&*()"
+    },
+    {
+      "input": "aBcDeFgHiJkLmNoPqRsTuVwXyZ!1@2#3$4%5^6&7*8(9)0_-+=[]{}|;:'\",<.>/?~",
+      "expected_output": "abcdefghijklmnopqrstuvwxyz!1@2#3$4%5^6&7*8(9)0_-+=[]{}|;:'\",<.>/?~"
+    },
+    {
+      "input": "ABCDEFGHIJKLMNOPQRSTUVWXYZ!1@2#3$4%5^6&7*8(9)0_-+=[]{}|;:'\",<.>/?~",
+      "expected_output": "abcdefghijklmnopqrstuvwxyz!1@2#3$4%5^6&7*8(9)0_-+=[]{}|;:'\",<.>/?~"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz!1@2#3$4%5^6&7*8(9)0_-+=[]{}|;:'\",<.>/?~",
+      "expected_output": "abcdefghijklmnopqrstuvwxyz!1@2#3$4%5^6&7*8(9)0_-+=[]{}|;:'\",<.>/?~"
+    },
+    {
+      "input": "ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFGHIJabcdefghijklmnopqrstuvwxyzabcdefghij1234567890!@#$%^&*()",
+      "expected_output": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghij1234567890!@#$%^&*()"
+    }
+  ]
+}

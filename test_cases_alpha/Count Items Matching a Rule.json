@@ -1,0 +1,136 @@
+{
+  "test_cases": [
+    {
+      "input": "items = [[\"phone\",\"blue\",\"pixel\"],[\"computer\",\"silver\",\"lenovo\"],[\"phone\",\"gold\",\"iphone\"]], ruleKey = \"color\", ruleValue = \"silver\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "items = [[\"phone\",\"blue\",\"pixel\"],[\"computer\",\"silver\",\"phone\"],[\"phone\",\"gold\",\"iphone\"]], ruleKey = \"type\", ruleValue = \"phone\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "items = [[\"a\",\"b\",\"c\"]], ruleKey = \"type\", ruleValue = \"a\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "items = [[\"a\",\"b\",\"c\"]], ruleKey = \"type\", ruleValue = \"d\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "items = [[\"a\",\"b\",\"c\"],[\"a\",\"d\",\"e\"],[\"a\",\"f\",\"g\"]], ruleKey = \"type\", ruleValue = \"a\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "items = [[\"x\",\"y\",\"z\"],[\"u\",\"y\",\"w\"],[\"p\",\"y\",\"q\"]], ruleKey = \"color\", ruleValue = \"y\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "items = [[\"x\",\"y\",\"z\"],[\"u\",\"v\",\"z\"],[\"p\",\"q\",\"z\"]], ruleKey = \"name\", ruleValue = \"z\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "items = [[\"a\",\"b\",\"c\"],[\"d\",\"e\",\"f\"],[\"g\",\"h\",\"i\"]], ruleKey = \"type\", ruleValue = \"x\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "items = [[\"apple\",\"red\",\"fruit\"],[\"banana\",\"yellow\",\"fruit\"]], ruleKey = \"type\", ruleValue = \"red\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "items = [[\"a\",\"b\",\"c\"],[\"x\",\"y\",\"z\"]], ruleKey = \"type\", ruleValue = \"a\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "items = [[\"abcdefghij\",\"klmnopqrst\",\"uvwxyzabcd\"],[\"abcde\",\"fghij\",\"klmno\"]], ruleKey = \"type\", ruleValue = \"abcdefghij\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "items = [[\"a\",\"b\",\"c\"],[\"x\",\"y\",\"z\"]], ruleKey = \"color\", ruleValue = \"y\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "items = [[\"abcdefghij\",\"klmnopqrst\",\"uvwxyzabcd\"]], ruleKey = \"color\", ruleValue = \"klmnopqrst\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "items = [[\"shirt\",\"red\",\"tshirt\"],[\"shoe\",\"blue\",\"sneaker\"],[\"shirt\",\"blue\",\"polo\"],[\"hat\",\"red\",\"cap\"],[\"glove\",\"green\",\"mitt\"],[\"shirt\",\"red\",\"dressshirt\"],[\"shoe\",\"red\",\"boot\"]], ruleKey = \"color\", ruleValue = \"red\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "items = [[\"shirt\",\"red\",\"tshirt\"],[\"shoe\",\"blue\",\"sneaker\"],[\"shirt\",\"blue\",\"polo\"],[\"hat\",\"red\",\"cap\"],[\"glove\",\"green\",\"mitt\"]], ruleKey = \"name\", ruleValue = \"umbrella\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "items = [[\"pen\",\"black\",\"gel\"],[\"marker\",\"red\",\"gel\"],[\"pencil\",\"yellow\",\"wood\"]], ruleKey = \"name\", ruleValue = \"gel\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "items = [[\"apple\",\"apple\",\"fruit\"],[\"orange\",\"orange\",\"fruit\"]], ruleKey = \"type\", ruleValue = \"apple\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "items = [[\"apple\",\"apple\",\"fruit\"],[\"orange\",\"orange\",\"fruit\"]], ruleKey = \"color\", ruleValue = \"apple\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "items = [[\"apple\",\"apple\",\"fruit\"],[\"orange\",\"orange\",\"fruit\"]], ruleKey = \"name\", ruleValue = \"apple\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "items = [[\"box\",\"box\",\"box\"],[\"toy\",\"toy\",\"toy\"]], ruleKey = \"type\", ruleValue = \"box\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "items = [[\"box\",\"box\",\"box\"],[\"toy\",\"toy\",\"toy\"]], ruleKey = \"color\", ruleValue = \"box\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "items = [[\"box\",\"box\",\"box\"],[\"toy\",\"toy\",\"toy\"]], ruleKey = \"name\", ruleValue = \"box\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "items = [[\"book\",\"red\",\"novel\"],[\"book\",\"blue\",\"textbook\"],[\"book\",\"green\",\"manual\"]], ruleKey = \"type\", ruleValue = \"book\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "items = [[\"book\",\"red\",\"novel\"],[\"book\",\"blue\",\"textbook\"],[\"book\",\"green\",\"manual\"]], ruleKey = \"color\", ruleValue = \"yellow\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "items = [[\"book\",\"red\",\"novel\"],[\"book\",\"blue\",\"textbook\"],[\"book\",\"green\",\"manual\"]], ruleKey = \"name\", ruleValue = \"textbook\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "items = [[\"a\",\"b\",\"c\"],[\"d\",\"e\",\"f\"],[\"g\",\"h\",\"i\"],[\"a\",\"x\",\"y\"],[\"z\",\"b\",\"w\"],[\"v\",\"u\",\"c\"],[\"a\",\"e\",\"i\"],[\"d\",\"b\",\"y\"],[\"g\",\"x\",\"w\"],[\"a\",\"h\",\"c\"],[\"z\",\"e\",\"i\"],[\"v\",\"b\",\"y\"],[\"g\",\"x\",\"w\"]], ruleKey = \"type\", ruleValue = \"a\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "items = [[\"t1\",\"c1\",\"n1\"],[\"t2\",\"c2\",\"n2\"],[\"t3\",\"c1\",\"n3\"],[\"t4\",\"c4\",\"n4\"],[\"t5\",\"c1\",\"n5\"],[\"t6\",\"c6\",\"n6\"],[\"t7\",\"c7\",\"n7\"],[\"t8\",\"c1\",\"n8\"]], ruleKey = \"color\", ruleValue = \"c1\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "items = [[\"t1\",\"c1\",\"n1\"],[\"t2\",\"c2\",\"n2\"],[\"t3\",\"c1\",\"n3\"],[\"t4\",\"c4\",\"n4\"],[\"t5\",\"c1\",\"n5\"],[\"t6\",\"c6\",\"n6\"],[\"t7\",\"c7\",\"n7\"],[\"t8\",\"c1\",\"n8\"]], ruleKey = \"name\", ruleValue = \"nonexistent\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "items = [[\"type1\",\"color1\",\"name1\"],[\"type2\",\"color2\",\"name2\"],[\"type3\",\"color3\",\"name3\"]], ruleKey = \"type\", ruleValue = \"type1\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "items = [[\"type1\",\"color1\",\"name1\"],[\"type2\",\"color2\",\"name2\"],[\"type3\",\"color3\",\"name3\"]], ruleKey = \"color\", ruleValue = \"color4\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "items = [[\"red\",\"blue\",\"green\"],[\"blue\",\"green\",\"red\"],[\"green\",\"red\",\"blue\"]], ruleKey = \"type\", ruleValue = \"red\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "items = [[\"red\",\"blue\",\"green\"],[\"blue\",\"green\",\"red\"],[\"green\",\"red\",\"blue\"]], ruleKey = \"color\", ruleValue = \"red\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "items = [[\"red\",\"blue\",\"green\"],[\"blue\",\"green\",\"red\"],[\"green\",\"red\",\"blue\"]], ruleKey = \"name\", ruleValue = \"red\"",
+      "expected_output": "1"
+    }
+  ]
+}

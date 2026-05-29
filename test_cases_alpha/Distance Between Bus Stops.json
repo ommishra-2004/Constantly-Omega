@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "distance = [1,2,3,4], start = 0, destination = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "distance = [1,2,3,4], start = 0, destination = 2",
+      "expected_output": "3"
+    },
+    {
+      "input": "distance = [1,2,3,4], start = 0, destination = 3",
+      "expected_output": "4"
+    },
+    {
+      "input": "distance = [1,2,3], start = 1, destination = 1",
+      "expected_output": "0"
+    },
+    {
+      "input": "distance = [100], start = 0, destination = 0",
+      "expected_output": "0"
+    },
+    {
+      "input": "distance = [1,1,1,1], start = 0, destination = 0",
+      "expected_output": "0"
+    },
+    {
+      "input": "distance = [5], start = 0, destination = 0",
+      "expected_output": "0"
+    },
+    {
+      "input": "distance = [10, 20], start = 0, destination = 1",
+      "expected_output": "10"
+    },
+    {
+      "input": "distance = [10, 20], start = 1, destination = 0",
+      "expected_output": "10"
+    },
+    {
+      "input": "distance = [1,1,1], start = 0, destination = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "distance = [1,1,1], start = 0, destination = 2",
+      "expected_output": "1"
+    },
+    {
+      "input": "distance = [1,5,1], start = 0, destination = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "distance = [1,5,1], start = 0, destination = 2",
+      "expected_output": "1"
+    },
+    {
+      "input": "distance = [1,5,1], start = 1, destination = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "distance = [1,5,1], start = 2, destination = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "distance = [1,5,1], start = 1, destination = 2",
+      "expected_output": "2"
+    },
+    {
+      "input": "distance = [1,5,1], start = 2, destination = 1",
+      "expected_output": "2"
+    },
+    {
+      "input": "distance = [10,1,1,10], start = 0, destination = 3",
+      "expected_output": "10"
+    },
+    {
+      "input": "distance = [1,1,1,1], start = 0, destination = 2",
+      "expected_output": "2"
+    },
+    {
+      "input": "distance = [1,2,3,4], start = 1, destination = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "distance = [1,2,3,4], start = 3, destination = 0",
+      "expected_output": "4"
+    },
+    {
+      "input": "distance = [10,20,30,40,50], start = 0, destination = 4",
+      "expected_output": "50"
+    },
+    {
+      "input": "distance = [10,20,30,40,50], start = 4, destination = 0",
+      "expected_output": "50"
+    },
+    {
+      "input": "distance = [1,2,3,4,5,6], start = 0, destination = 3",
+      "expected_output": "6"
+    },
+    {
+      "input": "distance = [1,2,3,4,5,6], start = 3, destination = 0",
+      "expected_output": "6"
+    },
+    {
+      "input": "distance = [1,1,1,10,1,1,1], start = 0, destination = 4",
+      "expected_output": "3"
+    },
+    {
+      "input": "distance = [1,1,1,10,1,1,1], start = 4, destination = 0",
+      "expected_output": "3"
+    },
+    {
+      "input": "distance = [1,10,1,1,1,1,1], start = 0, destination = 3",
+      "expected_output": "4"
+    },
+    {
+      "input": "distance = [5,5,5,5,5,5], start = 0, destination = 3",
+      "expected_output": "15"
+    },
+    {
+      "input": "distance = [10,1,1,1,1,1], start = 0, destination = 5",
+      "expected_output": "1"
+    },
+    {
+      "input": "distance = [1,1,1,1,1,10], start = 5, destination = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "distance = [1,2,3,100,4,5,6], start = 1, destination = 5",
+      "expected_output": "12"
+    },
+    {
+      "input": "distance = [1,2,3,100,4,5,6], start = 5, destination = 1",
+      "expected_output": "12"
+    },
+    {
+      "input": "distance = [1,10,1,10,1,10], start = 0, destination = 3",
+      "expected_output": "12"
+    },
+    {
+      "input": "distance = [10,1,10,1,10,1], start = 0, destination = 3",
+      "expected_output": "12"
+    },
+    {
+      "input": "distance = [1,2,3,4,5], start = 0, destination = 4",
+      "expected_output": "5"
+    },
+    {
+      "input": "distance = [5,4,3,2,1], start = 0, destination = 4",
+      "expected_output": "1"
+    },
+    {
+      "input": "distance = [100, 1, 100, 1], start = 0, destination = 2",
+      "expected_output": "101"
+    },
+    {
+      "input": "distance = [1, 100, 1, 100], start = 0, destination = 2",
+      "expected_output": "101"
+    },
+    {
+      "input": "distance = [2,2,2,2], start = 0, destination = 2",
+      "expected_output": "4"
+    },
+    {
+      "input": "distance = [0,0,0,0], start = 0, destination = 2",
+      "expected_output": "0"
+    },
+    {
+      "input": "distance = [10000, 10000, 10000, 10000], start = 0, destination = 1",
+      "expected_output": "10000"
+    },
+    {
+      "input": "distance = [10000, 1, 1, 10000], start = 0, destination = 2",
+      "expected_output": "10001"
+    },
+    {
+      "input": "distance = [1, 10000, 1, 1], start = 0, destination = 2",
+      "expected_output": "2"
+    },
+    {
+      "input": "distance = [1, 1, 10000, 1], start = 0, destination = 2",
+      "expected_output": "2"
+    },
+    {
+      "input": "distance = [10000,10000,10000,1,1,1], start = 0, destination = 3",
+      "expected_output": "3"
+    },
+    {
+      "input": "distance = [1,1,1,10000,10000,10000], start = 0, destination = 3",
+      "expected_output": "3"
+    },
+    {
+      "input": "distance = [1,1,10000,1,1], start = 0, destination = 4",
+      "expected_output": "1"
+    },
+    {
+      "input": "distance = [1,1,10000,1,1], start = 4, destination = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "distance = [1,1,1,10000,1,1,1,1,1], start = 2, destination = 7",
+      "expected_output": "4"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "0",
+      "expected_output": "0"
+    },
+    {
+      "input": "7",
+      "expected_output": "7"
+    },
+    {
+      "input": "-7",
+      "expected_output": "-7"
+    },
+    {
+      "input": "314",
+      "expected_output": "134"
+    },
+    {
+      "input": "134",
+      "expected_output": "134"
+    },
+    {
+      "input": "9876",
+      "expected_output": "6789"
+    },
+    {
+      "input": "111",
+      "expected_output": "111"
+    },
+    {
+      "input": "412354",
+      "expected_output": "123445"
+    },
+    {
+      "input": "310",
+      "expected_output": "103"
+    },
+    {
+      "input": "501",
+      "expected_output": "105"
+    },
+    {
+      "input": "500",
+      "expected_output": "500"
+    },
+    {
+      "input": "5010",
+      "expected_output": "1005"
+    },
+    {
+      "input": "10000",
+      "expected_output": "10000"
+    },
+    {
+      "input": "21000",
+      "expected_output": "10002"
+    },
+    {
+      "input": "10101",
+      "expected_output": "10101"
+    },
+    {
+      "input": "1000000000000000",
+      "expected_output": "1000000000000000"
+    },
+    {
+      "input": "1000000000000010",
+      "expected_output": "1000000000000001"
+    },
+    {
+      "input": "2000000000000001",
+      "expected_output": "1000000000000002"
+    },
+    {
+      "input": "987654321012345",
+      "expected_output": "101223344556789"
+    },
+    {
+      "input": "2000000000000000",
+      "expected_output": "2000000000000000"
+    },
+    {
+      "input": "1234567890",
+      "expected_output": "1023456789"
+    },
+    {
+      "input": "9000000000000001",
+      "expected_output": "1000000000000009"
+    },
+    {
+      "input": "-314",
+      "expected_output": "-431"
+    },
+    {
+      "input": "-431",
+      "expected_output": "-431"
+    },
+    {
+      "input": "-1234",
+      "expected_output": "-4321"
+    },
+    {
+      "input": "-111",
+      "expected_output": "-111"
+    },
+    {
+      "input": "-412354",
+      "expected_output": "-544321"
+    },
+    {
+      "input": "-7605",
+      "expected_output": "-7650"
+    },
+    {
+      "input": "-501",
+      "expected_output": "-510"
+    },
+    {
+      "input": "-500",
+      "expected_output": "-500"
+    },
+    {
+      "input": "-5010",
+      "expected_output": "-5100"
+    },
+    {
+      "input": "-10000",
+      "expected_output": "-10000"
+    },
+    {
+      "input": "-21000",
+      "expected_output": "-21000"
+    },
+    {
+      "input": "-10101",
+      "expected_output": "-11001"
+    },
+    {
+      "input": "-1000000000000000",
+      "expected_output": "-1000000000000000"
+    },
+    {
+      "input": "-1000000000000010",
+      "expected_output": "-1100000000000000"
+    },
+    {
+      "input": "-2000000000000001",
+      "expected_output": "-2100000000000000"
+    },
+    {
+      "input": "-987654321012345",
+      "expected_output": "-987655443322110"
+    },
+    {
+      "input": "-2000000000000000",
+      "expected_output": "-2000000000000000"
+    },
+    {
+      "input": "-1234567890",
+      "expected_output": "-9876543210"
+    },
+    {
+      "input": "-9000000000000001",
+      "expected_output": "-9100000000000000"
+    },
+    {
+      "input": "1",
+      "expected_output": "1"
+    },
+    {
+      "input": "-1",
+      "expected_output": "-1"
+    },
+    {
+      "input": "9",
+      "expected_output": "9"
+    },
+    {
+      "input": "-9",
+      "expected_output": "-9"
+    },
+    {
+      "input": "123456789012345",
+      "expected_output": "101223344556789"
+    },
+    {
+      "input": "-123456789012345",
+      "expected_output": "-987655443322110"
+    },
+    {
+      "input": "100",
+      "expected_output": "100"
+    },
+    {
+      "input": "201",
+      "expected_output": "102"
+    },
+    {
+      "input": "-201",
+      "expected_output": "-210"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "test_cases": [
+    {
+      "input": "letters = [\"c\", \"f\", \"j\"], target = \"a\"",
+      "expected_output": "c"
+    },
+    {
+      "input": "letters = [\"c\", \"f\", \"j\"], target = \"c\"",
+      "expected_output": "f"
+    },
+    {
+      "input": "letters = [\"x\", \"x\", \"y\", \"y\"], target = \"z\"",
+      "expected_output": "x"
+    },
+    {
+      "input": "letters = [\"c\", \"c\", \"f\", \"j\"], target = \"c\"",
+      "expected_output": "f"
+    },
+    {
+      "input": "letters = [\"a\", \"b\", \"b\", \"c\"], target = \"b\"",
+      "expected_output": "c"
+    },
+    {
+      "input": "letters = [\"a\", \"a\", \"a\", \"b\", \"b\", \"c\"], target = \"a\"",
+      "expected_output": "b"
+    },
+    {
+      "input": "letters = [\"d\", \"d\", \"d\", \"f\", \"f\", \"g\"], target = \"e\"",
+      "expected_output": "f"
+    },
+    {
+      "input": "letters = [\"a\", \"b\"], target = \"a\"",
+      "expected_output": "b"
+    },
+    {
+      "input": "letters = [\"a\", \"b\"], target = \"b\"",
+      "expected_output": "a"
+    },
+    {
+      "input": "letters = [\"a\", \"b\"], target = \"z\"",
+      "expected_output": "a"
+    },
+    {
+      "input": "letters = [\"y\", \"z\"], target = \"x\"",
+      "expected_output": "y"
+    },
+    {
+      "input": "letters = [\"y\", \"z\"], target = \"y\"",
+      "expected_output": "z"
+    },
+    {
+      "input": "letters = [\"y\", \"z\"], target = \"z\"",
+      "expected_output": "y"
+    },
+    {
+      "input": "letters = [\"a\", \"a\", \"b\"], target = \"a\"",
+      "expected_output": "b"
+    },
+    {
+      "input": "letters = [\"a\", \"b\", \"b\"], target = \"b\"",
+      "expected_output": "a"
+    },
+    {
+      "input": "letters = [\"a\", \"c\", \"e\", \"g\", \"i\", \"k\", \"m\", \"o\", \"q\", \"s\", \"u\", \"w\", \"y\"], target = \"j\"",
+      "expected_output": "k"
+    },
+    {
+      "input": "letters = [\"a\", \"c\", \"e\", \"g\", \"i\", \"k\", \"m\", \"o\", \"q\", \"s\", \"u\", \"w\", \"y\"], target = \"z\"",
+      "expected_output": "a"
+    },
+    {
+      "input": "letters = [\"a\", \"c\", \"e\", \"g\", \"i\", \"k\", \"m\", \"o\", \"q\", \"s\", \"u\", \"w\", \"y\"], target = \"a\"",
+      "expected_output": "c"
+    },
+    {
+      "input": "letters = [\"b\", \"d\", \"f\", \"h\", \"j\", \"l\", \"n\", \"p\", \"r\", \"t\", \"v\", \"x\", \"z\"], target = \"a\"",
+      "expected_output": "b"
+    },
+    {
+      "input": "letters = [\"b\", \"d\", \"f\", \"h\", \"j\", \"l\", \"n\", \"p\", \"r\", \"t\", \"v\", \"x\", \"z\"], target = \"z\"",
+      "expected_output": "b"
+    },
+    {
+      "input": "letters = [\"b\", \"d\", \"f\"], target = \"a\"",
+      "expected_output": "b"
+    },
+    {
+      "input": "letters = [\"a\", \"b\", \"c\"], target = \"z\"",
+      "expected_output": "a"
+    },
+    {
+      "input": "letters = [\"x\", \"y\", \"z\"], target = \"a\"",
+      "expected_output": "x"
+    },
+    {
+      "input": "letters = [\"x\", \"y\", \"z\"], target = \"z\"",
+      "expected_output": "x"
+    },
+    {
+      "input": "letters = [\"c\", \"f\", \"j\"], target = \"j\"",
+      "expected_output": "c"
+    },
+    {
+      "input": "letters = [\"a\", \"b\", \"c\"], target = \"c\"",
+      "expected_output": "a"
+    },
+    {
+      "input": "letters = [\"y\", \"y\", \"z\"], target = \"z\"",
+      "expected_output": "y"
+    },
+    {
+      "input": "letters = [\"x\", \"y\", \"z\", \"z\"], target = \"z\"",
+      "expected_output": "x"
+    },
+    {
+      "input": "letters = [\"g\", \"k\", \"m\"], target = \"n\"",
+      "expected_output": "g"
+    },
+    {
+      "input": "letters = [\"a\", \"b\", \"c\"], target = \"a\"",
+      "expected_output": "b"
+    },
+    {
+      "input": "letters = [\"a\", \"c\", \"e\"], target = \"b\"",
+      "expected_output": "c"
+    },
+    {
+      "input": "letters = [\"c\", \"f\", \"j\"], target = \"b\"",
+      "expected_output": "c"
+    },
+    {
+      "input": "letters = [\"a\", \"d\", \"h\", \"k\", \"p\", \"t\", \"w\", \"z\"], target = \"b\"",
+      "expected_output": "d"
+    },
+    {
+      "input": "letters = [\"a\", \"d\", \"h\", \"k\", \"p\", \"t\", \"w\", \"z\"], target = \"g\"",
+      "expected_output": "h"
+    },
+    {
+      "input": "letters = [\"a\", \"d\", \"h\", \"k\", \"p\", \"t\", \"w\", \"z\"], target = \"m\"",
+      "expected_output": "p"
+    },
+    {
+      "input": "letters = [\"a\", \"d\", \"h\", \"k\", \"p\", \"t\", \"w\", \"z\"], target = \"z\"",
+      "expected_output": "a"
+    },
+    {
+      "input": "letters = [\"a\", \"d\", \"h\", \"k\", \"p\", \"t\", \"w\", \"z\"], target = \"a\"",
+      "expected_output": "d"
+    },
+    {
+      "input": "letters = [\"a\", \"a\", \"c\", \"c\", \"e\"], target = \"b\"",
+      "expected_output": "c"
+    },
+    {
+      "input": "letters = [\"a\", \"b\", \"c\", \"d\", \"e\"], target = \"d\"",
+      "expected_output": "e"
+    },
+    {
+      "input": "letters = [\"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"b\"], target = \"a\"",
+      "expected_output": "b"
+    },
+    {
+      "input": "letters = [\"a\", \"b\", \"b\", \"b\", \"b\", \"b\", \"b\", \"b\", \"b\", \"b\"], target = \"a\"",
+      "expected_output": "b"
+    },
+    {
+      "input": "letters = [\"a\", \"b\", \"b\", \"b\", \"b\", \"b\", \"b\", \"b\", \"b\", \"b\"], target = \"b\"",
+      "expected_output": "a"
+    },
+    {
+      "input": "letters = [\"a\", \"c\", \"x\", \"z\"], target = \"b\"",
+      "expected_output": "c"
+    },
+    {
+      "input": "letters = [\"a\", \"c\", \"x\", \"z\"], target = \"y\"",
+      "expected_output": "z"
+    },
+    {
+      "input": "letters = [\"a\", \"c\", \"x\", \"z\"], target = \"z\"",
+      "expected_output": "a"
+    },
+    {
+      "input": "letters = [\"a\", \"c\", \"x\", \"z\"], target = \"a\"",
+      "expected_output": "c"
+    },
+    {
+      "input": "letters = [\"a\", \"a\", \"a\", \"b\", \"b\", \"b\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"d\", \"e\", \"f\", \"f\", \"f\", \"f\", \"g\", \"h\", \"h\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\"], target = \"b\"",
+      "expected_output": "c"
+    },
+    {
+      "input": "letters = [\"a\", \"a\", \"a\", \"b\", \"b\", \"b\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"d\", \"e\", \"f\", \"f\", \"f\", \"f\", \"g\", \"h\", \"h\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\"], target = \"m\"",
+      "expected_output": "n"
+    },
+    {
+      "input": "letters = [\"a\", \"a\", \"a\", \"b\", \"b\", \"b\", \"c\", \"c\", \"c\", \"c\", \"c\", \"c\", \"d\", \"e\", \"f\", \"f\", \"f\", \"f\", \"g\", \"h\", \"h\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\"], target = \"z\"",
+      "expected_output": "a"
+    },
+    {
+      "input": "letters = [\"f\", \"f\", \"f\", \"f\", \"f\", \"g\", \"h\", \"h\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\", \"z\", \"z\"], target = \"e\"",
+      "expected_output": "f"
+    },
+    {
+      "input": "letters = [\"f\", \"f\", \"f\", \"f\", \"f\", \"g\", \"h\", \"h\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\", \"z\", \"z\"], target = \"g\"",
+      "expected_output": "h"
+    }
+  ]
+}

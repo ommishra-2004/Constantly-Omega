@@ -1,0 +1,124 @@
+{
+  "test_cases": [
+    {
+      "input": "[\"hello\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"hello world\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"alice and bob love leetcode\", \"i think so too\", \"this is great thanks very much\"]",
+      "expected_output": "6"
+    },
+    {
+      "input": "[\"please wait\", \"continue to fight\", \"continue to win\"]",
+      "expected_output": "3"
+    },
+    {
+      "input": "[\"a\", \"b\", \"c\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"this is the longest one here\", \"short\", \"medium length sentence\"]",
+      "expected_output": "6"
+    },
+    {
+      "input": "[\"short\", \"this is the longest one here\", \"medium length sentence\"]",
+      "expected_output": "6"
+    },
+    {
+      "input": "[\"short\", \"medium length sentence\", \"this is the longest one here\"]",
+      "expected_output": "6"
+    },
+    {
+      "input": "[\"one two\", \"three four\", \"five six\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"a b c\", \"d e\"]",
+      "expected_output": "3"
+    },
+    {
+      "input": "[\"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwx\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a\", \"b c d\"]",
+      "expected_output": "50"
+    },
+    {
+      "input": "[\"this is a sentence with many words to test the word count functionality\", \"short\"]",
+      "expected_output": "11"
+    },
+    {
+      "input": "[\"a\", \"b c\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"a b\", \"c\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty\", \"hello world\"]",
+      "expected_output": "20"
+    },
+    {
+      "input": "[\"a\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"a b c d e\"]",
+      "expected_output": "5"
+    },
+    {
+      "input": "[\"word1\", \"word2\", \"word3\", \"word4\", \"word5\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"apple banana\", \"orange grape\", \"kiwi melon\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"a b\", \"c d e f\", \"g h\", \"i j k l m\", \"n o p q\", \"r s t u v w x y z\"]",
+      "expected_output": "10"
+    },
+    {
+      "input": "[\"a\", \"a b c d e f g h i j k l m n o p q r s t u v w x y z\", \"hi how are you\"]",
+      "expected_output": "26"
+    },
+    {
+      "input": "[\"supercalifragilisticexpialidocious\", \"antidisestablishmentarianism is a long word\"]",
+      "expected_output": "5"
+    },
+    {
+      "input": "[\"ab cd ef gh ij kl mn op qr st uv wx yz ab cd ef gh ij kl mn op qr st uv wx yz ab cd ef\", \"short\"]",
+      "expected_output": "33"
+    },
+    {
+      "input": "[\"this sentence is designed to be quite long in terms of characters but still a single sentence but it is long\", \"hi\", \"a b c\"]",
+      "expected_output": "21"
+    },
+    {
+      "input": "[\"a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a\", \"z\"]",
+      "expected_output": "50"
+    },
+    {
+      "input": "[\"one two three four five six seven eight nine ten\", \"one two three four five six seven eight nine\", \"one two three four five six seven\", \"one two three four five\", \"one two three\", \"one\", \"one two three four five six seven eight nine ten eleven\", \"one two three four five six seven eight nine ten eleven twelve\", \"one two three four five six seven eight nine ten eleven twelve thirteen\", \"one two three four five six seven eight nine ten eleven twelve thirteen fourteen\"]",
+      "expected_output": "14"
+    },
+    {
+      "input": "[\"one two three\", \"1 2 3 4 5\"]",
+      "expected_output": "5"
+    },
+    {
+      "input": "[\"apple pie is delicious\", \"bananas are yellow and sweet\", \"cherries come in various shades of red and black\"]",
+      "expected_output": "10"
+    },
+    {
+      "input": "[\"the quick brown fox jumps over the lazy dog and then takes a nap in the sun\"]",
+      "expected_output": "16"
+    }
+  ]
+}

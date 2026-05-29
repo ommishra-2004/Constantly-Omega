@@ -1,0 +1,124 @@
+{
+  "test_cases": [
+    {
+      "input": "s=\"abcd\";indices=[0,2];sources=[\"a\",\"cd\"];targets=[\"eee\",\"ffff\"];",
+      "expected_output": "eeebffff"
+    },
+    {
+      "input": "s=\"abcd\";indices=[0,2];sources=[\"ab\",\"ec\"];targets=[\"eee\",\"ffff\"];",
+      "expected_output": "eeecd"
+    },
+    {
+      "input": "s=\"abcdefg\";indices=[2];sources=[\"cde\"];targets=[\"x\"];",
+      "expected_output": "abxfg"
+    },
+    {
+      "input": "s=\"abcdefg\";indices=[2];sources=[\"cde\"];targets=[\"xyzabc\"];",
+      "expected_output": "abxyzabcfg"
+    },
+    {
+      "input": "s=\"abcdefg\";indices=[2];sources=[\"cde\"];targets=[\"xyz\"];",
+      "expected_output": "abxyzfg"
+    },
+    {
+      "input": "s=\"abcdefg\";indices=[2];sources=[\"cxx\"];targets=[\"xyz\"];",
+      "expected_output": "abcdefg"
+    },
+    {
+      "input": "s=\"ab\";indices=[1];sources=[\"bc\"];targets=[\"x\"];",
+      "expected_output": "ab"
+    },
+    {
+      "input": "s=\"abcdef\";indices=[0];sources=[\"abc\"];targets=[\"123\"];",
+      "expected_output": "123def"
+    },
+    {
+      "input": "s=\"abcdef\";indices=[3];sources=[\"def\"];targets=[\"123\"];",
+      "expected_output": "abc123"
+    },
+    {
+      "input": "s=\"applebanana\";indices=[0,5];sources=[\"app\",\"ana\"];targets=[\"APP\",\"ANNA\"];",
+      "expected_output": "APPleBANNA"
+    },
+    {
+      "input": "s=\"orangeapple\";indices=[0,6];sources=[\"ora\",\"ple\"];targets=[\"ORANGE\",\"PL\"];",
+      "expected_output": "ORANGEapple"
+    },
+    {
+      "input": "s=\"hello\";indices=[0,2];sources=[\"hxllo\",\"lxx\"];targets=[\"bye\",\"hi\"];",
+      "expected_output": "hello"
+    },
+    {
+      "input": "s=\"abcdefgh\";indices=[0,2,4,6];sources=[\"a\",\"c\",\"e\",\"g\"];targets=[\"1\",\"2\",\"3\",\"4\"];",
+      "expected_output": "1b2d3f4h"
+    },
+    {
+      "input": "s=\"longstringwithmanywords\";indices=[0,10,18];sources=[\"long\",\"many\",\"words\"];targets=[\"verylong\",\"NUMEROUS\",\"PHRASES\"];",
+      "expected_output": "verylongstringwithNUMEROUSPHRASES"
+    },
+    {
+      "input": "s=\"a\";indices=[0];sources=[\"a\"];targets=[\"b\"];",
+      "expected_output": "b"
+    },
+    {
+      "input": "s=\"a\";indices=[0];sources=[\"b\"];targets=[\"c\"];",
+      "expected_output": "a"
+    },
+    {
+      "input": "s=\"aaaaa\";indices=[0,2];sources=[\"aa\",\"aa\"];targets=[\"b\",\"c\"];",
+      "expected_output": "bca"
+    },
+    {
+      "input": "s=\"longerrandomstringtesting\";indices=[1, 8, 16];sources=[\"ong\",\"ndom\",\"str\"];targets=[\"ONG\",\"NDOM\",\"STR\"];",
+      "expected_output": "lONGerrandomstriSTRingtesting"
+    },
+    {
+      "input": "s=\"onetwothreefourfive\";indices=[0,3,7,11,15];sources=[\"one\",\"two\",\"thr\",\"four\",\"five\"];targets=[\"1\",\"2\",\"3\",\"4\",\"5\"];",
+      "expected_output": "12345"
+    },
+    {
+      "input": "s=\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab\";indices=[0];sources=[\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"];targets=[\"X\"];",
+      "expected_output": "Xb"
+    },
+    {
+      "input": "s=\"ab\";indices=[0];sources=[\"a\"];targets=[\"XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\"];",
+      "expected_output": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXb"
+    },
+    {
+      "input": "s=\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab\";indices=[0];sources=[\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"];targets=[\"XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\"];",
+      "expected_output": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXb"
+    },
+    {
+      "input": "s=\"abababab\";indices=[0,2,4,6];sources=[\"a\",\"a\",\"a\",\"a\"];targets=[\"X\",\"Y\",\"Z\",\"W\"];",
+      "expected_output": "XbYbZbWb"
+    },
+    {
+      "input": "s=\"xyzabc\";indices=[0,3];sources=[\"xyz\",\"abc\"];targets=[\"123\",\"456\"];",
+      "expected_output": "123456"
+    },
+    {
+      "input": "s=\"randomstring\";indices=[6];sources=[\"str\"];targets=[\"STR\"];",
+      "expected_output": "randomSTRing"
+    },
+    {
+      "input": "s=\"justatest\";indices=[4];sources=[\"test\"];targets=[\"TESTING\"];",
+      "expected_output": "justTESTING"
+    },
+    {
+      "input": "s=\"thisisalongstringforreplacement\";indices=[0,8,20];sources=[\"this\",\"long\",\"for\"];targets=[\"THIS\",\"SHORT\",\"AFTER\"];",
+      "expected_output": "THISisaSHORTstringAFTERreplacement"
+    },
+    {
+      "input": "s=\"singlechar\";indices=[0,6];sources=[\"s\",\"c\"];targets=[\"S\",\"C\"];",
+      "expected_output": "SingCelhar"
+    },
+    {
+      "input": "s=\"somestring\";indices=[3];sources=[\"s\"];targets=[\"S\"];",
+      "expected_output": "somestring"
+    },
+    {
+      "input": "s=\"abcde\";indices=[0,1,2,3,4];sources=[\"a\",\"b\",\"c\",\"d\",\"e\"];targets=[\"A\",\"B\",\"C\",\"D\",\"E\"];",
+      "expected_output": "ABCDE"
+    }
+  ]
+}

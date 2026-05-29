@@ -1,0 +1,196 @@
+{
+  "test_cases": [
+    {
+      "input": "target = 1, maxDoubles = 0",
+      "expected_output": "0"
+    },
+    {
+      "input": "target = 1, maxDoubles = 5",
+      "expected_output": "0"
+    },
+    {
+      "input": "target = 2, maxDoubles = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "target = 2, maxDoubles = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "target = 3, maxDoubles = 0",
+      "expected_output": "2"
+    },
+    {
+      "input": "target = 3, maxDoubles = 1",
+      "expected_output": "2"
+    },
+    {
+      "input": "target = 3, maxDoubles = 2",
+      "expected_output": "2"
+    },
+    {
+      "input": "target = 4, maxDoubles = 0",
+      "expected_output": "3"
+    },
+    {
+      "input": "target = 4, maxDoubles = 1",
+      "expected_output": "2"
+    },
+    {
+      "input": "target = 4, maxDoubles = 2",
+      "expected_output": "2"
+    },
+    {
+      "input": "target = 5, maxDoubles = 0",
+      "expected_output": "4"
+    },
+    {
+      "input": "target = 5, maxDoubles = 1",
+      "expected_output": "3"
+    },
+    {
+      "input": "target = 5, maxDoubles = 2",
+      "expected_output": "3"
+    },
+    {
+      "input": "target = 6, maxDoubles = 0",
+      "expected_output": "5"
+    },
+    {
+      "input": "target = 6, maxDoubles = 1",
+      "expected_output": "3"
+    },
+    {
+      "input": "target = 6, maxDoubles = 2",
+      "expected_output": "3"
+    },
+    {
+      "input": "target = 7, maxDoubles = 0",
+      "expected_output": "6"
+    },
+    {
+      "input": "target = 7, maxDoubles = 1",
+      "expected_output": "4"
+    },
+    {
+      "input": "target = 7, maxDoubles = 2",
+      "expected_output": "4"
+    },
+    {
+      "input": "target = 8, maxDoubles = 0",
+      "expected_output": "7"
+    },
+    {
+      "input": "target = 8, maxDoubles = 1",
+      "expected_output": "4"
+    },
+    {
+      "input": "target = 8, maxDoubles = 3",
+      "expected_output": "3"
+    },
+    {
+      "input": "target = 9, maxDoubles = 2",
+      "expected_output": "4"
+    },
+    {
+      "input": "target = 10, maxDoubles = 0",
+      "expected_output": "9"
+    },
+    {
+      "input": "target = 10, maxDoubles = 1",
+      "expected_output": "5"
+    },
+    {
+      "input": "target = 10, maxDoubles = 4",
+      "expected_output": "4"
+    },
+    {
+      "input": "target = 15, maxDoubles = 3",
+      "expected_output": "6"
+    },
+    {
+      "input": "target = 16, maxDoubles = 3",
+      "expected_output": "4"
+    },
+    {
+      "input": "target = 16, maxDoubles = 4",
+      "expected_output": "4"
+    },
+    {
+      "input": "target = 17, maxDoubles = 3",
+      "expected_output": "5"
+    },
+    {
+      "input": "target = 19, maxDoubles = 2",
+      "expected_output": "7"
+    },
+    {
+      "input": "target = 31, maxDoubles = 4",
+      "expected_output": "8"
+    },
+    {
+      "input": "target = 32, maxDoubles = 4",
+      "expected_output": "5"
+    },
+    {
+      "input": "target = 32, maxDoubles = 5",
+      "expected_output": "5"
+    },
+    {
+      "input": "target = 33, maxDoubles = 4",
+      "expected_output": "6"
+    },
+    {
+      "input": "target = 100, maxDoubles = 0",
+      "expected_output": "99"
+    },
+    {
+      "input": "target = 100, maxDoubles = 1",
+      "expected_output": "50"
+    },
+    {
+      "input": "target = 100, maxDoubles = 2",
+      "expected_output": "26"
+    },
+    {
+      "input": "target = 100, maxDoubles = 5",
+      "expected_output": "8"
+    },
+    {
+      "input": "target = 1023, maxDoubles = 100",
+      "expected_output": "20"
+    },
+    {
+      "input": "target = 1024, maxDoubles = 10",
+      "expected_output": "10"
+    },
+    {
+      "input": "target = 1025, maxDoubles = 10",
+      "expected_output": "11"
+    },
+    {
+      "input": "target = 100000, maxDoubles = 0",
+      "expected_output": "99999"
+    },
+    {
+      "input": "target = 100000, maxDoubles = 1",
+      "expected_output": "50000"
+    },
+    {
+      "input": "target = 100000, maxDoubles = 10",
+      "expected_output": "109"
+    },
+    {
+      "input": "target = 1000000000, maxDoubles = 0",
+      "expected_output": "999999999"
+    },
+    {
+      "input": "target = 1000000000, maxDoubles = 1",
+      "expected_output": "500000000"
+    },
+    {
+      "input": "target = 1000000000, maxDoubles = 100",
+      "expected_output": "41"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "version1 = \"1.2\", version2 = \"1.10\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "version1 = \"1.01\", version2 = \"1.001\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"1.0\", version2 = \"1.0.0.0\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"2.0\", version2 = \"1.9\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "version1 = \"1.0\", version2 = \"1.0\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"1.1\", version2 = \"1.1\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"0.1\", version2 = \"1\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "version1 = \"1.0\", version2 = \"0.9\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "version1 = \"00.1\", version2 = \"0.1\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"0.0.1\", version2 = \"0.1\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "version1 = \"0.1\", version2 = \"0.0.1\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "version1 = \"1.0\", version2 = \"1.0.1\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "version1 = \"1.1\", version2 = \"1.0.0\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "version1 = \"1.0.1\", version2 = \"1.0\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "version1 = \"1.0.0\", version2 = \"1.1\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "version1 = \"1\", version2 = \"1.0\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"1.0\", version2 = \"1\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"0\", version2 = \"0.0.0\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"0.0.0\", version2 = \"0\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"1\", version2 = \"1\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"1\", version2 = \"2\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "version1 = \"2\", version2 = \"1\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "version1 = \"0\", version2 = \"0\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"0.0.0\", version2 = \"0.0.0\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"0.0.1\", version2 = \"0.0\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "version1 = \"0.0\", version2 = \"0.0.1\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "version1 = \"1.2.3\", version2 = \"1.2.3\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"1.2.3\", version2 = \"1.2.4\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "version1 = \"1.2.4\", version2 = \"1.2.3\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "version1 = \"1.2.0.0\", version2 = \"1.2\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"1.2\", version2 = \"1.2.0.0\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"1.0.0.1\", version2 = \"1.0.0\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "version1 = \"1.0.0\", version2 = \"1.0.0.1\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "version1 = \"1.0.0.0\", version2 = \"1\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"1\", version2 = \"1.0.0.0\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"1.0000000000000000000000000000001\", version2 = \"1.0000000000000000000000000000000\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "version1 = \"1.0000000000000000000000000000000\", version2 = \"1.0000000000000000000000000000001\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "version1 = \"2147483647\", version2 = \"2147483647\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"2147483646\", version2 = \"2147483647\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "version1 = \"2147483647\", version2 = \"2147483646\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "version1 = \"1.2147483647\", version2 = \"1.2147483646\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "version1 = \"0.2147483647\", version2 = \"0.2147483647\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1\", version2 = \"1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1\", version2 = \"1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.1.2\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "version1 = \"1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.1\", version2 = \"1\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "version1 = \"1\", version2 = \"1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.1\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "version1 = \"1.0\", version2 = \"1.00\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"1.00\", version2 = \"1.0\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"1.0000000000000000000000000000000000000000000000000\", version2 = \"1.0000000000000000000000000000000000000000000000000\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "version1 = \"1.0000000000000000000000000000000000000000000000000\", version2 = \"1.1\"",
+      "expected_output": "-1"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "{\"patterns\": [\"a\",\"abc\",\"bc\",\"d\"], \"word\": \"abc\"}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"patterns\": [\"a\",\"b\",\"c\"], \"word\": \"aaaaabbbbb\"}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"patterns\": [\"a\",\"a\",\"a\"], \"word\": \"ab\"}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"patterns\": [\"hello\"], \"word\": \"hello\"}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"patterns\": [\"he\"], \"word\": \"hello\"}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"patterns\": [\"lo\"], \"word\": \"hello\"}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"patterns\": [\"ll\"], \"word\": \"hello\"}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"patterns\": [\"world\"], \"word\": \"hello\"}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"patterns\": [\"longer\"], \"word\": \"short\"}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"patterns\": [\"a\"], \"word\": \"a\"}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"patterns\": [\"b\"], \"word\": \"a\"}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"patterns\": [\"cat\",\"dog\",\"bird\"], \"word\": \"catdogbird\"}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"patterns\": [\"cat\",\"dog\",\"bird\"], \"word\": \"zebra\"}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"patterns\": [\"apple\",\"app\",\"ple\"], \"word\": \"applepie\"}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"patterns\": [\"ab\",\"ba\",\"abc\"], \"word\": \"ababc\"}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"patterns\": [\"a\",\"aa\",\"aaa\"], \"word\": \"aaaaa\"}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"patterns\": [\"b\",\"bb\",\"bbb\"], \"word\": \"aaaaa\"}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"patterns\": [\"x\",\"y\",\"z\"], \"word\": \"xyz\"}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"patterns\": [\"yz\",\"xy\"], \"word\": \"xyz\"}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"patterns\": [\"a\"], \"word\": \"a\"}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"patterns\": [\"b\"], \"word\": \"a\"}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"patterns\": [\"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvw\"], \"word\": \"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz\"}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"patterns\": [\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"], \"word\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"patterns\": [\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"], \"word\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"patterns\": [\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"], \"word\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"patterns\": [\"x\"], \"word\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"patterns\": [\"a\"], \"word\": \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"patterns\": [\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\"], \"word\": \"a\"}",
+      "expected_output": "100"
+    },
+    {
+      "input": "{\"patterns\": [\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\",\"b\"], \"word\": \"a\"}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"patterns\": [\"z\",\"zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz\",\"zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz\"], \"word\": \"zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz\"}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"patterns\": [\"ab\",\"bc\",\"cd\"], \"word\": \"abcd\"}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"patterns\": [\"abc\",\"bcd\",\"cde\"], \"word\": \"abcdef\"}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"patterns\": [\"a\",\"b\",\"c\",\"d\"], \"word\": \"acbda\"}",
+      "expected_output": "4"
+    },
+    {
+      "input": "{\"patterns\": [\"apple\",\"orange\",\"grape\"], \"word\": \"appleorange\"}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"patterns\": [\"aaaa\",\"aa\",\"a\"], \"word\": \"aaaaaaaaa\"}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"patterns\": [\"abc\",\"b\",\"c\",\"d\",\"e\"], \"word\": \"abcde\"}",
+      "expected_output": "5"
+    },
+    {
+      "input": "{\"patterns\": [\"e\",\"d\",\"c\",\"b\",\"a\"], \"word\": \"abcde\"}",
+      "expected_output": "5"
+    },
+    {
+      "input": "{\"patterns\": [\"topcoder\",\"coder\",\"top\"], \"word\": \"topcoder\"}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"patterns\": [\"topcoder\",\"coder\",\"top\",\"programming\"], \"word\": \"topcoder\"}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"patterns\": [\"a\",\"ab\",\"abc\",\"abcd\"], \"word\": \"abc\"}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"patterns\": [\"xyz\",\"xy\",\"yz\",\"z\"], \"word\": \"xyz\"}",
+      "expected_output": "4"
+    },
+    {
+      "input": "{\"patterns\": [\"racecar\",\"car\",\"race\"], \"word\": \"racecar\"}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"patterns\": [\"level\"], \"word\": \"madam\"}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"patterns\": [\"aba\",\"bab\"], \"word\": \"ababa\"}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"patterns\": [\"x\"], \"word\": \"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\"}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"patterns\": [\"xyz\",\"yz\",\"z\"], \"word\": \"xyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyzxyz\"}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"patterns\": [\"teststring\",\"stringtest\",\"test\"], \"word\": \"teststringtest\"}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"patterns\": [\"z\",\"y\",\"x\",\"w\"], \"word\": \"zyxw\"}",
+      "expected_output": "4"
+    },
+    {
+      "input": "{\"patterns\": [\"aaaaaaaaaa\",\"bbbbbbbbbb\",\"cccccccccc\"], \"word\": \"aaaaaaaaaabbbbbbbbbbcccccccccc\"}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"patterns\": [\"aaaaaaaaaa\",\"bbbbbbbbbb\"], \"word\": \"cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\"}",
+      "expected_output": "0"
+    }
+  ]
+}

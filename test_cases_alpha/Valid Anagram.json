@@ -1,0 +1,108 @@
+{
+  "test_cases": [
+    {
+      "input": "s = \"anagram\", t = \"nagaram\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"rat\", t = \"car\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"listen\", t = \"silent\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"hello\", t = \"olleh\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"a\", t = \"a\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"a\", t = \"b\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"ab\", t = \"ba\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"ab\", t = \"ac\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"aa\", t = \"aa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aa\", t = \"ab\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"aabb\", t = \"bbaa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aabbc\", t = \"bacab\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aabb\", t = \"aaab\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abc\", t = \"abcd\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcd\", t = \"abc\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"topcoderopen\", t = \"coderopenopt\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"programming\", t = \"grammingpro\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"race\", t = \"care\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"debitcard\", t = \"badcredit\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aabc\", t = \"abca\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aabc\", t = \"abbc\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcde\", t = \"abcdf\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"aaaaaa\", t = \"aaaaaa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyz\", t = \"zyxwuvtsrqponmlkjihgfedcba\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyz\", t = \"abcdefghijklmnopqrstuvwxyza\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"zxcvbnmasdfghjklqwertyuiop\", t = \"poiuytrewqasdfghjklmnbvcxz\"",
+      "expected_output": "true"
+    }
+  ]
+}

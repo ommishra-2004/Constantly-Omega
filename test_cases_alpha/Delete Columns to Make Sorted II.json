@@ -1,0 +1,108 @@
+{
+  "test_cases": [
+    {
+      "input": "[\"a\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[\"abcdefgh\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[\"a\",\"b\",\"c\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[\"aa\",\"ab\",\"ac\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[\"abc\",\"abc\",\"abc\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[\"ax\",\"by\",\"cz\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[\"appleza\",\"applyzb\",\"apriczc\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[\"top\",\"tqp\",\"trq\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[\"b\",\"a\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"zyx\",\"wvu\",\"tsr\"]",
+      "expected_output": "3"
+    },
+    {
+      "input": "[\"cba\",\"bac\",\"acb\"]",
+      "expected_output": "3"
+    },
+    {
+      "input": "[\"ca\",\"bb\",\"ac\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"zb\",\"yc\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"banana\",\"apple\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"cde\",\"ade\",\"bde\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"abz\",\"aby\",\"acx\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"aaz\",\"aay\",\"abx\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"axc\",\"abc\",\"ayc\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"az\",\"ax\",\"by\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"bac\",\"aab\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"za\",\"yb\",\"xc\",\"wd\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"ab\",\"aa\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"aa\",\"ba\",\"ab\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[\"zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz\",\"yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy\"]",
+      "expected_output": "100"
+    },
+    {
+      "input": "[\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab\",\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"]",
+      "expected_output": "1"
+    }
+  ]
+}

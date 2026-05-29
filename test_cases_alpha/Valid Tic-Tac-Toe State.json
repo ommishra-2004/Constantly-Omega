@@ -1,0 +1,200 @@
+{
+  "test_cases": [
+    {
+      "input": "[\"   \",\"   \",\"   \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"X  \",\"   \",\"   \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"XO \",\"   \",\"   \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"XOX\",\"OX \",\"   \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"XOX\",\"O O\",\"XOX\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"O  \",\"   \",\"   \"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"XOX\",\"OXO\",\"OXX\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"XXX\",\"OOO\",\"XOO\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"XOX\",\"OOO\",\"X  \"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"XXX\",\"OOO\",\"   \"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"XOX\",\"OXX\",\"XOO\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"XOO\",\"X X\",\"O O\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"XXX\",\"O O\",\"   \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\" O \",\"XXX\",\" O \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\" O \",\" O \",\"XXX\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"XOO\",\"X  \",\"X  \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"OX \",\"OX \",\"O X\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"OXX\",\"O X\",\"X  \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"XOO\",\" OX\",\"  X\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"OO \",\" OX\",\"X  \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"OOO\",\"X X\",\"   \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"X X\",\"OOO\",\"   \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"   \",\"X X\",\"OOO\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"OX \",\"OX \",\"O  \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"XO \",\"XOX\",\"XO \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"XXO\",\"X O\",\"  O\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"OXX\",\" OO\",\"  O\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"XXO\",\" O \",\"O  \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"XOX\",\"OXO\",\"OXX\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"OXX\",\"XOX\",\"XOO\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"XOX\",\"OXO\",\"XXO\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"XOX\",\"XOO\",\"XOX\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"XOX\",\"OOX\",\"XOX\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"XOX\",\" X \",\"   \"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"X O\",\"XOX\",\"OXO\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"X X\",\"OOO\",\"X  \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"XOX\",\"OXO\",\" X \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"XOX\",\"OXO\",\" XX\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"X  \",\"   \",\"   \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"XX \",\"O  \",\"   \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"XOX\",\"X  \",\"O  \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"XOX\",\"XOX\",\"O  \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"XOX\",\"XOX\",\"OX \"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"XX \",\"   \",\"   \"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"XXO\",\" X \",\"   \"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"XOX\",\"XX \",\" O \"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"OX \",\"O  \",\"   \"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"XOO\",\"O X\",\"   \"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"XOX\",\"XOO\",\"O  \"]",
+      "expected_output": "false"
+    }
+  ]
+}

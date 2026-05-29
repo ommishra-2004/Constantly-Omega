@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": "z"
+    },
+    {
+      "input": "b",
+      "expected_output": "a"
+    },
+    {
+      "input": "z",
+      "expected_output": "y"
+    },
+    {
+      "input": "aa",
+      "expected_output": "az"
+    },
+    {
+      "input": "ab",
+      "expected_output": "aa"
+    },
+    {
+      "input": "ba",
+      "expected_output": "aa"
+    },
+    {
+      "input": "bb",
+      "expected_output": "aa"
+    },
+    {
+      "input": "aaa",
+      "expected_output": "aaz"
+    },
+    {
+      "input": "aab",
+      "expected_output": "aaa"
+    },
+    {
+      "input": "aba",
+      "expected_output": "aaa"
+    },
+    {
+      "input": "baa",
+      "expected_output": "aaa"
+    },
+    {
+      "input": "az",
+      "expected_output": "ay"
+    },
+    {
+      "input": "za",
+      "expected_output": "yz"
+    },
+    {
+      "input": "zz",
+      "expected_output": "yy"
+    },
+    {
+      "input": "abcde",
+      "expected_output": "aabcd"
+    },
+    {
+      "input": "bcdef",
+      "expected_output": "abcde"
+    },
+    {
+      "input": "zyxw",
+      "expected_output": "yxwv"
+    },
+    {
+      "input": "cbabc",
+      "expected_output": "baabc"
+    },
+    {
+      "input": "acbbc",
+      "expected_output": "abaab"
+    },
+    {
+      "input": "leetcode",
+      "expected_output": "kddsbncd"
+    },
+    {
+      "input": "topcoderopen",
+      "expected_output": "snobncdeno"
+    },
+    {
+      "input": "contest",
+      "expected_output": "bnosdrs"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaz"
+    },
+    {
+      "input": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "input": "abracadabra",
+      "expected_output": "aaqacadabra"
+    },
+    {
+      "input": "apple",
+      "expected_output": "aookd"
+    },
+    {
+      "input": "banana",
+      "expected_output": "aazana"
+    },
+    {
+      "input": "programming",
+      "expected_output": "oqnfqjcljmf"
+    },
+    {
+      "input": "xyzabc",
+      "expected_output": "wxyabc"
+    },
+    {
+      "input": "abczzz",
+      "expected_output": "aabyyy"
+    },
+    {
+      "input": "aabccdeffedcba",
+      "expected_output": "aaabbbccddeeffeecbaa"
+    },
+    {
+      "input": "x",
+      "expected_output": "w"
+    },
+    {
+      "input": "bzzb",
+      "expected_output": "ayya"
+    },
+    {
+      "input": "top",
+      "expected_output": "sno"
+    },
+    {
+      "input": "bbbaaabbb",
+      "expected_output": "aaaaabbb"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "input": "zyxwzyxw",
+      "expected_output": "yxwvzyxw"
+    },
+    {
+      "input": "xyzxyzxyz",
+      "expected_output": "wxyxyzxyz"
+    },
+    {
+      "input": "zzzaaazzz",
+      "expected_output": "yyyaaaazzz"
+    },
+    {
+      "input": "racecar",
+      "expected_output": "qzbdbzq"
+    },
+    {
+      "input": "zbbzz",
+      "expected_output": "yaayy"
+    },
+    {
+      "input": "cba",
+      "expected_output": "baa"
+    },
+    {
+      "input": "aaacccbbb",
+      "expected_output": "aaabbbaaa"
+    },
+    {
+      "input": "abcabc",
+      "expected_output": "aababc"
+    },
+    {
+      "input": "zazaz",
+      "expected_output": "yazaz"
+    },
+    {
+      "input": "zzzaaa",
+      "expected_output": "yyyaaa"
+    },
+    {
+      "input": "aaabbb",
+      "expected_output": "aaaaaa"
+    },
+    {
+      "input": "bbbaaa",
+      "expected_output": "aaaaaa"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaz"
+    },
+    {
+      "input": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ]
+}

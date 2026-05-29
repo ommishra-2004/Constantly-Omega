@@ -1,0 +1,124 @@
+{
+  "test_cases": [
+    {
+      "input": "{\"licensePlate\": \"1s3 PSt\", \"words\": [\"step\",\"steps\",\"stripe\",\"stepple\"]}",
+      "expected_output": "steps"
+    },
+    {
+      "input": "{\"licensePlate\": \"1s3 456\", \"words\": [\"looks\",\"pest\",\"stew\",\"show\"]}",
+      "expected_output": "pest"
+    },
+    {
+      "input": "{\"licensePlate\": \"A\", \"words\": [\"a\", \"apple\", \"banana\"]}",
+      "expected_output": "a"
+    },
+    {
+      "input": "{\"licensePlate\": \"B\", \"words\": [\"cab\", \"bad\", \"bab\"]}",
+      "expected_output": "bad"
+    },
+    {
+      "input": "{\"licensePlate\": \"ab\", \"words\": [\"cab\", \"baca\", \"aab\"]}",
+      "expected_output": "cab"
+    },
+    {
+      "input": "{\"licensePlate\": \"aa\", \"words\": [\"a\", \"banana\", \"apple\", \"cat\"]}",
+      "expected_output": "banana"
+    },
+    {
+      "input": "{\"licensePlate\": \"aBc 12c\", \"words\": [\"abccdef\", \"caaacab\", \"cbca\", \"abccc\"]}",
+      "expected_output": "cbca"
+    },
+    {
+      "input": "{\"licensePlate\": \"123 456\", \"words\": [\"a\", \"b\", \"c\", \"d\"]}",
+      "expected_output": "a"
+    },
+    {
+      "input": "{\"licensePlate\": \"   \", \"words\": [\"cat\", \"dog\", \"ant\"]}",
+      "expected_output": "ant"
+    },
+    {
+      "input": "{\"licensePlate\": \"aBc\", \"words\": [\"abc\", \"Abc\", \"aBc\", \"ABC\", \"bca\"]}",
+      "expected_output": "abc"
+    },
+    {
+      "input": "{\"licensePlate\": \"abcdefg\", \"words\": [\"abcdefg\", \"abccdefg\", \"abcdefgh\"]}",
+      "expected_output": "abcdefg"
+    },
+    {
+      "input": "{\"licensePlate\": \"a1b2c3d\", \"words\": [\"abcd\", \"abcde\", \"abdc\"]}",
+      "expected_output": "abcd"
+    },
+    {
+      "input": "{\"licensePlate\": \"xyz\", \"words\": [\"xyzabcdefghijkl\", \"xyz\", \"xyza\"]}",
+      "expected_output": "xyz"
+    },
+    {
+      "input": "{\"licensePlate\": \"s\", \"words\": [\"step\", \"stew\", \"show\", \"soup\"]}",
+      "expected_output": "step"
+    },
+    {
+      "input": "{\"licensePlate\": \"a\", \"words\": [\"car\", \"dog\", \"apple\"]}",
+      "expected_output": "car"
+    },
+    {
+      "input": "{\"licensePlate\": \"q\", \"words\": [\"apple\", \"banana\", \"orange\", \"queen\"]}",
+      "expected_output": "queen"
+    },
+    {
+      "input": "{\"licensePlate\": \"cat\", \"words\": [\"catastrophe\", \"catalog\", \"catamaran\"]}",
+      "expected_output": "catalog"
+    },
+    {
+      "input": "{\"licensePlate\": \"qz\", \"words\": [\"quiz\", \"jazz\", \"quizza\"]}",
+      "expected_output": "quiz"
+    },
+    {
+      "input": "{\"licensePlate\": \"aeiou\", \"words\": [\"beautiful\", \"education\", \"automobile\"]}",
+      "expected_output": "beautiful"
+    },
+    {
+      "input": "{\"licensePlate\": \"bcdf\", \"words\": [\"blackbird\", \"backdrop\", \"football\"]}",
+      "expected_output": "backdrop"
+    },
+    {
+      "input": "{\"licensePlate\": \"AaBbCc\", \"words\": [\"abc\", \"abcc\", \"aabbcc\", \"bac\"]}",
+      "expected_output": "abc"
+    },
+    {
+      "input": "{\"licensePlate\": \"AaA\", \"words\": [\"a\", \"aa\", \"aaa\", \"aaaa\"]}",
+      "expected_output": "aaa"
+    },
+    {
+      "input": "{\"licensePlate\": \"z1 2XyZ\", \"words\": [\"xyz\", \"xyzx\", \"zyx\", \"xzyz\"]}",
+      "expected_output": "xzyz"
+    },
+    {
+      "input": "{\"licensePlate\": \"p\", \"words\": [\"apple\", \"banana\", \"orange\", \"grape\"]}",
+      "expected_output": "grape"
+    },
+    {
+      "input": "{\"licensePlate\": \"p\", \"words\": [\"pear\", \"banana\", \"orange\", \"grape\"]}",
+      "expected_output": "pear"
+    },
+    {
+      "input": "{\"licensePlate\": \"a\", \"words\": [\"apple\", \"banana\", \"avocado\"]}",
+      "expected_output": "apple"
+    },
+    {
+      "input": "{\"licensePlate\": \"dog\", \"words\": [\"do\", \"go\", \"god\", \"doggy\"]}",
+      "expected_output": "god"
+    },
+    {
+      "input": "{\"licensePlate\": \"R\", \"words\": [\"r\", \"rhythm\", \"running\"]}",
+      "expected_output": "r"
+    },
+    {
+      "input": "{\"licensePlate\": \"Z\", \"words\": [\"zebra\", \"apple\", \"zoo\"]}",
+      "expected_output": "zoo"
+    },
+    {
+      "input": "{\"licensePlate\": \"  P  \", \"words\": [\"peach\", \"apple\", \"grape\"]}",
+      "expected_output": "peach"
+    }
+  ]
+}

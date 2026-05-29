@@ -1,0 +1,124 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": "a"
+    },
+    {
+      "input": "aa",
+      "expected_output": "a"
+    },
+    {
+      "input": "b",
+      "expected_output": "b"
+    },
+    {
+      "input": "bb",
+      "expected_output": "b"
+    },
+    {
+      "input": "z",
+      "expected_output": "z"
+    },
+    {
+      "input": "az",
+      "expected_output": "az"
+    },
+    {
+      "input": "za",
+      "expected_output": "za"
+    },
+    {
+      "input": "abc",
+      "expected_output": "abc"
+    },
+    {
+      "input": "cba",
+      "expected_output": "cba"
+    },
+    {
+      "input": "aaab",
+      "expected_output": "ab"
+    },
+    {
+      "input": "abccba",
+      "expected_output": "cba"
+    },
+    {
+      "input": "aabcbbca",
+      "expected_output": "ba"
+    },
+    {
+      "input": "abcd",
+      "expected_output": "abcd"
+    },
+    {
+      "input": "topcoderopen",
+      "expected_output": "ope"
+    },
+    {
+      "input": "mississippi",
+      "expected_output": "sip"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "abcdefghijklmnopqrstuvwxyz"
+    },
+    {
+      "input": "zyxwutsrqponmlkjihgfedcba",
+      "expected_output": "zyxwutsrqponmlkjihgfedcba"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyza",
+      "expected_output": "a"
+    },
+    {
+      "input": "zyxwutsrqponmlkjihgfedcbaz",
+      "expected_output": "z"
+    },
+    {
+      "input": "banana",
+      "expected_output": "na"
+    },
+    {
+      "input": "zzzaacccaaa",
+      "expected_output": "a"
+    },
+    {
+      "input": "racecar",
+      "expected_output": "car"
+    },
+    {
+      "input": "level",
+      "expected_output": "el"
+    },
+    {
+      "input": "abacaba",
+      "expected_output": "a"
+    },
+    {
+      "input": "aaaaaa",
+      "expected_output": "a"
+    },
+    {
+      "input": "ababa",
+      "expected_output": "a"
+    },
+    {
+      "input": "xxxxxxxxxyyzzz",
+      "expected_output": "xyz"
+    },
+    {
+      "input": "zzzyyyxxx",
+      "expected_output": "zyx"
+    },
+    {
+      "input": "abcabcabc",
+      "expected_output": "abc"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "a"
+    }
+  ]
+}

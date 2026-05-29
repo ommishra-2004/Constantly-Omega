@@ -1,0 +1,72 @@
+{
+  "test_cases": [
+    {
+      "input": "names = [\"Alice\"], heights = [100]",
+      "expected_output": "[\"Alice\"]"
+    },
+    {
+      "input": "names = [\"Z\"], heights = [1]",
+      "expected_output": "[\"Z\"]"
+    },
+    {
+      "input": "names = [\"A\"], heights = [100000]",
+      "expected_output": "[\"A\"]"
+    },
+    {
+      "input": "names = [\"Bob\", \"Alice\"], heights = [170, 180]",
+      "expected_output": "[\"Alice\", \"Bob\"]"
+    },
+    {
+      "input": "names = [\"Alice\", \"Bob\"], heights = [180, 170]",
+      "expected_output": "[\"Alice\", \"Bob\"]"
+    },
+    {
+      "input": "names = [\"Shorty\", \"TallGuy\"], heights = [1, 100000]",
+      "expected_output": "[\"TallGuy\", \"Shorty\"]"
+    },
+    {
+      "input": "names = [\"Mary\",\"John\",\"Emma\"], heights = [180,165,170]",
+      "expected_output": "[\"Mary\",\"Emma\",\"John\"]"
+    },
+    {
+      "input": "names = [\"Alice\",\"Bob\",\"Bob\"], heights = [155,185,150]",
+      "expected_output": "[\"Bob\",\"Alice\",\"Bob\"]"
+    },
+    {
+      "input": "names = [\"X\", \"Y\", \"Z\"], heights = [300, 200, 100]",
+      "expected_output": "[\"X\", \"Y\", \"Z\"]"
+    },
+    {
+      "input": "names = [\"X\", \"Y\", \"Z\"], heights = [100, 200, 300]",
+      "expected_output": "[\"Z\", \"Y\", \"X\"]"
+    },
+    {
+      "input": "names = [\"Alpha\", \"Beta\", \"Gamma\", \"Delta\"], heights = [160, 190, 170, 180]",
+      "expected_output": "[\"Beta\", \"Delta\", \"Gamma\", \"Alpha\"]"
+    },
+    {
+      "input": "names = [\"a\", \"BB\", \"cCC\", \"DDDD\", \"eEEEE\"], heights = [100, 120, 110, 140, 130]",
+      "expected_output": "[\"DDDD\", \"eEEEE\", \"BB\", \"cCC\", \"a\"]"
+    },
+    {
+      "input": "names = [\"P1\", \"P2\", \"P3\", \"P4\", \"P5\"], heights = [10, 99990, 50000, 5, 100000]",
+      "expected_output": "[\"P5\", \"P2\", \"P3\", \"P1\", \"P4\"]"
+    },
+    {
+      "input": "names = [\"John\", \"Mary\", \"Peter\", \"John\", \"Anna\", \"Zoe\"], heights = [180, 165, 175, 170, 160, 190]",
+      "expected_output": "[\"Zoe\", \"John\", \"Peter\", \"John\", \"Mary\", \"Anna\"]"
+    },
+    {
+      "input": "names = [\"A\", \"B\", \"C\", \"D\", \"E\", \"F\", \"G\"], heights = [70, 60, 50, 40, 30, 20, 10]",
+      "expected_output": "[\"A\", \"B\", \"C\", \"D\", \"E\", \"F\", \"G\"]"
+    },
+    {
+      "input": "names = [\"NameOneIsHere\", \"NameTwoIsHere\", \"NameThreeIsHere\", \"NameFourIsHere\", \"NameFiveIsHere\", \"NameSixIsHere\", \"NameSevenIsHere\"], heights = [100, 110, 120, 130, 140, 150, 160]",
+      "expected_output": "[\"NameSevenIsHere\", \"NameSixIsHere\", \"NameFiveIsHere\", \"NameFourIsHere\", \"NameThreeIsHere\", \"NameTwoIsHere\", \"NameOneIsHere\"]"
+    },
+    {
+      "input": "names = [\"apple\", \"banana\", \"cherry\", \"date\", \"elderberry\", \"fig\", \"grape\", \"honeydew\", \"kiwi\", \"lemon\"], heights = [105, 190, 115, 180, 125, 170, 135, 160, 145, 150]",
+      "expected_output": "[\"banana\", \"date\", \"fig\", \"honeydew\", \"lemon\", \"kiwi\", \"grape\", \"elderberry\", \"cherry\", \"apple\"]"
+    }
+  ]
+}

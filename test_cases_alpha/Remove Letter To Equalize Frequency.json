@@ -1,0 +1,136 @@
+{
+  "test_cases": [
+    {
+      "input": "abcc",
+      "expected_output": "true"
+    },
+    {
+      "input": "aazz",
+      "expected_output": "false"
+    },
+    {
+      "input": "aa",
+      "expected_output": "true"
+    },
+    {
+      "input": "ab",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaa",
+      "expected_output": "true"
+    },
+    {
+      "input": "abc",
+      "expected_output": "true"
+    },
+    {
+      "input": "aab",
+      "expected_output": "true"
+    },
+    {
+      "input": "abb",
+      "expected_output": "true"
+    },
+    {
+      "input": "aabb",
+      "expected_output": "false"
+    },
+    {
+      "input": "aabbb",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaabb",
+      "expected_output": "false"
+    },
+    {
+      "input": "aabbc",
+      "expected_output": "true"
+    },
+    {
+      "input": "abccc",
+      "expected_output": "false"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyza",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzaa",
+      "expected_output": "false"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "expected_output": "false"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "expected_output": "false"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc",
+      "expected_output": "false"
+    },
+    {
+      "input": "aabccd",
+      "expected_output": "false"
+    },
+    {
+      "input": "aaabbbc",
+      "expected_output": "true"
+    },
+    {
+      "input": "topcoderopen",
+      "expected_output": "true"
+    },
+    {
+      "input": "topcoderopena",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabb",
+      "expected_output": "false"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabb",
+      "expected_output": "false"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabc",
+      "expected_output": "false"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc",
+      "expected_output": "false"
+    },
+    {
+      "input": "abcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcc",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabc",
+      "expected_output": "false"
+    },
+    {
+      "input": "aaabbbccc",
+      "expected_output": "false"
+    }
+  ]
+}

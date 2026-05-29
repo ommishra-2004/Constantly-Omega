@@ -1,0 +1,124 @@
+{
+  "test_cases": [
+    {
+      "input": "arrivalTime = 1, delayedTime = 1",
+      "expected_output": "2"
+    },
+    {
+      "input": "arrivalTime = 23, delayedTime = 1",
+      "expected_output": "0"
+    },
+    {
+      "input": "arrivalTime = 1, delayedTime = 24",
+      "expected_output": "1"
+    },
+    {
+      "input": "arrivalTime = 23, delayedTime = 24",
+      "expected_output": "23"
+    },
+    {
+      "input": "arrivalTime = 15, delayedTime = 5",
+      "expected_output": "20"
+    },
+    {
+      "input": "arrivalTime = 13, delayedTime = 11",
+      "expected_output": "0"
+    },
+    {
+      "input": "arrivalTime = 20, delayedTime = 3",
+      "expected_output": "23"
+    },
+    {
+      "input": "arrivalTime = 20, delayedTime = 4",
+      "expected_output": "0"
+    },
+    {
+      "input": "arrivalTime = 20, delayedTime = 5",
+      "expected_output": "1"
+    },
+    {
+      "input": "arrivalTime = 22, delayedTime = 2",
+      "expected_output": "0"
+    },
+    {
+      "input": "arrivalTime = 22, delayedTime = 3",
+      "expected_output": "1"
+    },
+    {
+      "input": "arrivalTime = 5, delayedTime = 19",
+      "expected_output": "0"
+    },
+    {
+      "input": "arrivalTime = 5, delayedTime = 20",
+      "expected_output": "1"
+    },
+    {
+      "input": "arrivalTime = 12, delayedTime = 12",
+      "expected_output": "0"
+    },
+    {
+      "input": "arrivalTime = 12, delayedTime = 13",
+      "expected_output": "1"
+    },
+    {
+      "input": "arrivalTime = 10, delayedTime = 10",
+      "expected_output": "20"
+    },
+    {
+      "input": "arrivalTime = 1, delayedTime = 2",
+      "expected_output": "3"
+    },
+    {
+      "input": "arrivalTime = 2, delayedTime = 1",
+      "expected_output": "3"
+    },
+    {
+      "input": "arrivalTime = 1, delayedTime = 22",
+      "expected_output": "23"
+    },
+    {
+      "input": "arrivalTime = 22, delayedTime = 1",
+      "expected_output": "23"
+    },
+    {
+      "input": "arrivalTime = 1, delayedTime = 23",
+      "expected_output": "0"
+    },
+    {
+      "input": "arrivalTime = 2, delayedTime = 22",
+      "expected_output": "0"
+    },
+    {
+      "input": "arrivalTime = 10, delayedTime = 14",
+      "expected_output": "0"
+    },
+    {
+      "input": "arrivalTime = 10, delayedTime = 15",
+      "expected_output": "1"
+    },
+    {
+      "input": "arrivalTime = 23, delayedTime = 23",
+      "expected_output": "22"
+    },
+    {
+      "input": "arrivalTime = 1, delayedTime = 12",
+      "expected_output": "13"
+    },
+    {
+      "input": "arrivalTime = 12, delayedTime = 1",
+      "expected_output": "13"
+    },
+    {
+      "input": "arrivalTime = 18, delayedTime = 6",
+      "expected_output": "0"
+    },
+    {
+      "input": "arrivalTime = 18, delayedTime = 7",
+      "expected_output": "1"
+    },
+    {
+      "input": "arrivalTime = 1, delayedTime = 15",
+      "expected_output": "16"
+    }
+  ]
+}

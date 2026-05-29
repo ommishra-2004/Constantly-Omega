@@ -1,0 +1,144 @@
+{
+  "test_cases": [
+    {
+      "input": "s = \"egg\", t = \"add\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"paper\", t = \"title\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"ab\", t = \"cd\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aab\", t = \"xxy\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aba\", t = \"cdc\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abc\", t = \"abc\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"a\", t = \"z\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"a\", t = \"a\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"ab\", t = \"ba\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"Aa\", t = \"Bb\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"123\", t = \"abc\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \" \", t = \"_\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"hello world\", t = \"abcde fghij\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"testtest\", t = \"bestbest\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aaaaa\", t = \"bbbbb\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"pattern\", t = \"xyzwuvz\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyz\", t = \"zyxwuvtsrqponmlkjihgfedcba\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"~!@#$\", t = \"`$%^&\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"racecar\", t = \"abccbaD\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"contribute\", t = \"distribute\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"foo\", t = \"bar\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"ab\", t = \"aa\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"aa\", t = \"ab\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"badc\", t = \"baba\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"apple\", t = \"pxxpe\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"Aa\", t = \"AA\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"!@!\", t = \"$%\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"banana\", t = \"applet\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"programming\", t = \"debuggingpr\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcdefgh\", t = \"ijklmnij\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"special\", t = \"spacial\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"baba\", t = \"badc\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"test\", t = \"best\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"aba\", t = \"xyz\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"zebra\", t = \"apple\"",
+      "expected_output": "false"
+    }
+  ]
+}

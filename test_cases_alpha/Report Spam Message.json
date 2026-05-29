@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "message=[\"a\"], bannedWords=[\"b\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"hello\",\"world\"], bannedWords=[\"foo\",\"bar\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"apple\",\"banana\",\"cherry\"], bannedWords=[\"orange\",\"grape\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"longwordtesta\",\"anotherlongword\"], bannedWords=[\"short\",\"evenlongerwordtestb\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"a\"], bannedWords=[\"a\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"hello\",\"world\"], bannedWords=[\"hello\",\"foo\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"programming\",\"is\",\"fun\"], bannedWords=[\"is\",\"not\",\"boring\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"wordone\",\"wordtwo\",\"wordthree\"], bannedWords=[\"wordtwo\",\"wordfour\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"a\",\"b\"], bannedWords=[\"a\",\"b\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"hello\",\"world\",\"test\"], bannedWords=[\"hello\",\"world\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"apple\",\"banana\",\"cherry\"], bannedWords=[\"apple\",\"cherry\",\"date\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"first\",\"second\",\"third\",\"fourth\"], bannedWords=[\"first\",\"third\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"a\",\"a\"], bannedWords=[\"a\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"spam\",\"ham\",\"spam\"], bannedWords=[\"spam\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"duplicate\",\"word\",\"duplicate\"], bannedWords=[\"duplicate\",\"unique\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"a\",\"b\",\"c\"], bannedWords=[\"a\",\"b\",\"c\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"spam\",\"spam\",\"spam\"], bannedWords=[\"spam\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"hello\",\"world\",\"hello\",\"spam\"], bannedWords=[\"hello\",\"world\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"ban\",\"this\",\"ban\",\"that\",\"ban\"], bannedWords=[\"ban\",\"this\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"a\",\"c\"], bannedWords=[\"a\",\"c\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"a\",\"a\"], bannedWords=[\"a\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"a\",\"b\",\"c\"], bannedWords=[\"d\",\"e\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"a\",\"b\",\"c\"], bannedWords=[\"b\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"abcdefghijklmno\",\"pqrstuvwxyzabcd\"], bannedWords=[\"abcdefghijklmno\",\"pqrstuvwxyzabcd\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"abcdefghijklmno\",\"abcdefghijklmno\"], bannedWords=[\"abcdefghijklmno\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"abcdefghijklmno\",\"pqrstuvwxyzabcd\"], bannedWords=[\"somethingelse\",\"notthisone\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"abcdefghijklmno\",\"pqrstuvwxyzabcd\"], bannedWords=[\"abcdefghijklmno\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"a\",\"b\"], bannedWords=[\"a\",\"a\",\"b\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"a\",\"c\"], bannedWords=[\"a\",\"b\",\"b\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"x\",\"y\",\"z\"], bannedWords=[\"x\",\"x\",\"y\",\"y\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"foo\",\"bar\",\"foo\"], bannedWords=[\"bar\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"foo\",\"bar\",\"foo\",\"baz\"], bannedWords=[\"bar\",\"baz\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"a\",\"b\",\"c\",\"d\",\"e\"], bannedWords=[\"a\",\"e\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"a\",\"b\",\"c\",\"d\",\"e\"], bannedWords=[\"x\",\"y\",\"z\",\"w\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"a\"], bannedWords=[\"a\",\"b\",\"c\",\"d\",\"e\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"a\",\"b\"], bannedWords=[\"a\",\"b\",\"c\",\"d\",\"e\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"a\",\"b\",\"c\"], bannedWords=[\"a\",\"b\",\"c\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"word\",\"another\"], bannedWords=[\"word\",\"another\",\"someother\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"a\"], bannedWords=[\"a\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"a\",\"b\"], bannedWords=[\"a\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"a\",\"a\"], bannedWords=[\"a\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"a\"], bannedWords=[\"a\",\"b\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"hello\",\"world\",\"leetcode\"], bannedWords=[\"world\",\"hello\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"hello\",\"programming\",\"fun\"], bannedWords=[\"world\",\"programming\",\"leetcode\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"apple\",\"applesauce\"], bannedWords=[\"apple\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"ban\",\"banned\"], bannedWords=[\"ban\",\"banned\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"banana\",\"bana\"], bannedWords=[\"banana\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "message=[\"a\",\"b\",\"c\",\"d\",\"a\",\"e\",\"f\",\"b\"], bannedWords=[\"a\",\"b\",\"x\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"thequickbrownfoxjumpsoverthelazydog\",\"quick\",\"brown\",\"fox\"], bannedWords=[\"quick\",\"fox\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "message=[\"one\",\"two\",\"three\",\"four\",\"five\",\"six\",\"seven\",\"eight\",\"nine\",\"ten\"], bannedWords=[\"one\",\"seven\",\"eleven\",\"twelve\"]",
+      "expected_output": "true"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "test_cases": [
+    {
+      "input": "start = \"_L__R__R_\", target = \"L______RR\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"R_L_\", target = \"__LR\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"_R\", target = \"R_\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"L_\", target = \"_L\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"R_\", target = \"_R\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"_L\", target = \"L_\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"_R\", target = \"R_\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"L_R_\", target = \"L_R_\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"___\", target = \"___\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"LR\", target = \"LR\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"L__\", target = \"__L\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"__L\", target = \"L__\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"L_L\", target = \"_LL\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"LL_\", target = \"_LL\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"L_L\", target = \"LL_\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"_L_L\", target = \"L__L\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"L__L\", target = \"_L_L\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"__R\", target = \"R__\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"R__\", target = \"__R\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"R_R\", target = \"RR_\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"_RR\", target = \"R_R\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"R_R\", target = \"_RR\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"_R_R\", target = \"R__R\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"R__R\", target = \"_R_R\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"R_L\", target = \"_RL\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"L_R\", target = \"_LR\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"L_R\", target = \"LR_\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"R_L\", target = \"RL_\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"_RL\", target = \"R_L\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"_LR\", target = \"L_R\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"R_L_R\", target = \"_RL_R\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"L_R_L\", target = \"L_RL_\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"L_RL_\", target = \"L_R_L\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"_R_L\", target = \"R__L\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"R__L\", target = \"_R_L\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"LR\", target = \"RL\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"L\", target = \"R\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"R\", target = \"L\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"L_\", target = \"R_\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"_R\", target = \"_L\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"L\", target = \"L\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"R\", target = \"R\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"_\", target = \"_\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"L\", target = \"_\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"_\", target = \"L\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"__L_R__\", target = \"L___R__\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"R__L_R\", target = \"__R_LR\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"_L_R_L_\", target = \"L__R__L\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"L_L_R_R\", target = \"LL__RR\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"LR_LR_LR_LR\", target = \"LR_LR_LR_LR\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "start = \"LR_LR_LR_LR\", target = \"_LR_LR_LR_LR\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "start = \"R_L_R_L_R_L\", target = \"_RL_RL_RL_\"",
+      "expected_output": "true"
+    }
+  ]
+}

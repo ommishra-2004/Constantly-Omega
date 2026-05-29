@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "nums=[5,1,4,1], indexDifference=2, valueDifference=4",
+      "expected_output": "[0,3]"
+    },
+    {
+      "input": "nums=[2,1], indexDifference=0, valueDifference=0",
+      "expected_output": "[0,0]"
+    },
+    {
+      "input": "nums=[1,2,3], indexDifference=2, valueDifference=4",
+      "expected_output": "[-1,-1]"
+    },
+    {
+      "input": "nums=[10], indexDifference=0, valueDifference=0",
+      "expected_output": "[0,0]"
+    },
+    {
+      "input": "nums=[10], indexDifference=1, valueDifference=0",
+      "expected_output": "[-1,-1]"
+    },
+    {
+      "input": "nums=[10], indexDifference=0, valueDifference=1",
+      "expected_output": "[-1,-1]"
+    },
+    {
+      "input": "nums=[10,20,30], indexDifference=0, valueDifference=0",
+      "expected_output": "[0,0]"
+    },
+    {
+      "input": "nums=[10,20,30], indexDifference=0, valueDifference=10",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "nums=[10,20,30], indexDifference=0, valueDifference=50",
+      "expected_output": "[-1,-1]"
+    },
+    {
+      "input": "nums=[0,50,25], indexDifference=0, valueDifference=50",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "nums=[10,20,30], indexDifference=1, valueDifference=0",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "nums=[10,20,30], indexDifference=2, valueDifference=0",
+      "expected_output": "[0,2]"
+    },
+    {
+      "input": "nums=[10,20,30], indexDifference=3, valueDifference=0",
+      "expected_output": "[-1,-1]"
+    },
+    {
+      "input": "nums=[1,10,2,9], indexDifference=3, valueDifference=7",
+      "expected_output": "[0,3]"
+    },
+    {
+      "input": "nums=[1,2,3,4,5], indexDifference=4, valueDifference=1",
+      "expected_output": "[0,4]"
+    },
+    {
+      "input": "nums=[10,10,10], indexDifference=3, valueDifference=0",
+      "expected_output": "[-1,-1]"
+    },
+    {
+      "input": "nums=[10,1,20,2,30], indexDifference=2, valueDifference=28",
+      "expected_output": "[1,4]"
+    },
+    {
+      "input": "nums=[50,0,49,1], indexDifference=2, valueDifference=49",
+      "expected_output": "[0,3]"
+    },
+    {
+      "input": "nums=[5,5,5,5], indexDifference=2, valueDifference=0",
+      "expected_output": "[0,2]"
+    },
+    {
+      "input": "nums=[5,5,5,5], indexDifference=2, valueDifference=1",
+      "expected_output": "[-1,-1]"
+    },
+    {
+      "input": "nums=[0,10,20,30,40,50], indexDifference=3, valueDifference=40",
+      "expected_output": "[0,4]"
+    },
+    {
+      "input": "nums=[50,40,30,20,10,0], indexDifference=3, valueDifference=40",
+      "expected_output": "[0,4]"
+    },
+    {
+      "input": "nums=[1,2,3], indexDifference=0, valueDifference=51",
+      "expected_output": "[-1,-1]"
+    },
+    {
+      "input": "nums=[10,20,30], indexDifference=1, valueDifference=25",
+      "expected_output": "[-1,-1]"
+    },
+    {
+      "input": "nums=[1,2,3], indexDifference=3, valueDifference=0",
+      "expected_output": "[-1,-1]"
+    },
+    {
+      "input": "nums=[1,50], indexDifference=2, valueDifference=0",
+      "expected_output": "[-1,-1]"
+    },
+    {
+      "input": "nums=[10,40,20,50,30], indexDifference=1, valueDifference=30",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "nums=[10,40,20,50,30], indexDifference=2, valueDifference=30",
+      "expected_output": "[0,3]"
+    },
+    {
+      "input": "nums=[10,40,20,50,30], indexDifference=4, valueDifference=30",
+      "expected_output": "[-1,-1]"
+    },
+    {
+      "input": "nums=[0,0,0,0,0,0,0,0,0,0], indexDifference=9, valueDifference=0",
+      "expected_output": "[0,9]"
+    },
+    {
+      "input": "nums=[0,0,0,0,0,0,0,0,0,0], indexDifference=9, valueDifference=1",
+      "expected_output": "[-1,-1]"
+    },
+    {
+      "input": "nums=[0,1,2,3,4,5,6,7,8,9], indexDifference=5, valueDifference=5",
+      "expected_output": "[0,5]"
+    },
+    {
+      "input": "nums=[9,8,7,6,5,4,3,2,1,0], indexDifference=5, valueDifference=5",
+      "expected_output": "[0,5]"
+    },
+    {
+      "input": "nums=[0,50,0,50,0,50,0,50,0,50], indexDifference=1, valueDifference=50",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "nums=[0,50,0,50,0,50,0,50,0,50], indexDifference=2, valueDifference=50",
+      "expected_output": "[-1,-1]"
+    },
+    {
+      "input": "nums=[25,25,25,25,25], indexDifference=0, valueDifference=0",
+      "expected_output": "[0,0]"
+    },
+    {
+      "input": "nums=[25,25,25,25,25], indexDifference=1, valueDifference=0",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "nums=[25,25,25,25,25], indexDifference=2, valueDifference=0",
+      "expected_output": "[0,2]"
+    },
+    {
+      "input": "nums=[25,25,25,25,25], indexDifference=3, valueDifference=0",
+      "expected_output": "[0,3]"
+    },
+    {
+      "input": "nums=[25,25,25,25,25], indexDifference=4, valueDifference=0",
+      "expected_output": "[0,4]"
+    },
+    {
+      "input": "nums=[25,25,25,25,25], indexDifference=5, valueDifference=0",
+      "expected_output": "[-1,-1]"
+    },
+    {
+      "input": "nums=[0,10,0,10,0,10,0,10,0,10], indexDifference=3, valueDifference=10",
+      "expected_output": "[0,3]"
+    },
+    {
+      "input": "nums=[10,0,10,0,10,0,10,0,10,0], indexDifference=3, valueDifference=10",
+      "expected_output": "[0,3]"
+    },
+    {
+      "input": "nums=[0,0,50,0,0], indexDifference=1, valueDifference=50",
+      "expected_output": "[0,2]"
+    },
+    {
+      "input": "nums=[0,0,50,0,0], indexDifference=2, valueDifference=50",
+      "expected_output": "[0,2]"
+    },
+    {
+      "input": "nums=[0,0,50,0,0], indexDifference=3, valueDifference=50",
+      "expected_output": "[-1,-1]"
+    },
+    {
+      "input": "nums=[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0], indexDifference=100, valueDifference=0",
+      "expected_output": "[-1,-1]"
+    },
+    {
+      "input": "nums=[0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50,0,50], indexDifference=99, valueDifference=50",
+      "expected_output": "[0,99]"
+    },
+    {
+      "input": "nums=[25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25], indexDifference=0, valueDifference=0",
+      "expected_output": "[0,0]"
+    },
+    {
+      "input": "nums=[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50], indexDifference=49, valueDifference=50",
+      "expected_output": "[0,50]"
+    }
+  ]
+}

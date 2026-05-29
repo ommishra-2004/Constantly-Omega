@@ -1,0 +1,140 @@
+{
+  "test_cases": [
+    {
+      "input": "candyType = [1,1]",
+      "expected_output": "1"
+    },
+    {
+      "input": "candyType = [1,2]",
+      "expected_output": "1"
+    },
+    {
+      "input": "candyType = [1,1,1,1]",
+      "expected_output": "1"
+    },
+    {
+      "input": "candyType = [1,1,2,2]",
+      "expected_output": "2"
+    },
+    {
+      "input": "candyType = [1,2,3,4]",
+      "expected_output": "2"
+    },
+    {
+      "input": "candyType = [1,1,2,3]",
+      "expected_output": "2"
+    },
+    {
+      "input": "candyType = [6,6,6,6]",
+      "expected_output": "1"
+    },
+    {
+      "input": "candyType = [1,1,1,1,1,1]",
+      "expected_output": "1"
+    },
+    {
+      "input": "candyType = [1,1,2,2,3,3]",
+      "expected_output": "3"
+    },
+    {
+      "input": "candyType = [1,2,3,4,5,6]",
+      "expected_output": "3"
+    },
+    {
+      "input": "candyType = [1,1,1,2,3,4]",
+      "expected_output": "3"
+    },
+    {
+      "input": "candyType = [1,1,1,1,2,2]",
+      "expected_output": "2"
+    },
+    {
+      "input": "candyType = [1,1,1,1,1,1,1,1]",
+      "expected_output": "1"
+    },
+    {
+      "input": "candyType = [1,1,2,2,3,3,4,4]",
+      "expected_output": "4"
+    },
+    {
+      "input": "candyType = [1,2,3,4,5,6,7,8]",
+      "expected_output": "4"
+    },
+    {
+      "input": "candyType = [1,1,2,2,3,3,4,5]",
+      "expected_output": "4"
+    },
+    {
+      "input": "candyType = [1,1,1,2,2,2,3,3]",
+      "expected_output": "3"
+    },
+    {
+      "input": "candyType = [-1,-1,-1,-1]",
+      "expected_output": "1"
+    },
+    {
+      "input": "candyType = [-1,-1,0,0]",
+      "expected_output": "2"
+    },
+    {
+      "input": "candyType = [-1,0,1,2]",
+      "expected_output": "2"
+    },
+    {
+      "input": "candyType = [-10,-5,0,5,10,15]",
+      "expected_output": "3"
+    },
+    {
+      "input": "candyType = [-10,-10,-5,-5,0,0]",
+      "expected_output": "3"
+    },
+    {
+      "input": "candyType = [-10,-10,-10,-5,-5,-5]",
+      "expected_output": "2"
+    },
+    {
+      "input": "candyType = [0,0,1,2]",
+      "expected_output": "2"
+    },
+    {
+      "input": "candyType = [1,1,1,...,1] (40 times)",
+      "expected_output": "1"
+    },
+    {
+      "input": "candyType = [1,1,2,2,...,20,20]",
+      "expected_output": "20"
+    },
+    {
+      "input": "candyType = [1,2,...,40]",
+      "expected_output": "20"
+    },
+    {
+      "input": "candyType = [1,1,1,1,2,2,2,2,...,10,10,10,10]",
+      "expected_output": "10"
+    },
+    {
+      "input": "candyType = [1,2,...,25, 1,1,...,1] (15 times '1')",
+      "expected_output": "20"
+    },
+    {
+      "input": "candyType = [1,1,1,...,1] (10000 times)",
+      "expected_output": "1"
+    },
+    {
+      "input": "candyType = [1,2,3,...,10000]",
+      "expected_output": "5000"
+    },
+    {
+      "input": "candyType = [1,1,2,2,...,5000,5000]",
+      "expected_output": "5000"
+    },
+    {
+      "input": "candyType = [1,1,2,2,...,4999,4999,5000,5000,5000,5000]",
+      "expected_output": "4999"
+    },
+    {
+      "input": "candyType = [1,2,3,...,5001, 1,1,...,1] (4999 times '1')",
+      "expected_output": "5000"
+    }
+  ]
+}

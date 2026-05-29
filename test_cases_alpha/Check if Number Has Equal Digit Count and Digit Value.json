@@ -1,0 +1,224 @@
+{
+  "test_cases": [
+    {
+      "input": "1210",
+      "expected_output": "true"
+    },
+    {
+      "input": "030",
+      "expected_output": "false"
+    },
+    {
+      "input": "1",
+      "expected_output": "true"
+    },
+    {
+      "input": "0",
+      "expected_output": "false"
+    },
+    {
+      "input": "10",
+      "expected_output": "false"
+    },
+    {
+      "input": "00",
+      "expected_output": "false"
+    },
+    {
+      "input": "20",
+      "expected_output": "false"
+    },
+    {
+      "input": "11",
+      "expected_output": "false"
+    },
+    {
+      "input": "121",
+      "expected_output": "true"
+    },
+    {
+      "input": "202",
+      "expected_output": "true"
+    },
+    {
+      "input": "000",
+      "expected_output": "false"
+    },
+    {
+      "input": "100",
+      "expected_output": "false"
+    },
+    {
+      "input": "300",
+      "expected_output": "false"
+    },
+    {
+      "input": "101",
+      "expected_output": "false"
+    },
+    {
+      "input": "2020",
+      "expected_output": "true"
+    },
+    {
+      "input": "0000",
+      "expected_output": "false"
+    },
+    {
+      "input": "1111",
+      "expected_output": "false"
+    },
+    {
+      "input": "4000",
+      "expected_output": "false"
+    },
+    {
+      "input": "0123",
+      "expected_output": "false"
+    },
+    {
+      "input": "21200",
+      "expected_output": "true"
+    },
+    {
+      "input": "00000",
+      "expected_output": "false"
+    },
+    {
+      "input": "12100",
+      "expected_output": "false"
+    },
+    {
+      "input": "50000",
+      "expected_output": "false"
+    },
+    {
+      "input": "11111",
+      "expected_output": "false"
+    },
+    {
+      "input": "321100",
+      "expected_output": "true"
+    },
+    {
+      "input": "600000",
+      "expected_output": "false"
+    },
+    {
+      "input": "012345",
+      "expected_output": "false"
+    },
+    {
+      "input": "101010",
+      "expected_output": "false"
+    },
+    {
+      "input": "4210100",
+      "expected_output": "true"
+    },
+    {
+      "input": "7000000",
+      "expected_output": "false"
+    },
+    {
+      "input": "0000000",
+      "expected_output": "false"
+    },
+    {
+      "input": "80000000",
+      "expected_output": "false"
+    },
+    {
+      "input": "12345670",
+      "expected_output": "false"
+    },
+    {
+      "input": "00000000",
+      "expected_output": "false"
+    },
+    {
+      "input": "11111111",
+      "expected_output": "false"
+    },
+    {
+      "input": "22222222",
+      "expected_output": "false"
+    },
+    {
+      "input": "71000000",
+      "expected_output": "false"
+    },
+    {
+      "input": "01234567",
+      "expected_output": "false"
+    },
+    {
+      "input": "521001000",
+      "expected_output": "true"
+    },
+    {
+      "input": "900000000",
+      "expected_output": "false"
+    },
+    {
+      "input": "000000000",
+      "expected_output": "false"
+    },
+    {
+      "input": "111111111",
+      "expected_output": "false"
+    },
+    {
+      "input": "6210001000",
+      "expected_output": "true"
+    },
+    {
+      "input": "1000000000",
+      "expected_output": "false"
+    },
+    {
+      "input": "0000000000",
+      "expected_output": "false"
+    },
+    {
+      "input": "1111111111",
+      "expected_output": "false"
+    },
+    {
+      "input": "9100000000",
+      "expected_output": "true"
+    },
+    {
+      "input": "122",
+      "expected_output": "false"
+    },
+    {
+      "input": "210",
+      "expected_output": "false"
+    },
+    {
+      "input": "102",
+      "expected_output": "false"
+    },
+    {
+      "input": "90",
+      "expected_output": "false"
+    },
+    {
+      "input": "01",
+      "expected_output": "false"
+    },
+    {
+      "input": "13",
+      "expected_output": "false"
+    },
+    {
+      "input": "2",
+      "expected_output": "false"
+    },
+    {
+      "input": "131",
+      "expected_output": "false"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "test_cases": [
+    {
+      "input": "6",
+      "expected_output": "9"
+    },
+    {
+      "input": "9",
+      "expected_output": "9"
+    },
+    {
+      "input": "66",
+      "expected_output": "96"
+    },
+    {
+      "input": "69",
+      "expected_output": "99"
+    },
+    {
+      "input": "96",
+      "expected_output": "99"
+    },
+    {
+      "input": "99",
+      "expected_output": "99"
+    },
+    {
+      "input": "666",
+      "expected_output": "966"
+    },
+    {
+      "input": "669",
+      "expected_output": "969"
+    },
+    {
+      "input": "696",
+      "expected_output": "996"
+    },
+    {
+      "input": "699",
+      "expected_output": "999"
+    },
+    {
+      "input": "966",
+      "expected_output": "996"
+    },
+    {
+      "input": "969",
+      "expected_output": "999"
+    },
+    {
+      "input": "996",
+      "expected_output": "999"
+    },
+    {
+      "input": "999",
+      "expected_output": "999"
+    },
+    {
+      "input": "6666",
+      "expected_output": "9666"
+    },
+    {
+      "input": "6669",
+      "expected_output": "9669"
+    },
+    {
+      "input": "6696",
+      "expected_output": "9696"
+    },
+    {
+      "input": "6699",
+      "expected_output": "9699"
+    },
+    {
+      "input": "6966",
+      "expected_output": "9966"
+    },
+    {
+      "input": "6969",
+      "expected_output": "9969"
+    },
+    {
+      "input": "6996",
+      "expected_output": "9996"
+    },
+    {
+      "input": "6999",
+      "expected_output": "9999"
+    },
+    {
+      "input": "9666",
+      "expected_output": "9966"
+    },
+    {
+      "input": "9669",
+      "expected_output": "9969"
+    },
+    {
+      "input": "9696",
+      "expected_output": "9996"
+    },
+    {
+      "input": "9699",
+      "expected_output": "9999"
+    },
+    {
+      "input": "9966",
+      "expected_output": "9996"
+    },
+    {
+      "input": "9969",
+      "expected_output": "9999"
+    },
+    {
+      "input": "9996",
+      "expected_output": "9999"
+    },
+    {
+      "input": "9999",
+      "expected_output": "9999"
+    }
+  ]
+}

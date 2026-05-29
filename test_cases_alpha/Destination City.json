@@ -1,0 +1,64 @@
+{
+  "test_cases": [
+    {
+      "input": "[[\"A\",\"B\"]]",
+      "expected_output": "B"
+    },
+    {
+      "input": "[[\"City1\",\"City2\"]]",
+      "expected_output": "City2"
+    },
+    {
+      "input": "[[\"London\",\"New York\"],[\"New York\",\"Lima\"],[\"Lima\",\"Sao Paulo\"]]",
+      "expected_output": "Sao Paulo"
+    },
+    {
+      "input": "[[\"B\",\"C\"],[\"D\",\"B\"],[\"C\",\"A\"]]",
+      "expected_output": "A"
+    },
+    {
+      "input": "[[\"A\",\"Z\"]]",
+      "expected_output": "Z"
+    },
+    {
+      "input": "[[\"Source\",\"Intermediate1\"],[\"Intermediate1\",\"Intermediate2\"],[\"Intermediate2\",\"Destination\"]]",
+      "expected_output": "Destination"
+    },
+    {
+      "input": "[[\"X\",\"Y\"],[\"Z\",\"X\"],[\"Y\",\"W\"]]",
+      "expected_output": "W"
+    },
+    {
+      "input": "[[\"a\",\"b\"],[\"b\",\"c\"],[\"c\",\"d\"],[\"d\",\"e\"],[\"e\",\"f\"]]",
+      "expected_output": "f"
+    },
+    {
+      "input": "[[\"PathStart\",\"MidPoint1\"],[\"MidPoint2\",\"PathEnd\"],[\"MidPoint1\",\"MidPoint2\"]]",
+      "expected_output": "PathEnd"
+    },
+    {
+      "input": "[[\"CityA\",\"CityB\"],[\"CityC\",\"CityD\"],[\"CityB\",\"CityC\"],[\"CityD\",\"CityE\"],[\"CityE\",\"CityF\"]]",
+      "expected_output": "CityF"
+    },
+    {
+      "input": "[[\"LongCityA1\",\"LongCityB2\"],[\"LongCityB2\",\"LongCityC3\"]]",
+      "expected_output": "LongCityC3"
+    },
+    {
+      "input": "[[\"New York\",\"San Francisco\"],[\"San Francisco\",\"Los Angeles\"],[\"Los Angeles\",\"Chicago\"]]",
+      "expected_output": "Chicago"
+    },
+    {
+      "input": "[[\"Rome\",\"Paris\"],[\"Paris\",\"MADRID\"],[\"MADRID\",\"Berlin\"]]",
+      "expected_output": "Berlin"
+    },
+    {
+      "input": "[[\"a\",\"x\"],[\"b\",\"y\"],[\"y\",\"z\"],[\"x\",\"b\"]]",
+      "expected_output": "z"
+    },
+    {
+      "input": "[[\"First\",\"Second\"],[\"Second\",\"Third\"],[\"Third\",\"Fourth\"],[\"Fourth\",\"Fifth\"],[\"Fifth\",\"Sixth\"],[\"Sixth\",\"Seventh\"],[\"Seventh\",\"Eighth\"],[\"Eighth\",\"Ninth\"],[\"Ninth\",\"Tenth\"],[\"Tenth\",\"Eleventh\"]]",
+      "expected_output": "Eleventh"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "nums = [5], target = 5",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums = [5], target = 0",
+      "expected_output": "-1"
+    },
+    {
+      "input": "nums = [-5], target = -5",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums = [1,2], target = 1",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums = [2,1], target = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [2,1], target = 3",
+      "expected_output": "-1"
+    },
+    {
+      "input": "nums = [1,2,3], target = 2",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [3,1,2], target = 3",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums = [2,3,1], target = 1",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums = [2,3,1], target = 0",
+      "expected_output": "-1"
+    },
+    {
+      "input": "nums = [4,5,6,7,0,1,2], target = 0",
+      "expected_output": "4"
+    },
+    {
+      "input": "nums = [4,5,6,7,0,1,2], target = 3",
+      "expected_output": "-1"
+    },
+    {
+      "input": "nums = [0,1,2,4,5,6,7], target = 4",
+      "expected_output": "3"
+    },
+    {
+      "input": "nums = [0,1,2,4,5,6,7], target = 7",
+      "expected_output": "6"
+    },
+    {
+      "input": "nums = [0,1,2,4,5,6,7], target = 3",
+      "expected_output": "-1"
+    },
+    {
+      "input": "nums = [7,0,1,2,3,4,5,6], target = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [7,0,1,2,3,4,5,6], target = 7",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums = [2,3,4,5,6,7,0,1], target = 1",
+      "expected_output": "7"
+    },
+    {
+      "input": "nums = [2,3,4,5,6,7,0,1], target = 0",
+      "expected_output": "6"
+    },
+    {
+      "input": "nums = [5,6,7,0,1,2,3,4], target = 0",
+      "expected_output": "3"
+    },
+    {
+      "input": "nums = [5,6,7,0,1,2,3,4], target = 5",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums = [5,6,7,0,1,2,3,4], target = 4",
+      "expected_output": "7"
+    },
+    {
+      "input": "nums = [-5,-4,-3,-2,-1,0], target = -3",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums = [-5,-4,-3,-2,-1,0], target = 1",
+      "expected_output": "-1"
+    },
+    {
+      "input": "nums = [0,-5,-4,-3,-2,-1], target = -4",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums = [0,-5,-4,-3,-2,-1], target = 0",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums = [-2,-1,0,-5,-4,-3], target = -1",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [-2,-1,0,-5,-4,-3], target = -3",
+      "expected_output": "5"
+    },
+    {
+      "input": "nums = [-10000,-5000,0,5000,10000], target = -10000",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums = [-10000,-5000,0,5000,10000], target = 10000",
+      "expected_output": "4"
+    },
+    {
+      "input": "nums = [5000,10000,-10000,-5000,0], target = -10000",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums = [5000,10000,-10000,-5000,0], target = 10000",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [5000,10000,-10000,-5000,0], target = 1",
+      "expected_output": "-1"
+    },
+    {
+      "input": "nums = [5000,10000,-10000,-5000,0], target = -10001",
+      "expected_output": "-1"
+    },
+    {
+      "input": "nums = [10,12,14,16,18,20,0,2,4,6,8], target = 0",
+      "expected_output": "6"
+    },
+    {
+      "input": "nums = [10,12,14,16,18,20,0,2,4,6,8], target = 10",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums = [10,12,14,16,18,20,0,2,4,6,8], target = 8",
+      "expected_output": "10"
+    },
+    {
+      "input": "nums = [10,12,14,16,18,20,0,2,4,6,8], target = 11",
+      "expected_output": "-1"
+    },
+    {
+      "input": "nums = [10,12,14,16,18,20,0,2,4,6,8], target = 1",
+      "expected_output": "-1"
+    },
+    {
+      "input": "nums = [10,12,14,16,18,20,0,2,4,6,8], target = 21",
+      "expected_output": "-1"
+    },
+    {
+      "input": "nums = [3,4,5,1,2], target = 1",
+      "expected_output": "3"
+    },
+    {
+      "input": "nums = [3,4,5,1,2], target = 5",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums = [3,4,5,1,2], target = 6",
+      "expected_output": "-1"
+    },
+    {
+      "input": "nums = [3,4,5,1,2], target = 0",
+      "expected_output": "-1"
+    },
+    {
+      "input": "nums = [6,7,8,9,1,2,3,4,5], target = 8",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums = [6,7,8,9,1,2,3,4,5], target = 3",
+      "expected_output": "6"
+    },
+    {
+      "input": "nums = [6,7,8,9,1,2,3,4,5], target = 9",
+      "expected_output": "3"
+    },
+    {
+      "input": "nums = [6,7,8,9,1,2,3,4,5], target = 1",
+      "expected_output": "4"
+    },
+    {
+      "input": "nums = [6,7,8,9,1,2,3,4,5], target = 0",
+      "expected_output": "-1"
+    },
+    {
+      "input": "nums = [6,7,8,9,1,2,3,4,5], target = 10",
+      "expected_output": "-1"
+    }
+  ]
+}

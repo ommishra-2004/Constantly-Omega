@@ -1,0 +1,132 @@
+{
+  "test_cases": [
+    {
+      "input": "low = 0, high = 0",
+      "expected_output": "0"
+    },
+    {
+      "input": "low = 0, high = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "low = 1, high = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "low = 0, high = 2",
+      "expected_output": "1"
+    },
+    {
+      "input": "low = 1, high = 2",
+      "expected_output": "1"
+    },
+    {
+      "input": "low = 2, high = 2",
+      "expected_output": "0"
+    },
+    {
+      "input": "low = 3, high = 7",
+      "expected_output": "3"
+    },
+    {
+      "input": "low = 8, high = 10",
+      "expected_output": "1"
+    },
+    {
+      "input": "low = 2, high = 5",
+      "expected_output": "2"
+    },
+    {
+      "input": "low = 3, high = 6",
+      "expected_output": "2"
+    },
+    {
+      "input": "low = 4, high = 8",
+      "expected_output": "2"
+    },
+    {
+      "input": "low = 5, high = 9",
+      "expected_output": "3"
+    },
+    {
+      "input": "low = 1000000000, high = 1000000000",
+      "expected_output": "0"
+    },
+    {
+      "input": "low = 999999999, high = 999999999",
+      "expected_output": "1"
+    },
+    {
+      "input": "low = 999999999, high = 1000000000",
+      "expected_output": "1"
+    },
+    {
+      "input": "low = 999999998, high = 999999999",
+      "expected_output": "1"
+    },
+    {
+      "input": "low = 999999998, high = 1000000000",
+      "expected_output": "1"
+    },
+    {
+      "input": "low = 0, high = 1000000000",
+      "expected_output": "500000000"
+    },
+    {
+      "input": "low = 1, high = 1000000000",
+      "expected_output": "500000000"
+    },
+    {
+      "input": "low = 0, high = 999999999",
+      "expected_output": "500000000"
+    },
+    {
+      "input": "low = 1, high = 999999999",
+      "expected_output": "500000000"
+    },
+    {
+      "input": "low = 10, high = 20",
+      "expected_output": "5"
+    },
+    {
+      "input": "low = 10, high = 21",
+      "expected_output": "6"
+    },
+    {
+      "input": "low = 11, high = 20",
+      "expected_output": "5"
+    },
+    {
+      "input": "low = 11, high = 21",
+      "expected_output": "6"
+    },
+    {
+      "input": "low = 12345, high = 67890",
+      "expected_output": "27773"
+    },
+    {
+      "input": "low = 12346, high = 67891",
+      "expected_output": "27773"
+    },
+    {
+      "input": "low = 12345, high = 67891",
+      "expected_output": "27774"
+    },
+    {
+      "input": "low = 12346, high = 67890",
+      "expected_output": "27772"
+    },
+    {
+      "input": "low = 10, high = 12",
+      "expected_output": "1"
+    },
+    {
+      "input": "low = 10, high = 13",
+      "expected_output": "2"
+    },
+    {
+      "input": "low = 11, high = 13",
+      "expected_output": "2"
+    }
+  ]
+}

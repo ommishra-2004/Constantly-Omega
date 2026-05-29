@@ -1,0 +1,64 @@
+{
+  "test_cases": [
+    {
+      "input": "s = \"PAYPALISHIRING\", numRows = 3",
+      "expected_output": "PAHNAPLSIIGYIR"
+    },
+    {
+      "input": "s = \"PAYPALISHIRING\", numRows = 4",
+      "expected_output": "PINALSIGYAHRPI"
+    },
+    {
+      "input": "s = \"A\", numRows = 1",
+      "expected_output": "A"
+    },
+    {
+      "input": "s = \"AB\", numRows = 1",
+      "expected_output": "AB"
+    },
+    {
+      "input": "s = \"ABC\", numRows = 1",
+      "expected_output": "ABC"
+    },
+    {
+      "input": "s = \"ABC\", numRows = 2",
+      "expected_output": "ACB"
+    },
+    {
+      "input": "s = \"ABC\", numRows = 3",
+      "expected_output": "ABC"
+    },
+    {
+      "input": "s = \"ABC\", numRows = 4",
+      "expected_output": "ABC"
+    },
+    {
+      "input": "s = \"HELLOWORLD\", numRows = 5",
+      "expected_output": "HLERDLOLWO"
+    },
+    {
+      "input": "s = \"A.,B\", numRows = 2",
+      "expected_output": "A,.B"
+    },
+    {
+      "input": "s = \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\", numRows = 5",
+      "expected_output": "AIQYBHJPRXZCGKOSWDFLNTVEMU"
+    },
+    {
+      "input": "s = \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\", numRows = 6",
+      "expected_output": "AKUBJLTVCIMSWDHNRXEGOQYFPZ"
+    },
+    {
+      "input": "s = \"ABABABABABABABABABABAB\", numRows = 2",
+      "expected_output": "AAAAAAAAAAABBBBBBBBBBB"
+    },
+    {
+      "input": "s = \"A\", numRows = 100",
+      "expected_output": "A"
+    },
+    {
+      "input": "s = \"THEQUICKBROWNFOXJUMPSOVERTHELAZYDOG\", numRows = 4",
+      "expected_output": "TCNMRZHIKWFUPETAYEUBOOJSVHLDGQRXOEO"
+    }
+  ]
+}

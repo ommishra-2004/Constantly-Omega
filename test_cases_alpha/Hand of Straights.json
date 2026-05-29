@@ -1,0 +1,124 @@
+{
+  "test_cases": [
+    {
+      "input": "hand = [1,2,3,6,2,3,4,7,8], groupSize = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "hand = [1,2,3,4,5], groupSize = 4",
+      "expected_output": "false"
+    },
+    {
+      "input": "hand = [1,2,3,4], groupSize = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "hand = [5], groupSize = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "hand = [7,8,9], groupSize = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "hand = [1,3,2], groupSize = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "hand = [1,2,4], groupSize = 3",
+      "expected_output": "false"
+    },
+    {
+      "input": "hand = [1,1,2], groupSize = 3",
+      "expected_output": "false"
+    },
+    {
+      "input": "hand = [1,2,3,4], groupSize = 3",
+      "expected_output": "false"
+    },
+    {
+      "input": "hand = [1,2,3,4,5,6,7], groupSize = 2",
+      "expected_output": "false"
+    },
+    {
+      "input": "hand = [1,1,2,2,3,3], groupSize = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "hand = [1,2,2,3,3,4], groupSize = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "hand = [1,2,3,4,4,5,5,6,6], groupSize = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "hand = [1,1,2,3,4], groupSize = 3",
+      "expected_output": "false"
+    },
+    {
+      "input": "hand = [1,2,3,3,4,5], groupSize = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "hand = [1,2,4,5,6], groupSize = 3",
+      "expected_output": "false"
+    },
+    {
+      "input": "hand = [1,3,5,7,9], groupSize = 3",
+      "expected_output": "false"
+    },
+    {
+      "input": "hand = [1000000000, 1000000001, 1000000002, 1000000003, 1000000004, 1000000005], groupSize = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "hand = [0, 1, 2, 0, 1, 2], groupSize = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "hand = [1,2,3,4,5,6,7,8,9], groupSize = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "hand = [1,2,3,4,5,6,7,8,9,10,11,12], groupSize = 4",
+      "expected_output": "true"
+    },
+    {
+      "input": "hand = [5], groupSize = 2",
+      "expected_output": "false"
+    },
+    {
+      "input": "hand = [1,2,3,4,5,6,7,8], groupSize = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "hand = [1,2,3,5,6,7], groupSize = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "hand = [1,2,4,5,6,7], groupSize = 3",
+      "expected_output": "false"
+    },
+    {
+      "input": "hand = [0,0,1,1,2,2], groupSize = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "hand = [0,0,0,1,2,3], groupSize = 3",
+      "expected_output": "false"
+    },
+    {
+      "input": "hand = [10,11,12,10,11,12], groupSize = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "hand = [1,2,3,4,5,7,8,9], groupSize = 3",
+      "expected_output": "false"
+    },
+    {
+      "input": "hand = [1,2,3,4,5,6,7,8,9,10], groupSize = 5",
+      "expected_output": "true"
+    }
+  ]
+}

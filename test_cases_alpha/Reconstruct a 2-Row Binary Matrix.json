@@ -1,0 +1,184 @@
+{
+  "test_cases": [
+    {
+      "input": "upper = 2, lower = 1, colsum = [1,1,1]",
+      "expected_output": "[[1,1,0],[0,0,1]]"
+    },
+    {
+      "input": "upper = 2, lower = 3, colsum = [2,2,1,1]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "upper = 5, lower = 5, colsum = [2,1,2,0,1,0,1,2,0,1]",
+      "expected_output": "[[1,1,1,0,1,0,0,1,0,0],[1,0,1,0,0,0,1,1,0,1]]"
+    },
+    {
+      "input": "upper = 1, lower = 1, colsum = [1,1]",
+      "expected_output": "[[1,0],[0,1]]"
+    },
+    {
+      "input": "upper = 0, lower = 0, colsum = [0,0]",
+      "expected_output": "[[0,0],[0,0]]"
+    },
+    {
+      "input": "upper = 1, lower = 0, colsum = [1,0]",
+      "expected_output": "[[1,0],[0,0]]"
+    },
+    {
+      "input": "upper = 0, lower = 1, colsum = [0,1]",
+      "expected_output": "[[0,0],[0,1]]"
+    },
+    {
+      "input": "upper = 2, lower = 2, colsum = [2,2]",
+      "expected_output": "[[1,1],[1,1]]"
+    },
+    {
+      "input": "upper = 1, lower = 1, colsum = [2,0]",
+      "expected_output": "[[1,0],[1,0]]"
+    },
+    {
+      "input": "upper = 1, lower = 1, colsum = [1,1,1]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "upper = 1, lower = 1, colsum = [0,0,0]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "upper = 1, lower = 0, colsum = [0,0,0]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "upper = 0, lower = 0, colsum = [1]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "upper = 0, lower = 1, colsum = [2,0]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "upper = 1, lower = 0, colsum = [0,2]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "upper = 0, lower = 0, colsum = [2]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "upper = 1, lower = 1, colsum = [1,0,0]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "upper = 1, lower = 1, colsum = [0,1,0]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "upper = 2, lower = 0, colsum = [1,0]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "upper = 0, lower = 2, colsum = [1,0]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "upper = 1, lower = 1, colsum = [0,1,1]",
+      "expected_output": "[[0,1,0],[0,0,1]]"
+    },
+    {
+      "input": "upper = 1, lower = 0, colsum = [1]",
+      "expected_output": "[[1],[0]]"
+    },
+    {
+      "input": "upper = 0, lower = 1, colsum = [1]",
+      "expected_output": "[[0],[1]]"
+    },
+    {
+      "input": "upper = 0, lower = 0, colsum = [0,0,0,0,0]",
+      "expected_output": "[[0,0,0,0,0],[0,0,0,0,0]]"
+    },
+    {
+      "input": "upper = 5, lower = 5, colsum = [1,1,1,1,1,1,1,1,1,1]",
+      "expected_output": "[[1,1,1,1,1,0,0,0,0,0],[0,0,0,0,0,1,1,1,1,1]]"
+    },
+    {
+      "input": "upper = 5, lower = 5, colsum = [2,2,2,2,2]",
+      "expected_output": "[[1,1,1,1,1],[1,1,1,1,1]]"
+    },
+    {
+      "input": "upper = 0, lower = 5, colsum = [1,1,1,1,1]",
+      "expected_output": "[[0,0,0,0,0],[1,1,1,1,1]]"
+    },
+    {
+      "input": "upper = 5, lower = 0, colsum = [1,1,1,1,1]",
+      "expected_output": "[[1,1,1,1,1],[0,0,0,0,0]]"
+    },
+    {
+      "input": "upper = 3, lower = 3, colsum = [2,1,0,2,1]",
+      "expected_output": "[[1,1,0,1,0],[1,0,0,1,1]]"
+    },
+    {
+      "input": "upper = 1, lower = 1, colsum = [0,2,0]",
+      "expected_output": "[[0,1,0],[0,1,0]]"
+    },
+    {
+      "input": "upper = 1, lower = 1, colsum = [1,1,0]",
+      "expected_output": "[[1,0,0],[0,1,0]]"
+    },
+    {
+      "input": "upper = 1, lower = 1, colsum = [1,0,1]",
+      "expected_output": "[[1,0,0],[0,0,1]]"
+    },
+    {
+      "input": "upper = 6, lower = 6, colsum = [2,2,2,0,0,0,1,1,1,1]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "upper = 3, lower = 3, colsum = [1,1,1,1,1,1]",
+      "expected_output": "[[1,1,1,0,0,0],[0,0,0,1,1,1]]"
+    },
+    {
+      "input": "upper = 3, lower = 1, colsum = [1,1,1,1]",
+      "expected_output": "[[1,1,1,0],[0,0,0,1]]"
+    },
+    {
+      "input": "upper = 1, lower = 2, colsum = [1,2]",
+      "expected_output": "[[0,1],[1,1]]"
+    },
+    {
+      "input": "upper = 3, lower = 4, colsum = [2,0,1,1,2,1,0]",
+      "expected_output": "[[1,0,1,0,1,0,0],[1,0,0,1,1,1,0]]"
+    },
+    {
+      "input": "upper = 0, lower = 0, colsum = [0]",
+      "expected_output": "[[0],[0]]"
+    },
+    {
+      "input": "upper = 1, lower = 1, colsum = [2]",
+      "expected_output": "[[1],[1]]"
+    },
+    {
+      "input": "upper = 1, lower = 2, colsum = [0,1,1,1]",
+      "expected_output": "[[0,1,0,0],[0,0,1,1]]"
+    },
+    {
+      "input": "upper = 2, lower = 1, colsum = [0,1,1,1]",
+      "expected_output": "[[0,1,1,0],[0,0,0,1]]"
+    },
+    {
+      "input": "upper = 1, lower = 1, colsum = [0,0,2]",
+      "expected_output": "[[0,0,1],[0,0,1]]"
+    },
+    {
+      "input": "upper = 2, lower = 2, colsum = [1,2,1]",
+      "expected_output": "[[1,1,0],[0,1,1]]"
+    },
+    {
+      "input": "upper = 1, lower = 1, colsum = [2,0,0]",
+      "expected_output": "[[1,0,0],[1,0,0]]"
+    },
+    {
+      "input": "upper = 4, lower = 4, colsum = [1,2,1,0,2,1,1,0]",
+      "expected_output": "[[1,1,1,0,1,0,0,0],[0,1,0,0,1,1,1,0]]"
+    }
+  ]
+}

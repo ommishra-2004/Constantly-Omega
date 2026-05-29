@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": "false"
+    },
+    {
+      "input": "b",
+      "expected_output": "false"
+    },
+    {
+      "input": "1",
+      "expected_output": "false"
+    },
+    {
+      "input": "ae",
+      "expected_output": "false"
+    },
+    {
+      "input": "bc",
+      "expected_output": "false"
+    },
+    {
+      "input": "a1",
+      "expected_output": "false"
+    },
+    {
+      "input": "1b",
+      "expected_output": "false"
+    },
+    {
+      "input": "12",
+      "expected_output": "false"
+    },
+    {
+      "input": "b3",
+      "expected_output": "false"
+    },
+    {
+      "input": "rhythm",
+      "expected_output": "false"
+    },
+    {
+      "input": "bcd",
+      "expected_output": "false"
+    },
+    {
+      "input": "XYZ",
+      "expected_output": "false"
+    },
+    {
+      "input": "T3st",
+      "expected_output": "false"
+    },
+    {
+      "input": "BCDFG",
+      "expected_output": "false"
+    },
+    {
+      "input": "aei",
+      "expected_output": "false"
+    },
+    {
+      "input": "OUE",
+      "expected_output": "false"
+    },
+    {
+      "input": "a1e",
+      "expected_output": "false"
+    },
+    {
+      "input": "1ae",
+      "expected_output": "false"
+    },
+    {
+      "input": "AEIOU",
+      "expected_output": "false"
+    },
+    {
+      "input": "111",
+      "expected_output": "false"
+    },
+    {
+      "input": "a@c",
+      "expected_output": "false"
+    },
+    {
+      "input": "word#",
+      "expected_output": "false"
+    },
+    {
+      "input": "A@B",
+      "expected_output": "false"
+    },
+    {
+      "input": "@bc",
+      "expected_output": "false"
+    },
+    {
+      "input": "abc@def",
+      "expected_output": "false"
+    },
+    {
+      "input": "ae@",
+      "expected_output": "false"
+    },
+    {
+      "input": "r#t",
+      "expected_output": "false"
+    },
+    {
+      "input": "a3$e",
+      "expected_output": "false"
+    },
+    {
+      "input": "@@@",
+      "expected_output": "false"
+    },
+    {
+      "input": "1A@",
+      "expected_output": "false"
+    },
+    {
+      "input": "234Adas",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcde",
+      "expected_output": "true"
+    },
+    {
+      "input": "Hello123",
+      "expected_output": "true"
+    },
+    {
+      "input": "PyTh0n",
+      "expected_output": "true"
+    },
+    {
+      "input": "ValidWord",
+      "expected_output": "true"
+    },
+    {
+      "input": "ThisIsAValidW0rd",
+      "expected_output": "true"
+    },
+    {
+      "input": "aB1",
+      "expected_output": "true"
+    },
+    {
+      "input": "1aB",
+      "expected_output": "true"
+    },
+    {
+      "input": "Ba1",
+      "expected_output": "true"
+    },
+    {
+      "input": "aeB",
+      "expected_output": "true"
+    },
+    {
+      "input": "bAe",
+      "expected_output": "true"
+    },
+    {
+      "input": "zIo",
+      "expected_output": "true"
+    },
+    {
+      "input": "B1aC",
+      "expected_output": "true"
+    },
+    {
+      "input": "aEiou123B",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcdefghijklmnopqrs",
+      "expected_output": "true"
+    },
+    {
+      "input": "1A2B3C4D5E6F7G8H9I",
+      "expected_output": "true"
+    },
+    {
+      "input": "awesome",
+      "expected_output": "true"
+    },
+    {
+      "input": "strength",
+      "expected_output": "true"
+    },
+    {
+      "input": "rhythma",
+      "expected_output": "true"
+    },
+    {
+      "input": "QuIkBrwnFxJmpDazyDg",
+      "expected_output": "true"
+    }
+  ]
+}

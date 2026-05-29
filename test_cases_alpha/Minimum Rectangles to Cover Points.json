@@ -1,0 +1,128 @@
+{
+  "test_cases": [
+    {
+      "input": "points = [[2,1],[1,0],[1,4],[1,8],[3,5],[4,6]], w = 1",
+      "expected_output": "2"
+    },
+    {
+      "input": "points = [[0,0],[1,1],[2,2],[3,3],[4,4],[5,5],[6,6]], w = 2",
+      "expected_output": "3"
+    },
+    {
+      "input": "points = [[2,3],[1,2]], w = 0",
+      "expected_output": "2"
+    },
+    {
+      "input": "points = [[5,10]], w = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "points = [[5,10]], w = 100",
+      "expected_output": "1"
+    },
+    {
+      "input": "points = [[1,2],[3,4]], w = 1",
+      "expected_output": "2"
+    },
+    {
+      "input": "points = [[1,2],[3,4]], w = 2",
+      "expected_output": "1"
+    },
+    {
+      "input": "points = [[1,2],[1,5],[2,3]], w = 0",
+      "expected_output": "2"
+    },
+    {
+      "input": "points = [[1,1],[1,5],[1,10]], w = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "points = [[1,1],[1,5],[2,10]], w = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "points = [[1000000000,1],[0,1]], w = 1000000000",
+      "expected_output": "1"
+    },
+    {
+      "input": "points = [[0,0],[1000000000,0]], w = 0",
+      "expected_output": "2"
+    },
+    {
+      "input": "points = [[0,0],[1000000000,0]], w = 999999999",
+      "expected_output": "2"
+    },
+    {
+      "input": "points = [[0,0],[1,0],[2,0],[3,0],[4,0]], w = 0",
+      "expected_output": "5"
+    },
+    {
+      "input": "points = [[0,0],[2,0],[4,0],[6,0],[8,0]], w = 1",
+      "expected_output": "5"
+    },
+    {
+      "input": "points = [[1,1],[2,2],[3,3],[100,100]], w = 1",
+      "expected_output": "3"
+    },
+    {
+      "input": "points = [[1,0],[2,1000000000],[3,0]], w = 1",
+      "expected_output": "2"
+    },
+    {
+      "input": "points = [[1,1],[5,5],[2,2],[4,4],[3,3]], w = 1",
+      "expected_output": "3"
+    },
+    {
+      "input": "points = [[1,1],[5,5],[2,2],[4,4],[3,3]], w = 10",
+      "expected_output": "1"
+    },
+    {
+      "input": "points = [[0,0],[0,1],[0,2]], w = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "points = [[0,0],[10,0],[20,0],[30,0]], w = 5",
+      "expected_output": "4"
+    },
+    {
+      "input": "points = [[0,0],[10,0],[20,0],[30,0]], w = 10",
+      "expected_output": "3"
+    },
+    {
+      "input": "points = [[0,0],[10,0],[20,0],[30,0]], w = 100",
+      "expected_output": "1"
+    },
+    {
+      "input": "points = [[0,0],[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[7,0],[8,0],[9,0]], w = 1",
+      "expected_output": "5"
+    },
+    {
+      "input": "points = [[0,0],[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[7,0],[8,0],[9,0]], w = 2",
+      "expected_output": "4"
+    },
+    {
+      "input": "points = [[0,0],[1,0],[2,0],[3,0],[4,0],[5,0],[6,0],[7,0],[8,0],[9,0]], w = 3",
+      "expected_output": "3"
+    },
+    {
+      "input": "points = [[0,0],[10,0],[15,0],[25,0],[30,0],[40,0]], w = 5",
+      "expected_output": "4"
+    },
+    {
+      "input": "points = [[0,0],[10,0],[15,0],[25,0],[30,0],[40,0]], w = 10",
+      "expected_output": "3"
+    },
+    {
+      "input": "points = [[0,0],[1000000000,0]], w = 1",
+      "expected_output": "2"
+    },
+    {
+      "input": "points = [[0,0],[1,1],[2,0],[3,1],[4,0],[5,1],[6,0],[7,1],[8,0],[9,1]], w = 1",
+      "expected_output": "5"
+    },
+    {
+      "input": "points = [[10,10],[20,20],[30,30],[40,40],[50,50]], w = 8",
+      "expected_output": "5"
+    }
+  ]
+}

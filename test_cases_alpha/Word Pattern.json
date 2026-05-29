@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "pattern = \"abba\", s = \"dog cat cat dog\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"abba\", s = \"dog cat cat fish\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"aaaa\", s = \"dog cat cat dog\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"abc\", s = \"dog cat\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"ab\", s = \"dog cat fish\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"a\", s = \"dog\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"b\", s = \"cat\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"aaaa\", s = \"dog dog dog dog\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"aaaa\", s = \"dog dog cat dog\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"abc\", s = \"dog cat fish\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"abc\", s = \"dog dog fish\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"abc\", s = \"dog cat dog\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"abacaba\", s = \"dog cat dog fish dog cat dog\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"abba\", s = \"dog cat fish dog\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"ab\", s = \"a ab\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"aa\", s = \"a a\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"aa\", s = \"a ab\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"jquery\", s = \"jquery\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"apple\", s = \"apple\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"a\", s = \"a\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"ab\", s = \"a b\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"aa\", s = \"aa aa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"aba\", s = \"cat dog cat\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"aba\", s = \"cat dog fish\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"abc\", s = \"cat cat cat\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"a\", s = \"\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"ab\", s = \"aa bb\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"ab\", s = \"aa aa\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"x\", s = \"word\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"zzza\", s = \"dog dog dog cat\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"zzza\", s = \"dog dog fish cat\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"abccba\", s = \"red green blue blue green red\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"abcde\", s = \"apple banana cherry date elderberry\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"abcdea\", s = \"apple banana cherry date elderberry apple\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"abcdea\", s = \"apple banana cherry date elderberry orange\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"abcde\", s = \"apple banana cherry date date\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"a\", s = \"longword\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"abcdefg\", s = \"a b c d e f g\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"abcdefg\", s = \"a a c d e f g\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"abac\", s = \"foo bar foo goo\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"abac\", s = \"foo bar foo bar\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"abac\", s = \"foo foo foo foo\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"ab\", s = \"foo\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"a\", s = \"foo bar\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"p\", s = \"python\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"p\", s = \"\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"tool\", s = \"test one one two\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"tool\", s = \"test one two two\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "pattern = \"xyx\", s = \"zebra yak zebra\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "pattern = \"xyx\", s = \"zebra yak elephant\"",
+      "expected_output": "false"
+    }
+  ]
+}

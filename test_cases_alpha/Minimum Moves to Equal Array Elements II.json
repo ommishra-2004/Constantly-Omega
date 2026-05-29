@@ -1,0 +1,160 @@
+{
+  "test_cases": [
+    {
+      "input": "[0]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[5]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[-5]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[1, 2, 3]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[3, 2, 1]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[1, 5, 9]",
+      "expected_output": "8"
+    },
+    {
+      "input": "[-2, -1, 0, 1, 2]",
+      "expected_output": "6"
+    },
+    {
+      "input": "[100, -50, 0, 50, -100]",
+      "expected_output": "300"
+    },
+    {
+      "input": "[1, 2, 3, 4]",
+      "expected_output": "4"
+    },
+    {
+      "input": "[4, 3, 2, 1]",
+      "expected_output": "4"
+    },
+    {
+      "input": "[1, 10, 2, 9]",
+      "expected_output": "16"
+    },
+    {
+      "input": "[1, 1, 5, 5]",
+      "expected_output": "8"
+    },
+    {
+      "input": "[-2, -1, 1, 2]",
+      "expected_output": "6"
+    },
+    {
+      "input": "[7, 7, 7, 7]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[-3, -3, -3]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[1, 1, 1, 1, 5]",
+      "expected_output": "4"
+    },
+    {
+      "input": "[5, 1, 1, 1, 1]",
+      "expected_output": "4"
+    },
+    {
+      "input": "[1, 2, 2, 2, 5]",
+      "expected_output": "4"
+    },
+    {
+      "input": "[1, 1, 1, 5, 5, 5]",
+      "expected_output": "12"
+    },
+    {
+      "input": "[-1, -1, 0, 0, 1, 1]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[1, 0, 1, 0, 1, 0]",
+      "expected_output": "3"
+    },
+    {
+      "input": "[0, 1000000000]",
+      "expected_output": "1000000000"
+    },
+    {
+      "input": "[-1000000000, 0, 1000000000]",
+      "expected_output": "2000000000"
+    },
+    {
+      "input": "[-500000000, 0, 500000000, 1000000000]",
+      "expected_output": "2000000000"
+    },
+    {
+      "input": "[1000000000, 1000000000, 1000000000, 1000000000, 1000000000, 0]",
+      "expected_output": "1000000000"
+    },
+    {
+      "input": "[0, 0, 0, 0, 0, -1000000000]",
+      "expected_output": "1000000000"
+    },
+    {
+      "input": "[-1000000000, 1000000000]",
+      "expected_output": "2000000000"
+    },
+    {
+      "input": "[1, 100, 2, 99, 3, 98]",
+      "expected_output": "291"
+    },
+    {
+      "input": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]",
+      "expected_output": "25"
+    },
+    {
+      "input": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]",
+      "expected_output": "31"
+    },
+    {
+      "input": "[100, 90, 80, 70, 60, 50, 40, 30, 20, 10]",
+      "expected_output": "250"
+    },
+    {
+      "input": "[100, 90, 80, 70, 60, 50, 40, 30, 20, 10, 0]",
+      "expected_output": "275"
+    },
+    {
+      "input": "[-10, -5, 0, 5, 10]",
+      "expected_output": "30"
+    },
+    {
+      "input": "[-3, -3, 0, 3, 3]",
+      "expected_output": "12"
+    },
+    {
+      "input": "[-1, 0, 0, 0, 1]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[100, 0, 100, 0, 100, 0]",
+      "expected_output": "300"
+    },
+    {
+      "input": "[100, 0, -100, 0, 100, 0]",
+      "expected_output": "300"
+    },
+    {
+      "input": "[1000000000, 1000000000, -1000000000]",
+      "expected_output": "2000000000"
+    },
+    {
+      "input": "[-1000000000, -1000000000, 1000000000]",
+      "expected_output": "2000000000"
+    }
+  ]
+}

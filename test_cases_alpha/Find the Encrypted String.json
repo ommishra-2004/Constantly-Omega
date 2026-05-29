@@ -1,0 +1,264 @@
+{
+  "test_cases": [
+    {
+      "input": "dart",
+      "expected_output": "tdar"
+    },
+    {
+      "input": "aaa",
+      "expected_output": "aaa"
+    },
+    {
+      "input": "a",
+      "expected_output": "a"
+    },
+    {
+      "input": "z",
+      "expected_output": "z"
+    },
+    {
+      "input": "abc",
+      "expected_output": "bca"
+    },
+    {
+      "input": "zyxw",
+      "expected_output": "yxwz"
+    },
+    {
+      "input": "abc",
+      "expected_output": "abc"
+    },
+    {
+      "input": "hello",
+      "expected_output": "hello"
+    },
+    {
+      "input": "test",
+      "expected_output": "test"
+    },
+    {
+      "input": "abc",
+      "expected_output": "abc"
+    },
+    {
+      "input": "abc",
+      "expected_output": "bca"
+    },
+    {
+      "input": "python",
+      "expected_output": "ythonp"
+    },
+    {
+      "input": "abc",
+      "expected_output": "cab"
+    },
+    {
+      "input": "abcdef",
+      "expected_output": "fabcde"
+    },
+    {
+      "input": "ab",
+      "expected_output": "ab"
+    },
+    {
+      "input": "abcde",
+      "expected_output": "eabcd"
+    },
+    {
+      "input": "helloworld",
+      "expected_output": "helloworld"
+    },
+    {
+      "input": "aaaaa",
+      "expected_output": "aaaaa"
+    },
+    {
+      "input": "zzzzzz",
+      "expected_output": "zzzzzz"
+    },
+    {
+      "input": "ababab",
+      "expected_output": "bababa"
+    },
+    {
+      "input": "ababab",
+      "expected_output": "ababab"
+    },
+    {
+      "input": "ababab",
+      "expected_output": "bababa"
+    },
+    {
+      "input": "madam",
+      "expected_output": "adamm"
+    },
+    {
+      "input": "madam",
+      "expected_output": "damma"
+    },
+    {
+      "input": "abcdefg",
+      "expected_output": "cdefgab"
+    },
+    {
+      "input": "abcde",
+      "expected_output": "deabc"
+    },
+    {
+      "input": "gfedcba",
+      "expected_output": "dcbagfe"
+    },
+    {
+      "input": "zyxw",
+      "expected_output": "xwzy"
+    },
+    {
+      "input": "apple",
+      "expected_output": "leapp"
+    },
+    {
+      "input": "banana",
+      "expected_output": "nanaba"
+    },
+    {
+      "input": "zebra",
+      "expected_output": "zebra"
+    },
+    {
+      "input": "quickbrownfox",
+      "expected_output": "ownfoxquickbr"
+    },
+    {
+      "input": "programming",
+      "expected_output": "ammignpromogr"
+    },
+    {
+      "input": "computer",
+      "expected_output": "mputercro"
+    },
+    {
+      "input": "testingstrings",
+      "expected_output": "gstestingstrin"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwx",
+      "expected_output": "bcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxa"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwx",
+      "expected_output": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwx"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwx",
+      "expected_output": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwx"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwx",
+      "expected_output": "xabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvw"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwx",
+      "expected_output": "xabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvw"
+    },
+    {
+      "input": "longstringoftext",
+      "expected_output": "goftextlongstrin"
+    },
+    {
+      "input": "programmingisfun",
+      "expected_output": "ogrammingisfunpr"
+    },
+    {
+      "input": "abracadabra",
+      "expected_output": "abracadabra"
+    },
+    {
+      "input": "abracadabra",
+      "expected_output": "aabracadabr"
+    },
+    {
+      "input": "topcoderopen",
+      "expected_output": "coderopentop"
+    },
+    {
+      "input": "challenge",
+      "expected_output": "engechall"
+    },
+    {
+      "input": "algorithms",
+      "expected_output": "algorithms"
+    },
+    {
+      "input": "encryption",
+      "expected_output": "tionencrypti"
+    },
+    {
+      "input": "decryption",
+      "expected_output": "ryptiondec"
+    },
+    {
+      "input": "supercalifragilisticexpialidocious",
+      "expected_output": "upercalifragilisticexpialidociouss"
+    },
+    {
+      "input": "supercalifragilisticexpialidocious",
+      "expected_output": "supercalifragilisticexpialidocious"
+    },
+    {
+      "input": "testwithsomerepeatingcharacters",
+      "expected_output": "thsomerepeatingcharacterstestwi"
+    },
+    {
+      "input": "x",
+      "expected_output": "x"
+    },
+    {
+      "input": "yz",
+      "expected_output": "zy"
+    },
+    {
+      "input": "yz",
+      "expected_output": "yz"
+    },
+    {
+      "input": "yz",
+      "expected_output": "zy"
+    },
+    {
+      "input": "abcdefg",
+      "expected_output": "abcdefg"
+    },
+    {
+      "input": "abcdefg",
+      "expected_output": "gfedcba"
+    },
+    {
+      "input": "zaza",
+      "expected_output": "zaza"
+    },
+    {
+      "input": "zaza",
+      "expected_output": "azaz"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqr",
+      "expected_output": "yzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrabcdefghijklmnopqrstuvw"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqr",
+      "expected_output": "bcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqra"
+    },
+    {
+      "input": "abcde",
+      "expected_output": "eabcd"
+    },
+    {
+      "input": "xxyyzz",
+      "expected_output": "yzzxxy"
+    },
+    {
+      "input": "zyxw",
+      "expected_output": "wzyx"
+    }
+  ]
+}

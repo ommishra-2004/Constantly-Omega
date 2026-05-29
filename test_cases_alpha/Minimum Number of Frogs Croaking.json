@@ -1,0 +1,184 @@
+{
+  "test_cases": [
+    {
+      "input": "croak",
+      "expected_output": "1"
+    },
+    {
+      "input": "croakcroak",
+      "expected_output": "1"
+    },
+    {
+      "input": "crcoakroak",
+      "expected_output": "2"
+    },
+    {
+      "input": "ccrrooaakk",
+      "expected_output": "2"
+    },
+    {
+      "input": "cccrrrooaaakkk",
+      "expected_output": "3"
+    },
+    {
+      "input": "cccccrrrrrroooooaaaakkkkk",
+      "expected_output": "5"
+    },
+    {
+      "input": "croakcroakcroak",
+      "expected_output": "1"
+    },
+    {
+      "input": "croakcroakcroakcroakcroak",
+      "expected_output": "1"
+    },
+    {
+      "input": "c",
+      "expected_output": "-1"
+    },
+    {
+      "input": "cr",
+      "expected_output": "-1"
+    },
+    {
+      "input": "cro",
+      "expected_output": "-1"
+    },
+    {
+      "input": "croa",
+      "expected_output": "-1"
+    },
+    {
+      "input": "croakc",
+      "expected_output": "-1"
+    },
+    {
+      "input": "croakcr",
+      "expected_output": "-1"
+    },
+    {
+      "input": "croakcro",
+      "expected_output": "-1"
+    },
+    {
+      "input": "croakcroa",
+      "expected_output": "-1"
+    },
+    {
+      "input": "r",
+      "expected_output": "-1"
+    },
+    {
+      "input": "o",
+      "expected_output": "-1"
+    },
+    {
+      "input": "a",
+      "expected_output": "-1"
+    },
+    {
+      "input": "k",
+      "expected_output": "-1"
+    },
+    {
+      "input": "kcroak",
+      "expected_output": "-1"
+    },
+    {
+      "input": "croakcrook",
+      "expected_output": "-1"
+    },
+    {
+      "input": "crkoak",
+      "expected_output": "-1"
+    },
+    {
+      "input": "crak",
+      "expected_output": "-1"
+    },
+    {
+      "input": "croakk",
+      "expected_output": "-1"
+    },
+    {
+      "input": "ccrrooaakkr",
+      "expected_output": "-1"
+    },
+    {
+      "input": "croakcroao",
+      "expected_output": "-1"
+    },
+    {
+      "input": "croakcoak",
+      "expected_output": "-1"
+    },
+    {
+      "input": "caaaak",
+      "expected_output": "-1"
+    },
+    {
+      "input": "ccrrooaakkccrrooaakk",
+      "expected_output": "2"
+    },
+    {
+      "input": "ccccrrooaakkkkk",
+      "expected_output": "-1"
+    },
+    {
+      "input": "coark",
+      "expected_output": "-1"
+    },
+    {
+      "input": "crcoakroakk",
+      "expected_output": "-1"
+    },
+    {
+      "input": "croakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroak",
+      "expected_output": "1"
+    },
+    {
+      "input": "ccccccccccccccccccccrrrrrrrrrrrrrrrrrrrroooooooooooooooooooaaaaaaaaaaaaaaaaaaaakkkkkkkkkkkkkkkkkkkk",
+      "expected_output": "20"
+    },
+    {
+      "input": "croakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakc",
+      "expected_output": "-1"
+    },
+    {
+      "input": "croakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroa",
+      "expected_output": "-1"
+    },
+    {
+      "input": "croakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroak",
+      "expected_output": "1"
+    },
+    {
+      "input": "cccccrrrrrroooooaaaakkkkkcccccrrrrrroooooaaaakkkkkcccccrrrrrroooooaaaakkkkkcccccrrrrrroooooaaaakkkkkcccccrrrrrroooooaaaakkkkkcccccrrrrrroooooaaaakkkkkcccccrrrrrroooooaaaakkkkkcccccrrrrrroooooaaaakkkkkcccccrrrrrroooooaaaakkkkkcccccrrrrrroooooaaaakkkkkcccccrrrrrroooooaaaakkkkkcccccrrrrrroooooaaaakkkkkcccccrrrrrroooooaaaakkkkkcccccrrrrrroooooaaaakkkkkcccccrrrrrroooooaaaakkkkkcccccrrrrrroooooaaaakkkkkcccccrrrrrroooooaaaakkkkkcccccrrrrrroooooaaaakkkkkcccccrrrrrroooooaaaakkkkkcccccrrrrrroooooaaaakkkkk",
+      "expected_output": "5"
+    },
+    {
+      "input": "crcccrooaakkak",
+      "expected_output": "-1"
+    },
+    {
+      "input": "ck",
+      "expected_output": "-1"
+    },
+    {
+      "input": "carok",
+      "expected_output": "-1"
+    },
+    {
+      "input": "croroak",
+      "expected_output": "-1"
+    },
+    {
+      "input": "ccrrooaakkcroak",
+      "expected_output": "2"
+    },
+    {
+      "input": "croakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroakcroak",
+      "expected_output": "1"
+    }
+  ]
+}

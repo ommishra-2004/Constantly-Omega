@@ -1,0 +1,152 @@
+{
+  "test_cases": [
+    {
+      "input": "day = 31, month = 8, year = 2019",
+      "expected_output": "Saturday"
+    },
+    {
+      "input": "day = 18, month = 7, year = 1999",
+      "expected_output": "Sunday"
+    },
+    {
+      "input": "day = 15, month = 8, year = 1993",
+      "expected_output": "Sunday"
+    },
+    {
+      "input": "day = 1, month = 1, year = 1971",
+      "expected_output": "Friday"
+    },
+    {
+      "input": "day = 31, month = 12, year = 1971",
+      "expected_output": "Friday"
+    },
+    {
+      "input": "day = 1, month = 1, year = 2100",
+      "expected_output": "Friday"
+    },
+    {
+      "input": "day = 31, month = 12, year = 2100",
+      "expected_output": "Friday"
+    },
+    {
+      "input": "day = 29, month = 2, year = 2000",
+      "expected_output": "Tuesday"
+    },
+    {
+      "input": "day = 1, month = 3, year = 2000",
+      "expected_output": "Wednesday"
+    },
+    {
+      "input": "day = 29, month = 2, year = 1972",
+      "expected_output": "Tuesday"
+    },
+    {
+      "input": "day = 1, month = 3, year = 1972",
+      "expected_output": "Wednesday"
+    },
+    {
+      "input": "day = 28, month = 2, year = 2100",
+      "expected_output": "Thursday"
+    },
+    {
+      "input": "day = 1, month = 3, year = 2100",
+      "expected_output": "Friday"
+    },
+    {
+      "input": "day = 28, month = 2, year = 1971",
+      "expected_output": "Sunday"
+    },
+    {
+      "input": "day = 1, month = 3, year = 1971",
+      "expected_output": "Monday"
+    },
+    {
+      "input": "day = 28, month = 2, year = 2001",
+      "expected_output": "Wednesday"
+    },
+    {
+      "input": "day = 1, month = 3, year = 2001",
+      "expected_output": "Thursday"
+    },
+    {
+      "input": "day = 30, month = 4, year = 2023",
+      "expected_output": "Sunday"
+    },
+    {
+      "input": "day = 1, month = 5, year = 2023",
+      "expected_output": "Monday"
+    },
+    {
+      "input": "day = 31, month = 3, year = 2023",
+      "expected_output": "Friday"
+    },
+    {
+      "input": "day = 1, month = 4, year = 2023",
+      "expected_output": "Saturday"
+    },
+    {
+      "input": "day = 4, month = 7, year = 1976",
+      "expected_output": "Sunday"
+    },
+    {
+      "input": "day = 31, month = 10, year = 2005",
+      "expected_output": "Monday"
+    },
+    {
+      "input": "day = 25, month = 12, year = 2024",
+      "expected_output": "Wednesday"
+    },
+    {
+      "input": "day = 1, month = 1, year = 2000",
+      "expected_output": "Saturday"
+    },
+    {
+      "input": "day = 1, month = 2, year = 2000",
+      "expected_output": "Tuesday"
+    },
+    {
+      "input": "day = 15, month = 6, year = 1980",
+      "expected_output": "Sunday"
+    },
+    {
+      "input": "day = 20, month = 8, year = 1995",
+      "expected_output": "Sunday"
+    },
+    {
+      "input": "day = 10, month = 11, year = 2010",
+      "expected_output": "Wednesday"
+    },
+    {
+      "input": "day = 1, month = 7, year = 2023",
+      "expected_output": "Saturday"
+    },
+    {
+      "input": "day = 1, month = 9, year = 2023",
+      "expected_output": "Friday"
+    },
+    {
+      "input": "day = 1, month = 10, year = 2023",
+      "expected_output": "Sunday"
+    },
+    {
+      "input": "day = 1, month = 11, year = 2023",
+      "expected_output": "Wednesday"
+    },
+    {
+      "input": "day = 1, month = 12, year = 2023",
+      "expected_output": "Friday"
+    },
+    {
+      "input": "day = 29, month = 2, year = 2024",
+      "expected_output": "Thursday"
+    },
+    {
+      "input": "day = 1, month = 3, year = 2024",
+      "expected_output": "Friday"
+    },
+    {
+      "input": "day = 26, month = 10, year = 2023",
+      "expected_output": "Thursday"
+    }
+  ]
+}

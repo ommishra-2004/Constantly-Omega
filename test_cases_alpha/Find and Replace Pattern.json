@@ -1,0 +1,188 @@
+{
+  "test_cases": [
+    {
+      "input": "{\"words\": [\"abc\",\"deq\",\"mee\",\"aqq\",\"dkd\",\"ccc\"], \"pattern\": \"abb\"}",
+      "expected_output": "[\"mee\",\"aqq\"]"
+    },
+    {
+      "input": "{\"words\": [\"a\",\"b\",\"c\"], \"pattern\": \"a\"}",
+      "expected_output": "[\"a\",\"b\",\"c\"]"
+    },
+    {
+      "input": "{\"words\": [\"abc\",\"def\",\"ghi\"], \"pattern\": \"aaa\"}",
+      "expected_output": "[]"
+    },
+    {
+      "input": "{\"words\": [\"abc\",\"def\",\"ghi\"], \"pattern\": \"xyz\"}",
+      "expected_output": "[\"abc\",\"def\",\"ghi\"]"
+    },
+    {
+      "input": "{\"words\": [\"abc\"], \"pattern\": \"aba\"}",
+      "expected_output": "[]"
+    },
+    {
+      "input": "{\"words\": [\"red\",\"era\",\"pup\"], \"pattern\": \"foo\"}",
+      "expected_output": "[\"pup\"]"
+    },
+    {
+      "input": "{\"words\": [\"aaa\",\"bbb\",\"ccc\"], \"pattern\": \"xxx\"}",
+      "expected_output": "[\"aaa\",\"bbb\",\"ccc\"]"
+    },
+    {
+      "input": "{\"words\": [\"xyx\",\"xyy\",\"xyz\"], \"pattern\": \"abb\"}",
+      "expected_output": "[\"xyy\"]"
+    },
+    {
+      "input": "{\"words\": [\"xyx\",\"xyy\",\"xyz\"], \"pattern\": \"aba\"}",
+      "expected_output": "[\"xyx\"]"
+    },
+    {
+      "input": "{\"words\": [\"xxy\",\"xyx\",\"xyz\"], \"pattern\": \"aab\"}",
+      "expected_output": "[\"xxy\"]"
+    },
+    {
+      "input": "{\"words\": [\"abcdefghijklmnopqrst\",\"zyxwuvtsrqponmlkjihg\",\"abcdeabcdeabcdeabcde\"], \"pattern\": \"abcdefghijklmnopqrst\"}",
+      "expected_output": "[\"abcdefghijklmnopqrst\",\"zyxwuvtsrqponmlkjihg\"]"
+    },
+    {
+      "input": "{\"words\": [\"bbbbbbbbbbbbbbbbbbbb\",\"cdcdcdcdcdcdcdcdcdcd\",\"aaaaaaaaaaaaaaaaaaaa\"], \"pattern\": \"aaaaaaaaaaaaaaaaaaaa\"}",
+      "expected_output": "[\"bbbbbbbbbbbbbbbbbbbb\",\"aaaaaaaaaaaaaaaaaaaa\"]"
+    },
+    {
+      "input": "{\"words\": [\"xyzyx\",\"xyyzx\",\"mnmom\"], \"pattern\": \"abcab\"}",
+      "expected_output": "[\"xyzyx\",\"mnmom\"]"
+    },
+    {
+      "input": "{\"words\": [\"redrere\",\"papapap\",\"xyzxzyx\"], \"pattern\": \"abacaba\"}",
+      "expected_output": "[\"xyzxzyx\"]"
+    },
+    {
+      "input": "{\"words\": [\"x\"], \"pattern\": \"a\"}",
+      "expected_output": "[\"x\"]"
+    },
+    {
+      "input": "{\"words\": [\"x\",\"y\",\"z\"], \"pattern\": \"a\"}",
+      "expected_output": "[\"x\",\"y\",\"z\"]"
+    },
+    {
+      "input": "{\"words\": [\"cd\",\"dc\",\"aa\",\"bb\"], \"pattern\": \"ab\"}",
+      "expected_output": "[\"cd\",\"dc\"]"
+    },
+    {
+      "input": "{\"words\": [\"cd\",\"dc\",\"aa\",\"bb\"], \"pattern\": \"aa\"}",
+      "expected_output": "[\"aa\",\"bb\"]"
+    },
+    {
+      "input": "{\"words\": [\"azby\",\"baza\",\"zzzz\"], \"pattern\": \"pqrs\"}",
+      "expected_output": "[\"azby\"]"
+    },
+    {
+      "input": "{\"words\": [\"aaa\",\"aba\",\"bab\"], \"pattern\": \"abc\"}",
+      "expected_output": "[]"
+    },
+    {
+      "input": "{\"words\": [\"xyx\",\"xxx\"], \"pattern\": \"aba\"}",
+      "expected_output": "[\"xyx\"]"
+    },
+    {
+      "input": "{\"words\": [\"xyxyx\",\"abcbc\",\"axbya\"], \"pattern\": \"ababa\"}",
+      "expected_output": "[\"xyxyx\"]"
+    },
+    {
+      "input": "{\"words\": [\"xyzxzxyyzw\",\"xyzxzxyyzv\",\"xyzxzxyyzz\"], \"pattern\": \"abacabaacd\"}",
+      "expected_output": "[\"xyzxzxyyzw\"]"
+    },
+    {
+      "input": "{\"words\": [\"level\",\"apple\",\"racec\",\"world\",\"madam\",\"kayak\"], \"pattern\": \"abcba\"}",
+      "expected_output": "[\"level\",\"madam\",\"kayak\"]"
+    },
+    {
+      "input": "{\"words\": [\"noon\",\"moon\",\"seed\",\"keep\"], \"pattern\": \"abba\"}",
+      "expected_output": "[\"noon\",\"moon\",\"seed\",\"keep\"]"
+    },
+    {
+      "input": "{\"words\": [\"aba\",\"aca\",\"ada\",\"aaa\"], \"pattern\": \"xyx\"}",
+      "expected_output": "[\"aba\",\"aca\",\"ada\"]"
+    },
+    {
+      "input": "{\"words\": [\"qwertyuiopasdfghjklz\",\"abcdefghijklmnopqrst\"], \"pattern\": \"qwertyuiopasdfghjklz\"}",
+      "expected_output": "[\"qwertyuiopasdfghjklz\",\"abcdefghijklmnopqrst\"]"
+    },
+    {
+      "input": "{\"words\": [\"abacabadab\",\"abcdefghij\",\"aaaaabbbbb\"], \"pattern\": \"abcdefghij\"}",
+      "expected_output": "[\"abcdefghij\"]"
+    },
+    {
+      "input": "{\"words\": [\"abcde\",\"abccb\",\"aaaaa\"], \"pattern\": \"abcde\"}",
+      "expected_output": "[\"abcde\"]"
+    },
+    {
+      "input": "{\"words\": [\"axc\",\"bxc\"], \"pattern\": \"abc\"}",
+      "expected_output": "[\"axc\",\"bxc\"]"
+    },
+    {
+      "input": "{\"words\": [\"bar\"], \"pattern\": \"foo\"}",
+      "expected_output": "[]"
+    },
+    {
+      "input": "{\"words\": [\"tee\"], \"pattern\": \"foo\"}",
+      "expected_output": "[\"tee\"]"
+    },
+    {
+      "input": "{\"words\": [\"bb\",\"cc\",\"dd\",\"ee\",\"ff\",\"gg\",\"hh\",\"ii\",\"jj\",\"kk\",\"ll\",\"mm\",\"nn\",\"oo\",\"pp\",\"qq\",\"rr\",\"ss\",\"tt\",\"uu\",\"vv\",\"ww\",\"xx\",\"yy\",\"zz\",\"aa\",\"ab\",\"ac\",\"ad\",\"ae\",\"af\",\"ag\",\"ah\",\"ai\",\"aj\",\"ak\",\"al\",\"am\",\"an\",\"ao\",\"ap\",\"aq\",\"ar\",\"as\",\"at\",\"au\",\"av\",\"aw\",\"ax\",\"ay\"], \"pattern\": \"aa\"}",
+      "expected_output": "[\"bb\",\"cc\",\"dd\",\"ee\",\"ff\",\"gg\",\"hh\",\"ii\",\"jj\",\"kk\",\"ll\",\"mm\",\"nn\",\"oo\",\"pp\",\"qq\",\"rr\",\"ss\",\"tt\",\"uu\",\"vv\",\"ww\",\"xx\",\"yy\",\"zz\",\"aa\"]"
+    },
+    {
+      "input": "{\"words\": [\"cd\",\"ef\",\"gh\",\"ij\",\"kl\",\"mn\",\"op\",\"qr\",\"st\",\"uv\",\"wx\",\"yz\",\"ac\",\"bd\",\"ce\",\"df\",\"eg\",\"fh\",\"gi\",\"hj\",\"ik\",\"jl\",\"km\",\"ln\",\"mo\"], \"pattern\": \"ab\"}",
+      "expected_output": "[\"cd\",\"ef\",\"gh\",\"ij\",\"kl\",\"mn\",\"op\",\"qr\",\"st\",\"uv\",\"wx\",\"yz\",\"ac\",\"bd\",\"ce\",\"df\",\"eg\",\"fh\",\"gi\",\"hj\",\"ik\",\"jl\",\"km\",\"ln\",\"mo\"]"
+    },
+    {
+      "input": "{\"words\": [\"xyz\",\"xxy\",\"yyy\",\"xza\"], \"pattern\": \"abc\"}",
+      "expected_output": "[\"xyz\",\"xza\"]"
+    },
+    {
+      "input": "{\"words\": [\"ccb\",\"caa\",\"cbb\"], \"pattern\": \"aab\"}",
+      "expected_output": "[\"ccb\"]"
+    },
+    {
+      "input": "{\"words\": [\"deffeddeffeddeffedde\",\"deffeddeffeddeffeddf\",\"dggfeddggfeddggfeddg\"], \"pattern\": \"abccbaabccbaabccbaab\"}",
+      "expected_output": "[\"deffeddeffeddeffedde\"]"
+    },
+    {
+      "input": "{\"words\": [\"a\"], \"pattern\": \"z\"}",
+      "expected_output": "[\"a\"]"
+    },
+    {
+      "input": "{\"words\": [\"azbycz\",\"fedcba\"], \"pattern\": \"abcdef\"}",
+      "expected_output": "[\"fedcba\"]"
+    },
+    {
+      "input": "{\"words\": [\"ijklmnop\",\"tuvwxyzc\",\"aaaaaaab\"], \"pattern\": \"abcdefgh\"}",
+      "expected_output": "[\"ijklmnop\",\"tuvwxyzc\"]"
+    },
+    {
+      "input": "{\"words\": [\"eeeeefffffggggghhhhh\",\"eeeeefffffggggghhhhi\",\"eeeeefffffggggghhggg\"], \"pattern\": \"aaaaabbbbbcccccddddd\"}",
+      "expected_output": "[\"eeeeefffffggggghhhhh\"]"
+    },
+    {
+      "input": "{\"words\": [\"mnmomnm\",\"abacaba\",\"xyzyxyx\"], \"pattern\": \"abacaba\"}",
+      "expected_output": "[\"mnmomnm\",\"abacaba\"]"
+    },
+    {
+      "input": "{\"words\": [\"babab\",\"cdcdc\",\"aazaa\"], \"pattern\": \"azaza\"}",
+      "expected_output": "[\"babab\",\"cdcdc\",\"aazaa\"]"
+    },
+    {
+      "input": "{\"words\": [\"world\",\"apple\",\"abccd\"], \"pattern\": \"hello\"}",
+      "expected_output": "[\"abccd\"]"
+    },
+    {
+      "input": "{\"words\": [\"def\",\"ghi\",\"jkl\",\"mno\",\"pqr\",\"stu\",\"vwx\",\"yza\",\"bcd\",\"cde\",\"efg\",\"fgh\",\"hij\",\"ijk\",\"klm\",\"lmn\",\"nop\",\"opq\",\"qrs\",\"rst\"], \"pattern\": \"abc\"}",
+      "expected_output": "[\"def\",\"ghi\",\"jkl\",\"mno\",\"pqr\",\"stu\",\"vwx\",\"yza\",\"bcd\",\"cde\",\"efg\",\"fgh\",\"hij\",\"ijk\",\"klm\",\"lmn\",\"nop\",\"opq\",\"qrs\",\"rst\"]"
+    },
+    {
+      "input": "{\"words\": [\"aaaaaaaaaaaaaaaaaaaa\",\"bbbbbbbbbbbbbbbbbbbb\",\"cccccccccccccccccccc\",\"dddddddddddddddddddd\",\"eeeeeeeeeeeeeeeeeeee\",\"ffffffffffffffffffff\",\"gggggggggggggggggggg\",\"hhhhhhhhhhhhhhhhhhhh\",\"iiiiiiiiiiiiiiiiiiii\",\"jjjjjjjjjjjjjjjjjjjj\",\"kkkkkkkkkkkkkkkkkkkk\",\"llllllllllllllllllll\",\"mmmmmmmmmmmmmmmmmmmm\",\"nnnnnnnnnnnnnnnnnnnn\",\"oooooooooooooooooooo\",\"pppppppppppppppppppp\",\"qqqqqqqqqqqqqqqqqqqq\",\"rrrrrrrrrrrrrrrrrrrr\",\"ssssssssssssssssssss\",\"tttttttttttttttttttt\",\"uuuuuuuuuuuuuuuuuuuu\",\"vvvvvvvvvvvvvvvvvvvv\",\"wwwwwwwwwwwwwwwwwwww\",\"xxxxxxxxxxxxxxxxxxxx\",\"yyyyyyyyyyyyyyyyyyyy\",\"abcdeabcdeabcdeabcde\",\"abcdefghijklmnopqrsx\",\"aaaabbbbccccddddeeee\",\"zazazazazazazazazaza\",\"zazazazazazazazazaza\"], \"pattern\": \"zzzzzzzzzzzzzzzzzzzz\"}",
+      "expected_output": "[\"aaaaaaaaaaaaaaaaaaaa\",\"bbbbbbbbbbbbbbbbbbbb\",\"cccccccccccccccccccc\",\"dddddddddddddddddddd\",\"eeeeeeeeeeeeeeeeeeee\",\"ffffffffffffffffffff\",\"gggggggggggggggggggg\",\"hhhhhhhhhhhhhhhhhhhh\",\"iiiiiiiiiiiiiiiiiiii\",\"jjjjjjjjjjjjjjjjjjjj\",\"kkkkkkkkkkkkkkkkkkkk\",\"llllllllllllllllllll\",\"mmmmmmmmmmmmmmmmmmmm\",\"nnnnnnnnnnnnnnnnnnnn\",\"oooooooooooooooooooo\",\"pppppppppppppppppppp\",\"qqqqqqqqqqqqqqqqqqqq\",\"rrrrrrrrrrrrrrrrrrrr\",\"ssssssssssssssssssss\",\"tttttttttttttttttttt\",\"uuuuuuuuuuuuuuuuuuuu\",\"vvvvvvvvvvvvvvvvvvvv\",\"wwwwwwwwwwwwwwwwwwww\",\"xxxxxxxxxxxxxxxxxxxx\",\"yyyyyyyyyyyyyyyyyyyy\"]"
+    }
+  ]
+}

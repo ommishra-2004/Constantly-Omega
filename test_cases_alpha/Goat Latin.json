@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "I speak Goat Latin",
+      "expected_output": "Imaa peaksmaaa oatGmaaaa atinLmaaaaa"
+    },
+    {
+      "input": "The quick brown fox jumped over the lazy dog",
+      "expected_output": "heTmaa uickqmaaa rownbmaaaa oxfmaaaaa umpedjmaaaaaa overmaaaaaaa hetmaaaaaaaa azylmaaaaaaaaa ogdmaaaaaaaaaa"
+    },
+    {
+      "input": "apple",
+      "expected_output": "applemaa"
+    },
+    {
+      "input": "Orange",
+      "expected_output": "Orangemaa"
+    },
+    {
+      "input": "cat",
+      "expected_output": "atcmaa"
+    },
+    {
+      "input": "Dog",
+      "expected_output": "ogDmaa"
+    },
+    {
+      "input": "a",
+      "expected_output": "amaa"
+    },
+    {
+      "input": "E",
+      "expected_output": "Emaa"
+    },
+    {
+      "input": "z",
+      "expected_output": "zmaa"
+    },
+    {
+      "input": "X",
+      "expected_output": "Xmaa"
+    },
+    {
+      "input": "Apple orange",
+      "expected_output": "Applemaa orangemaaa"
+    },
+    {
+      "input": "Banana Cat",
+      "expected_output": "ananabmaa atCmaaa"
+    },
+    {
+      "input": "Ink pen",
+      "expected_output": "Inkmaa enpmaaa"
+    },
+    {
+      "input": "Quiet elephant",
+      "expected_output": "uietQmaa lephantemaaa"
+    },
+    {
+      "input": "a e i o u",
+      "expected_output": "amaa emaaa imaaaa omaaaaa umaaaaaa"
+    },
+    {
+      "input": "b c d f g",
+      "expected_output": "bmaa cmaaa dmaaaa fmaaaaa gmaaaaaa"
+    },
+    {
+      "input": "I am a good boy",
+      "expected_output": "Imaa ammaa amaaaa oodgmaaaaa oybmmaaaaaa"
+    },
+    {
+      "input": "The quick brown fox jumps over the lazy dog often",
+      "expected_output": "heTmaa uickqmaaa rownbmaaaa oxfmaaaaa umpsjmaaaaaa overmaaaaaaa hetmaaaaaaaa azylmaaaaaaaaa ogdmaaaaaaaaaa oftenmaaaaaaaaaaa"
+    },
+    {
+      "input": "Elephant eats eggs eagerly",
+      "expected_output": "Elephantmaa eatsmaaa eggsmaaaa eagerlymaaaaa"
+    },
+    {
+      "input": "Under umbrella usually unites us",
+      "expected_output": "Undermaa umbrellamaaa usuallymaaaa unitesmaaaaa usmaaaaaa"
+    },
+    {
+      "input": "Yellow Yacht yet young yearns",
+      "expected_output": "ellowYmaa achtYmaaa etymaaaa oungymaaaaa earnsymaaaaaa"
+    },
+    {
+      "input": "aNd AnYtHiNg Is oK",
+      "expected_output": "aNdmaa AnYtHiNgmaaa Ismaaaa oKmaaaaa"
+    },
+    {
+      "input": "Is it OK to go by my car",
+      "expected_output": "Ismaa itmaaa OKmaaaa otmaaaaa ogmaaaaaa ybmaaaaaaa ymmaaaaaaaa arcmaaaaaaaaa"
+    },
+    {
+      "input": "This Is An Amazing Goat Latin Sentence For Testing Purposes",
+      "expected_output": "hisTmaa Ismaaa Anmaaaa Amazingmaaaaa oatGmaaaaaa atinLmaaaaaaa entenceSmaaaaaaaa orFmaaaaaaaaa estingTmaaaaaaaaaa urposesPmaaaaaaaaaaa"
+    },
+    {
+      "input": "Uppercase Words ONLY",
+      "expected_output": "Uppercasemaa ordsWmaaa ONLYmaaaa"
+    },
+    {
+      "input": "lowercase words only",
+      "expected_output": "owercaselmaa ordswmaaa onlymaaaa"
+    },
+    {
+      "input": "a quick brown fox",
+      "expected_output": "amaa uickqmaaa rownbmaaaa oxfmaaaaa"
+    },
+    {
+      "input": "I want to eat apple",
+      "expected_output": "Imaa antwmaaa otmaaaa eatmaaaaa applemaaaaaa"
+    },
+    {
+      "input": "one",
+      "expected_output": "onemaa"
+    },
+    {
+      "input": "zulu",
+      "expected_output": "uluzmaa"
+    },
+    {
+      "input": "another",
+      "expected_output": "anothermaa"
+    },
+    {
+      "input": "Rhythm",
+      "expected_output": "ythmRmaa"
+    },
+    {
+      "input": "AEIOUaeiou",
+      "expected_output": "AEIOUaeioumaa"
+    },
+    {
+      "input": "BCDFGHJKLMNPQRSTVWXYZbcdfghjklmnpqrstvwxyz",
+      "expected_output": "CDFGHJKLMNPQRSTVWXYZbcdfghjklmnpqrstvwxyzBmaa"
+    },
+    {
+      "input": "hello world how are you",
+      "expected_output": "elloHmaa orldWmaaa owHmaaaa aremaaaaa ouymaaaaaa"
+    },
+    {
+      "input": "Abc def ghi Jkl mno Pqr stu Vwx yza",
+      "expected_output": "Abcmaa efdmaaa higmaaaa klJmaaaaa nommaaaaaa qrPmaaaaaaa tusmaaaaaaaa wxVmaaaaaaaaa zaymaaaaaaaaaa"
+    },
+    {
+      "input": "A little sentence",
+      "expected_output": "Amaa ittleLmaaa entenceSmaaaa"
+    },
+    {
+      "input": "e very small words",
+      "expected_output": "emaa eryvmaaa mallsmaaaa ordswmaaaaa"
+    },
+    {
+      "input": "Unique Universal User Understanding",
+      "expected_output": "Uniquemaa Universalmaaa Usermaaaa Understandingmaaaaa"
+    },
+    {
+      "input": "The Quick Brown Fox Jumped",
+      "expected_output": "heTmaa uickQmaaa rownBmaaaa oxFmaaaaa umpedJmaaaaaa"
+    },
+    {
+      "input": "Are you ready",
+      "expected_output": "Aremaa ouymaaa eadyRmaaaa"
+    },
+    {
+      "input": "Coding is fun",
+      "expected_output": "odingCmaa ismaaa unfmaaaa"
+    },
+    {
+      "input": "Ostrich eats oats",
+      "expected_output": "Ostrichmaa eatsmaaa oatsmaaaa"
+    },
+    {
+      "input": "Python program runs",
+      "expected_output": "ythonPmaa rogrampmaaa unsrmaaaa"
+    },
+    {
+      "input": "Algorithms are interesting",
+      "expected_output": "Algorithmsmaa aremaaa interestingmaaaa"
+    },
+    {
+      "input": "Data structures in Java",
+      "expected_output": "ataDmaa tructuresSmaaa inmaaaa avaJmaaaaa"
+    },
+    {
+      "input": "My first goat latin sentence",
+      "expected_output": "yMmaa irstfmaaa oatgmaaaa atinLmaaaaa entenceSmaaaaaa"
+    },
+    {
+      "input": "a b c d e f g h i j k l m n o p q r s t u v w x y z A B C D E F G H I J K L M N O P Q R S T U V W X Y Z",
+      "expected_output": "amaa bmaaa cmaaaa dmaaaaa emaaaaaa fmaaaaaaa gmaaaaaaaa hmaaaaaaaaa imaaaaaaaaa jmaaaaaaaaaa kmaaaaaaaaaaa lmaaaaaaaaaaaa mmaaaaaaaaaaaaa nmaaaaaaaaaaaaaa omaaaaaaaaaaaaaaa pmaaaaaaaaaaaaaaaa qmaaaaaaaaaaaaaaaaa rmaaaaaaaaaaaaaaaaaa smaaaaaaaaaaaaaaaaaaa tmaaaaaaaaaaaaaaaaaaaa umaaaaaaaaaaaaaaaaaaaaa vmaaaaaaaaaaaaaaaaaaaaaa wmaaaaaaaaaaaaaaaaaaaaaaa xmaaaaaaaaaaaaaaaaaaaaaaaa ymaaaaaaaaaaaaaaaaaaaaaaaaa zmaaaaaaaaaaaaaaaaaaaaaaaaaa Amaaaaaaaaaaaaaaaaaaaaaaaaaaa Bmaaaaaaaaaaaaaaaaaaaaaaaaaaaa Cmaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Dmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Emaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Fmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Gmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Hmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Imaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Jmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Kmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Lmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Mmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Nmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Omaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Pmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Qmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Rmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Smaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Tmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Umaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Vmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Wmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Xmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Ymaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Zmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "input": "Goat Latin is very fun and easy to learn but hard to master it requires dedication to become proficient in this fascinating language a b c d e f g h i j k l m n o p q r s t u v w x y",
+      "expected_output": "oatGmaa atinLmaaa ismaaaa eryvmaaaaa unfmaaaaaa andmaaaaaaa easymaaaaaaaa otmaaaaaaaaa earnlmaaaaaaaaaa utbmaaaaaaaaaaa ardhmaaaaaaaaaaaa otmaaaaaaaaaaaaa asterCmaaaaaaaaaaaaaa itmaaaaaaaaaaaaaaa equiresRmaaaaaaaaaaaaaaaaa edicationdmaaaaaaaaaaaaaaaaaa otmaaaaaaaaaaaaaaaaaaa ecomebmaaaaaaaaaaaaaaaaaaaa roficientpmaaaaaaaaaaaaaaaaaaaaa inmaaaaaaaaaaaaaaaaaaaaaaa hisTmaaaaaaaaaaaaaaaaaaaaaaaa ascinatingfmaaaaaaaaaaaaaaaaaaaaaaaaa anguagelmaaaaaaaaaaaaaaaaaaaaaaaaaa amaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa bmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa cmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa dmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa emaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa fmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa gmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa hmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa imaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa jmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa kmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa lmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa mmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa nmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa omaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa pmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa qmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa rmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa smaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa tmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa umaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa vmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa wmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa xmaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa ymaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "input": "Antidisestablishmentarianism",
+      "expected_output": "Antidisestablishmentarianismmaa"
+    }
+  ]
+}

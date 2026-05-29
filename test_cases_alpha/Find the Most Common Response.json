@@ -1,0 +1,184 @@
+{
+  "test_cases": [
+    {
+      "input": "[[ \"good\", \"ok\", \"good\", \"ok\" ], [ \"ok\", \"bad\", \"good\", \"ok\", \"ok\" ], [ \"good\" ], [ \"bad\" ]]",
+      "expected_output": "good"
+    },
+    {
+      "input": "[[ \"good\", \"ok\", \"good\" ], [ \"ok\", \"bad\" ], [ \"bad\", \"notsure\" ], [ \"great\", \"good\" ]]",
+      "expected_output": "bad"
+    },
+    {
+      "input": "[[ \"hello\" ]]",
+      "expected_output": "hello"
+    },
+    {
+      "input": "[[ \"apple\", \"apple\", \"apple\" ]]",
+      "expected_output": "apple"
+    },
+    {
+      "input": "[[ \"cat\", \"dog\", \"cat\", \"fish\" ]]",
+      "expected_output": "cat"
+    },
+    {
+      "input": "[[ \"a\" ], [ \"b\" ], [ \"c\" ]]",
+      "expected_output": "a"
+    },
+    {
+      "input": "[[ \"a\", \"b\" ], [ \"a\", \"c\" ], [ \"a\", \"d\" ]]",
+      "expected_output": "a"
+    },
+    {
+      "input": "[[ \"same\", \"same\" ], [ \"same\" ], [ \"same\", \"same\", \"same\" ]]",
+      "expected_output": "same"
+    },
+    {
+      "input": "[[ \"x\", \"y\" ], [ \"y\", \"z\" ], [ \"x\", \"z\" ]]",
+      "expected_output": "x"
+    },
+    {
+      "input": "[[ \"tencharsab\", \"tencharsba\" ], [ \"tencharsab\" ], [ \"tencharsba\" ]]",
+      "expected_output": "tencharsab"
+    },
+    {
+      "input": "[[ \"apple\", \"app\" ], [ \"banana\", \"apple\" ], [ \"app\", \"cherry\" ], [ \"banana\" ]]",
+      "expected_output": "app"
+    },
+    {
+      "input": "[[ \"a\", \"z\" ], [ \"b\", \"z\" ], [ \"c\", \"z\" ], [ \"d\" ], [ \"e\" ]]",
+      "expected_output": "z"
+    },
+    {
+      "input": "[[ \"x\", \"x\" ], [ \"y\", \"y\", \"y\" ], [ \"z\", \"z\" ]]",
+      "expected_output": "x"
+    },
+    {
+      "input": "[[ \"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\", \"h\", \"i\", \"j\" ], [ \"a\" ], [ \"b\" ]]",
+      "expected_output": "a"
+    },
+    {
+      "input": "[[ \"yes\" ], [ \"no\" ], [ \"yes\" ]]",
+      "expected_output": "yes"
+    },
+    {
+      "input": "[[ \"zebra\", \"aardvark\" ], [ \"zebra\" ], [ \"aardvark\" ]]",
+      "expected_output": "aardvark"
+    },
+    {
+      "input": "[[ \"prefix\", \"prefixation\" ], [ \"prefixer\" ], [ \"prefix\", \"preflight\" ]]",
+      "expected_output": "prefix"
+    },
+    {
+      "input": "[[ \"main\" ], [ \"aux\", \"main\" ], [ \"main\", \"other\" ], [ \"main\", \"another\" ]]",
+      "expected_output": "main"
+    },
+    {
+      "input": "[[ \"c\", \"a\" ], [ \"b\", \"c\" ], [ \"a\", \"b\" ], [ \"a\" ], [ \"b\" ], [ \"c\" ]]",
+      "expected_output": "a"
+    },
+    {
+      "input": "[[ \"x\", \"x\", \"y\" ], [ \"y\", \"y\", \"z\" ], [ \"x\", \"y\" ]]",
+      "expected_output": "y"
+    },
+    {
+      "input": "[[ \"a\", \"b\" ], [ \"a\", \"c\" ], [ \"a\", \"b\" ], [ \"a\", \"c\" ], [ \"a\", \"b\" ], [ \"a\", \"c\" ], [ \"a\", \"b\" ], [ \"a\", \"c\" ], [ \"a\", \"b\" ], [ \"a\", \"c\" ]]",
+      "expected_output": "a"
+    },
+    {
+      "input": "[[ \"a\" ], [ \"a\" ], [ \"b\" ]]",
+      "expected_output": "a"
+    },
+    {
+      "input": "[[ \"z\" ], [ \"z\" ], [ \"y\" ]]",
+      "expected_output": "z"
+    },
+    {
+      "input": "[[ \"a\", \"b\" ], [ \"b\", \"c\" ], [ \"c\", \"a\" ]]",
+      "expected_output": "a"
+    },
+    {
+      "input": "[[ \"one\", \"two\" ], [ \"three\", \"four\" ], [ \"one\", \"five\" ], [ \"two\", \"six\" ]]",
+      "expected_output": "one"
+    },
+    {
+      "input": "[[ \"a\", \"longstring\" ], [ \"a\" ], [ \"b\", \"longstringer\" ], [ \"b\" ]]",
+      "expected_output": "a"
+    },
+    {
+      "input": "[[ \"test\", \"tester\" ], [ \"testing\" ], [ \"test\" ], [ \"tester\" ]]",
+      "expected_output": "test"
+    },
+    {
+      "input": "[[ \"a\", \"b\", \"c\", \"a\", \"d\", \"e\", \"b\", \"f\", \"g\", \"c\", \"h\", \"i\", \"j\", \"a\" ]]",
+      "expected_output": "a"
+    },
+    {
+      "input": "[[ \"x\", \"y\", \"z\", \"a\", \"b\", \"c\" ], [ \"x\", \"y\", \"z\", \"d\", \"e\", \"f\" ]]",
+      "expected_output": "x"
+    },
+    {
+      "input": "[[ \"one\", \"two\" ], [ \"one\", \"three\" ], [ \"two\", \"four\" ], [ \"three\", \"five\" ]]",
+      "expected_output": "one"
+    },
+    {
+      "input": "[[ \"red\", \"green\" ], [ \"blue\", \"yellow\" ], [ \"red\", \"purple\" ], [ \"green\", \"orange\" ]]",
+      "expected_output": "green"
+    },
+    {
+      "input": "[[ \"alpha\", \"beta\" ], [ \"gamma\" ], [ \"alpha\" ], [ \"delta\", \"epsilon\", \"zeta\", \"alpha\" ]]",
+      "expected_output": "alpha"
+    },
+    {
+      "input": "[[ \"x\", \"y\", \"z\" ], [ \"a\", \"b\", \"c\" ], [ \"x\", \"a\" ], [ \"y\", \"b\" ], [ \"z\", \"c\" ]]",
+      "expected_output": "a"
+    },
+    {
+      "input": "[[ \"apple\" ], [ \"banana\" ], [ \"cherry\" ], [ \"apple\", \"grape\" ], [ \"banana\", \"kiwi\" ]]",
+      "expected_output": "apple"
+    },
+    {
+      "input": "[[ \"abcdefghij\" ], [ \"abcdefghij\" ], [ \"abcdefghi\" ]]",
+      "expected_output": "abcdefghij"
+    },
+    {
+      "input": "[[ \"a\" ], [ \"b\" ], [ \"a\" ], [ \"b\" ], [ \"a\" ], [ \"b\" ], [ \"a\" ], [ \"b\" ], [ \"a\" ], [ \"b\" ]]",
+      "expected_output": "a"
+    },
+    {
+      "input": "[[ \"onlyone\", \"onlyone\", \"onlyone\", \"onlyone\", \"onlyone\" ]]",
+      "expected_output": "onlyone"
+    },
+    {
+      "input": "[[ \"alpha\", \"beta\", \"alpha\" ], [ \"beta\", \"gamma\" ], [ \"alpha\", \"delta\" ], [ \"gamma\", \"epsilon\", \"beta\" ]]",
+      "expected_output": "beta"
+    },
+    {
+      "input": "[[ \"x\", \"x\", \"x\" ], [ \"y\" ], [ \"y\" ]]",
+      "expected_output": "y"
+    },
+    {
+      "input": "[[ \"a\", \"b\", \"c\" ], [ \"a\", \"b\", \"c\" ], [ \"a\", \"b\", \"c\" ]]",
+      "expected_output": "a"
+    },
+    {
+      "input": "[[ \"z\", \"y\", \"x\", \"w\", \"v\", \"u\" ]]",
+      "expected_output": "u"
+    },
+    {
+      "input": "[[ \"b\" ], [ \"a\" ], [ \"c\" ], [ \"a\" ], [ \"b\" ], [ \"c\" ]]",
+      "expected_output": "a"
+    },
+    {
+      "input": "[[ \"aa\", \"b\" ], [ \"bb\", \"a\" ], [ \"cc\", \"aa\" ], [ \"dd\", \"bb\" ]]",
+      "expected_output": "aa"
+    },
+    {
+      "input": "[[ \"first\", \"second\" ], [ \"third\" ], [ \"first\", \"fourth\" ]]",
+      "expected_output": "first"
+    },
+    {
+      "input": "[[ \"abc\" ], [ \"ab\" ], [ \"abcd\" ]]",
+      "expected_output": "ab"
+    }
+  ]
+}

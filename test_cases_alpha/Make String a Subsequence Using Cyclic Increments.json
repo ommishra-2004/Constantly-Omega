@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "str1=\"abc\",str2=\"abc\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"abc\",str2=\"bcd\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"abc\",str2=\"abd\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"abc\",str2=\"ax\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "str1=\"abc\",str2=\"de\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "str1=\"a\",str2=\"b\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"a\",str2=\"a\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"a\",str2=\"c\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "str1=\"ab\",str2=\"abc\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "str1=\"ab\",str2=\"d\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "str1=\"z\",str2=\"a\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"z\",str2=\"z\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"z\",str2=\"b\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "str1=\"za\",str2=\"ab\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"az\",str2=\"aa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"az\",str2=\"ac\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "str1=\"az\",str2=\"bb\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "str1=\"yz\",str2=\"za\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"abcde\",str2=\"ayz\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "str1=\"zabc\",str2=\"aa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"zabc\",str2=\"aaaa\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "str1=\"abc\",str2=\"az\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "str1=\"zc\",str2=\"ad\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"abcdef\",str2=\"a\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"abcdef\",str2=\"f\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"abcdef\",str2=\"g\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"abcdef\",str2=\"h\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "str1=\"a\",str2=\"abc\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "str1=\"abc\",str2=\"x\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "str1=\"aaab\",str2=\"bb\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"zaaaz\",str2=\"aba\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"aaaaa\",str2=\"aaa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"aaaaa\",str2=\"bbb\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"aaaaa\",str2=\"abc\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "str1=\"zzzzz\",str2=\"aaa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"azazaz\",str2=\"aaaa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"azazaz\",str2=\"bbbb\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "str1=\"azazaz\",str2=\"bababa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"zyxw\",str2=\"azc\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "str1=\"abcdefg\",str2=\"aceg\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"aaaaaaaaa\",str2=\"bab\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"topcoderopen\",str2=\"tco\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"topcoderopen\",str2=\"tpc\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"topcoderopen\",str2=\"topcoer\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"topcoderopen\",str2=\"tcdrp\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"abcdefghijklmnopqrstuvwx\",str2=\"abcdefghijklmnopqrstuvwxy\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "str1=\"abcdefghijklmnopqrstuvwxy\",str2=\"abcdefghijklmnopqrstuvwxz\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"xxyyzzaabb\",str2=\"xyza\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"xxyyzzaabb\",str2=\"yyab\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "str1=\"longlongstring\",str2=\"longstring\"",
+      "expected_output": "true"
+    }
+  ]
+}

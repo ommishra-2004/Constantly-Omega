@@ -1,0 +1,196 @@
+{
+  "test_cases": [
+    {
+      "input": "{\"s\": \"(name)is(age)yearsold\", \"knowledge\": [[\"name\",\"bob\"],[\"age\",\"two\"]]}",
+      "expected_output": "bobistwoyearsold"
+    },
+    {
+      "input": "{\"s\": \"hi(name)\", \"knowledge\": [[\"a\",\"b\"]]}",
+      "expected_output": "hi?"
+    },
+    {
+      "input": "{\"s\": \"(a)(a)(a)aaa\", \"knowledge\": [[\"a\",\"yes\"]]}",
+      "expected_output": "yesyesyesaaa"
+    },
+    {
+      "input": "{\"s\": \"hello\", \"knowledge\": [[\"name\",\"bob\"]]}",
+      "expected_output": "hello"
+    },
+    {
+      "input": "{\"s\": \"(a)(b)c\", \"knowledge\": []}",
+      "expected_output": "??c"
+    },
+    {
+      "input": "{\"s\": \"(abc)xyz(def)\", \"knowledge\": []}",
+      "expected_output": "?xyz?"
+    },
+    {
+      "input": "{\"s\": \"(a)\", \"knowledge\": [[\"a\",\"x\"]]}",
+      "expected_output": "x"
+    },
+    {
+      "input": "{\"s\": \"(abcdefghij)\", \"knowledge\": [[\"abcdefghij\",\"klmnopqrst\"]]}",
+      "expected_output": "klmnopqrst"
+    },
+    {
+      "input": "{\"s\": \"(a)(b)(c)\", \"knowledge\": [[\"a\",\"x\"],[\"b\",\"y\"],[\"c\",\"z\"]]}",
+      "expected_output": "xyz"
+    },
+    {
+      "input": "{\"s\": \"pre(a)mid(b)post\", \"knowledge\": [[\"a\",\"x\"],[\"b\",\"y\"]]}",
+      "expected_output": "prexmidypost"
+    },
+    {
+      "input": "{\"s\": \"(a)\", \"knowledge\": [[\"b\",\"x\"]]}",
+      "expected_output": "?"
+    },
+    {
+      "input": "{\"s\": \"(a)(b)(c)\", \"knowledge\": [[\"d\",\"w\"]]}",
+      "expected_output": "???"
+    },
+    {
+      "input": "{\"s\": \"(a)b(c)\", \"knowledge\": [[\"a\",\"x\"]]}",
+      "expected_output": "xb?"
+    },
+    {
+      "input": "{\"s\": \"(x)y(z)w\", \"knowledge\": [[\"x\",\"1\"],[\"z\",\"3\"]]}",
+      "expected_output": "1y3w"
+    },
+    {
+      "input": "{\"s\": \"(unknown)middle(known)\", \"knowledge\": [[\"known\",\"val\"]]}",
+      "expected_output": "?middleval"
+    },
+    {
+      "input": "{\"s\": \"(a)text\", \"knowledge\": [[\"a\",\"x\"]]}",
+      "expected_output": "xtext"
+    },
+    {
+      "input": "{\"s\": \"text(a)\", \"knowledge\": [[\"a\",\"x\"]]}",
+      "expected_output": "textx"
+    },
+    {
+      "input": "{\"s\": \"(a)(b)\", \"knowledge\": [[\"a\",\"A\"], [\"b\",\"B\"]]}",
+      "expected_output": "AB"
+    },
+    {
+      "input": "{\"s\": \"(x)extra(y)data(z)\", \"knowledge\": [[\"x\",\"Xval\"], [\"z\",\"Zval\"]]}",
+      "expected_output": "Xvalextra?dataZval"
+    },
+    {
+      "input": "{\"s\": \"(key)\", \"knowledge\": [[\"key\",\"value\"]]}",
+      "expected_output": "value"
+    },
+    {
+      "input": "{\"s\": \"no_brackets_at_all\", \"knowledge\": [[\"a\",\"b\"]]}",
+      "expected_output": "no_brackets_at_all"
+    },
+    {
+      "input": "{\"s\": \"(longkeyname)text(anotherkey)\", \"knowledge\": [[\"longkeyname\",\"longvaluehere\"], [\"anotherkey\",\"val2\"]]}",
+      "expected_output": "longvalueheretextval2"
+    },
+    {
+      "input": "{\"s\": \"(k1)(k2)(k3)(k4)(k5)\", \"knowledge\": [[\"k1\",\"v1\"],[\"k3\",\"v3\"],[\"k5\",\"v5\"]]}",
+      "expected_output": "v1?v3?v5"
+    },
+    {
+      "input": "{\"s\": \"abc(xyz)def(uvw)ghi\", \"knowledge\": [[\"xyz\",\"123\"],[\"uvw\",\"456\"]]}",
+      "expected_output": "abc123def456ghi"
+    },
+    {
+      "input": "{\"s\": \"onlybrackets(a)(b)(c)\", \"knowledge\": [[\"a\",\"A\"],[\"c\",\"C\"]]}",
+      "expected_output": "onlybracketsA?C"
+    },
+    {
+      "input": "{\"s\": \"(first)middle(last)\", \"knowledge\": [[\"first\",\"one\"],[\"last\",\"two\"],[\"middle\",\"ignored\"]]}",
+      "expected_output": "onemiddletwo"
+    },
+    {
+      "input": "{\"s\": \"(a)\", \"knowledge\": [[\"a\",\"a\"]]}",
+      "expected_output": "a"
+    },
+    {
+      "input": "{\"s\": \"(key1)(key2)(key3)\", \"knowledge\": [[\"key1\",\"val1\"],[\"key3\",\"val3\"]]}",
+      "expected_output": "val1?val3"
+    },
+    {
+      "input": "{\"s\": \"(verylongkeyname)\", \"knowledge\": [[\"verylongkeyname\",\"shortvalue\"]]}",
+      "expected_output": "shortvalue"
+    },
+    {
+      "input": "{\"s\": \"(shortkey)\", \"knowledge\": [[\"shortkey\",\"verylongvaluename\"]]}",
+      "expected_output": "verylongvaluename"
+    },
+    {
+      "input": "{\"s\": \"a(b)c(d)e(f)g\", \"knowledge\": [[\"b\",\"B\"],[\"d\",\"D\"],[\"f\",\"F\"]]}",
+      "expected_output": "aBcDeFg"
+    },
+    {
+      "input": "{\"s\": \"(a)b(c)d(e)f(g)h(i)j(k)l(m)n(o)p(q)r(s)t(u)v(w)x(y)z\", \"knowledge\": [[\"a\",\"A\"],[\"c\",\"C\"],[\"e\",\"E\"],[\"g\",\"G\"],[\"i\",\"I\"],[\"k\",\"K\"],[\"m\",\"M\"],[\"o\",\"O\"],[\"q\",\"Q\"],[\"s\",\"S\"],[\"u\",\"U\"],[\"w\",\"W\"],[\"y\",\"Y\"]]}",
+      "expected_output": "AbCdEfGhIjKlMnOpQrStUvWxYz"
+    },
+    {
+      "input": "{\"s\": \"(key_that_does_not_exist)\", \"knowledge\": [[\"existing_key\",\"value\"]]}",
+      "expected_output": "?"
+    },
+    {
+      "input": "{\"s\": \"(x)(x)(y)(y)\", \"knowledge\": [[\"x\",\"X_val\"],[\"y\",\"Y_val\"]]}",
+      "expected_output": "X_valX_valY_valY_val"
+    },
+    {
+      "input": "{\"s\": \"a(b)c(d)e\", \"knowledge\": [[\"b\",\"B\"], [\"d\",\"D\"]]}",
+      "expected_output": "aBcDe"
+    },
+    {
+      "input": "{\"s\": \"(one)(two)(three)\", \"knowledge\": [[\"one\",\"1\"],[\"two\",\"2\"]]}",
+      "expected_output": "12?"
+    },
+    {
+      "input": "{\"s\": \"hello(world)\", \"knowledge\": []}",
+      "expected_output": "hello?"
+    },
+    {
+      "input": "{\"s\": \"(single)\", \"knowledge\": [[\"single\",\"solo\"]]}",
+      "expected_output": "solo"
+    },
+    {
+      "input": "{\"s\": \"(foo)(bar)\", \"knowledge\": [[\"foo\",\"F\"],[\"bar\",\"B\"]]}",
+      "expected_output": "FB"
+    },
+    {
+      "input": "{\"s\": \"(foo)bar(baz)\", \"knowledge\": [[\"foo\",\"F\"]]}",
+      "expected_output": "Fbar?"
+    },
+    {
+      "input": "{\"s\": \"(missing_key)\", \"knowledge\": [[\"existing_key\",\"value\"]]}",
+      "expected_output": "?"
+    },
+    {
+      "input": "{\"s\": \"(a)\", \"knowledge\": []}",
+      "expected_output": "?"
+    },
+    {
+      "input": "{\"s\": \"(aa)(bb)(cc)\", \"knowledge\": [[\"aa\",\"11\"],[\"bb\",\"22\"],[\"cc\",\"33\"]]}",
+      "expected_output": "112233"
+    },
+    {
+      "input": "{\"s\": \"(key1)(key2)(key3)(key4)(key5)\", \"knowledge\": [[\"key1\",\"v1\"],[\"key2\",\"v2\"],[\"key3\",\"v3\"],[\"key4\",\"v4\"],[\"key5\",\"v5\"]]}",
+      "expected_output": "v1v2v3v4v5"
+    },
+    {
+      "input": "{\"s\": \"texttexttexttexttexttexttexttexttexttext(a)texttexttexttexttexttexttexttexttexttext\", \"knowledge\": [[\"a\",\"VAL\"]]}",
+      "expected_output": "texttexttexttexttexttexttexttexttexttextVALtexttexttexttexttexttexttexttexttexttext"
+    },
+    {
+      "input": "{\"s\": \"(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)\", \"knowledge\": [[\"key\",\"value\"]]}",
+      "expected_output": "valuevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevaluevalue"
+    },
+    {
+      "input": "{\"s\": \"(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)(key)\", \"knowledge\": []}",
+      "expected_output": "??????????????????????????????????????????????????"
+    },
+    {
+      "input": "{\"s\": \"(k1)(k2)(k3)(k1)(k2)(k3)(k1)(k2)(k3)(k1)(k2)(k3)(k1)(k2)(k3)(k1)(k2)(k3)(k1)(k2)(k3)(k1)(k2)(k3)(k1)(k2)(k3)(k1)(k2)(k3)\", \"knowledge\": [[\"k1\",\"v1\"],[\"k2\",\"v2\"]]}",
+      "expected_output": "v1v2?v1v2?v1v2?v1v2?v1v2?v1v2?v1v2?v1v2?v1v2?v1v2?"
+    }
+  ]
+}

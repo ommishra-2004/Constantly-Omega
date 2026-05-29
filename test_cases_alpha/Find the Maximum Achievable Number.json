@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "num = 1, t = 1",
+      "expected_output": "3"
+    },
+    {
+      "input": "num = 1, t = 2",
+      "expected_output": "5"
+    },
+    {
+      "input": "num = 2, t = 1",
+      "expected_output": "4"
+    },
+    {
+      "input": "num = 50, t = 50",
+      "expected_output": "150"
+    },
+    {
+      "input": "num = 49, t = 50",
+      "expected_output": "149"
+    },
+    {
+      "input": "num = 50, t = 49",
+      "expected_output": "148"
+    },
+    {
+      "input": "num = 1, t = 50",
+      "expected_output": "101"
+    },
+    {
+      "input": "num = 50, t = 1",
+      "expected_output": "52"
+    },
+    {
+      "input": "num = 25, t = 25",
+      "expected_output": "75"
+    },
+    {
+      "input": "num = 25, t = 1",
+      "expected_output": "27"
+    },
+    {
+      "input": "num = 1, t = 25",
+      "expected_output": "51"
+    },
+    {
+      "input": "num = 25, t = 50",
+      "expected_output": "125"
+    },
+    {
+      "input": "num = 50, t = 25",
+      "expected_output": "100"
+    },
+    {
+      "input": "num = 5, t = 5",
+      "expected_output": "15"
+    },
+    {
+      "input": "num = 10, t = 10",
+      "expected_output": "30"
+    },
+    {
+      "input": "num = 15, t = 15",
+      "expected_output": "45"
+    },
+    {
+      "input": "num = 20, t = 20",
+      "expected_output": "60"
+    },
+    {
+      "input": "num = 30, t = 30",
+      "expected_output": "90"
+    },
+    {
+      "input": "num = 40, t = 40",
+      "expected_output": "120"
+    },
+    {
+      "input": "num = 5, t = 10",
+      "expected_output": "25"
+    },
+    {
+      "input": "num = 10, t = 5",
+      "expected_output": "20"
+    },
+    {
+      "input": "num = 10, t = 20",
+      "expected_output": "50"
+    },
+    {
+      "input": "num = 20, t = 10",
+      "expected_output": "40"
+    },
+    {
+      "input": "num = 30, t = 5",
+      "expected_output": "40"
+    },
+    {
+      "input": "num = 5, t = 30",
+      "expected_output": "65"
+    },
+    {
+      "input": "num = 40, t = 5",
+      "expected_output": "50"
+    },
+    {
+      "input": "num = 5, t = 40",
+      "expected_output": "85"
+    },
+    {
+      "input": "num = 13, t = 7",
+      "expected_output": "27"
+    },
+    {
+      "input": "num = 7, t = 13",
+      "expected_output": "33"
+    },
+    {
+      "input": "num = 42, t = 3",
+      "expected_output": "48"
+    },
+    {
+      "input": "num = 3, t = 42",
+      "expected_output": "87"
+    },
+    {
+      "input": "num = 23, t = 34",
+      "expected_output": "91"
+    },
+    {
+      "input": "num = 34, t = 23",
+      "expected_output": "80"
+    },
+    {
+      "input": "num = 1, t = 3",
+      "expected_output": "7"
+    },
+    {
+      "input": "num = 3, t = 1",
+      "expected_output": "5"
+    },
+    {
+      "input": "num = 49, t = 1",
+      "expected_output": "51"
+    },
+    {
+      "input": "num = 1, t = 49",
+      "expected_output": "99"
+    },
+    {
+      "input": "num = 2, t = 3",
+      "expected_output": "8"
+    },
+    {
+      "input": "num = 3, t = 2",
+      "expected_output": "7"
+    },
+    {
+      "input": "num = 4, t = 1",
+      "expected_output": "6"
+    },
+    {
+      "input": "num = 4, t = 2",
+      "expected_output": "8"
+    },
+    {
+      "input": "num = 2, t = 4",
+      "expected_output": "10"
+    },
+    {
+      "input": "num = 50, t = 3",
+      "expected_output": "56"
+    },
+    {
+      "input": "num = 3, t = 50",
+      "expected_output": "103"
+    },
+    {
+      "input": "num = 48, t = 2",
+      "expected_output": "52"
+    },
+    {
+      "input": "num = 2, t = 48",
+      "expected_output": "98"
+    },
+    {
+      "input": "num = 16, t = 16",
+      "expected_output": "48"
+    },
+    {
+      "input": "num = 32, t = 16",
+      "expected_output": "64"
+    },
+    {
+      "input": "num = 16, t = 32",
+      "expected_output": "80"
+    },
+    {
+      "input": "num = 37, t = 11",
+      "expected_output": "59"
+    }
+  ]
+}

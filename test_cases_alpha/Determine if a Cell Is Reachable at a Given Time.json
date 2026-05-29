@@ -1,0 +1,164 @@
+{
+  "test_cases": [
+    {
+      "input": "sx = 1, sy = 1, fx = 1, fy = 1, t = 0",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 1, fy = 1, t = 1",
+      "expected_output": "false"
+    },
+    {
+      "input": "sx = 100, sy = 200, fx = 100, fy = 200, t = 50",
+      "expected_output": "false"
+    },
+    {
+      "input": "sx = 1000000000, sy = 1000000000, fx = 1000000000, fy = 1000000000, t = 0",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 1000000000, sy = 1000000000, fx = 1000000000, fy = 1000000000, t = 1000000000",
+      "expected_output": "false"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 1, fy = 2, t = 0",
+      "expected_output": "false"
+    },
+    {
+      "input": "sx = 3, sy = 1, fx = 7, fy = 3, t = 3",
+      "expected_output": "false"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 10, fy = 1, t = 8",
+      "expected_output": "false"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 1, fy = 10, t = 8",
+      "expected_output": "false"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 10, fy = 10, t = 8",
+      "expected_output": "false"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 5, fy = 5, t = 3",
+      "expected_output": "false"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 1, fy = 2, t = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 2, fy = 1, t = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 2, fy = 2, t = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 10, fy = 1, t = 9",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 10, fy = 10, t = 9",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 100, sy = 100, fx = 105, fy = 103, t = 5",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 1, fy = 2, t = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 2, fy = 2, t = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 10, sy = 10, fx = 15, fy = 15, t = 7",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 10, fy = 1, t = 11",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 2, sy = 4, fx = 7, fy = 7, t = 6",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 1, fy = 2, t = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 2, fy = 2, t = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 10, sy = 10, fx = 15, fy = 15, t = 6",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 10, fy = 1, t = 10",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 1, fy = 1, t = 1000000000",
+      "expected_output": "false"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 1000000000, fy = 1, t = 999999999",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 1, fy = 1000000000, t = 999999998",
+      "expected_output": "false"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 1000000000, fy = 1000000000, t = 999999999",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 1000000000, sy = 1000000000, fx = 1, fy = 1, t = 999999999",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 1000000000, fy = 1000000000, t = 1000000000",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 500000000, sy = 500000000, fx = 500000001, fy = 500000001, t = 0",
+      "expected_output": "false"
+    },
+    {
+      "input": "sx = 500000000, sy = 500000000, fx = 500000001, fy = 500000001, t = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 2, fy = 3, t = 1",
+      "expected_output": "false"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 2, fy = 3, t = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 2, fy = 3, t = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 1, fy = 1000000000, t = 0",
+      "expected_output": "false"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 1000000000, fy = 1, t = 0",
+      "expected_output": "false"
+    },
+    {
+      "input": "sx = 1, sy = 1, fx = 1000000000, fy = 1000000000, t = 0",
+      "expected_output": "false"
+    }
+  ]
+}

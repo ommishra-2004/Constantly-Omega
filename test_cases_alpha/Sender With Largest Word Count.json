@@ -1,0 +1,164 @@
+{
+  "test_cases": [
+    {
+      "input": "{\"messages\":[\"Hello userTwooo\",\"Hi userThree\",\"Wonderful day Alice\",\"Nice day userThree\"],\"senders\":[\"Alice\",\"userTwo\",\"userThree\",\"Alice\"]}",
+      "expected_output": "Alice"
+    },
+    {
+      "input": "{\"messages\":[\"How is leetcode for everyone\",\"Leetcode is useful for practice\"],\"senders\":[\"Bob\",\"Charlie\"]}",
+      "expected_output": "Charlie"
+    },
+    {
+      "input": "{\"messages\":[\"Hello\"],\"senders\":[\"Alice\"]}",
+      "expected_output": "Alice"
+    },
+    {
+      "input": "{\"messages\":[\"Hello World\",\"Another message\",\"One more\"],\"senders\":[\"Alice\",\"Alice\",\"Alice\"]}",
+      "expected_output": "Alice"
+    },
+    {
+      "input": "{\"messages\":[\"A B C\",\"D E\",\"F\"],\"senders\":[\"Alice\",\"Bob\",\"Charlie\"]}",
+      "expected_output": "Alice"
+    },
+    {
+      "input": "{\"messages\":[\"A B C D E\",\"F G\",\"H\"],\"senders\":[\"Alice\",\"Bob\",\"Charlie\"]}",
+      "expected_output": "Alice"
+    },
+    {
+      "input": "{\"messages\":[\"Hello\",\"World\"],\"senders\":[\"Alice\",\"alice\"]}",
+      "expected_output": "alice"
+    },
+    {
+      "input": "{\"messages\":[\"A\",\"B\",\"C\",\"D\"],\"senders\":[\"Zoe\",\"Amy\",\"Bob\",\"Charlie\"]}",
+      "expected_output": "Zoe"
+    },
+    {
+      "input": "{\"messages\":[\"Hello\",\"World\",\"This is a test\"],\"senders\":[\"Same\",\"Same\",\"Same\"]}",
+      "expected_output": "Same"
+    },
+    {
+      "input": "{\"messages\":[\"a\",\"b\",\"c\"],\"senders\":[\"X\",\"Y\",\"Z\"]}",
+      "expected_output": "Z"
+    },
+    {
+      "input": "{\"messages\":[\"a b c d e f g h i j k l m n o p q r s t u v w x y z A B C D E F G H I J K L M N O P Q R S T U V W X Y\"],\"senders\":[\"MaxWordsSender\"]}",
+      "expected_output": "MaxWordsSender"
+    },
+    {
+      "input": "{\"messages\":[\"One\"],\"senders\":[\"LongSender\"]}",
+      "expected_output": "LongSender"
+    },
+    {
+      "input": "{\"messages\":[\"A B C\",\"D\",\"E\",\"F\",\"G\"],\"senders\":[\"Alice\",\"Bob\",\"Charlie\",\"David\",\"Eve\"]}",
+      "expected_output": "Alice"
+    },
+    {
+      "input": "{\"messages\":[\"A B C\",\"D E\",\"F G H\",\"I\",\"J K L M N\",\"O P\",\"Q R S T\"],\"senders\":[\"Alice\",\"Bob\",\"Alice\",\"Charlie\",\"Alice\",\"Bob\",\"Charlie\"]}",
+      "expected_output": "Alice"
+    },
+    {
+      "input": "{\"messages\":[\"a\",\"b\",\"c\",\"d\",\"e\"],\"senders\":[\"Zoe\",\"Charlie\",\"Alice\",\"Bob\",\"Eve\"]}",
+      "expected_output": "Zoe"
+    },
+    {
+      "input": "{\"messages\":[\"A\",\"B\",\"C\",\"D\"],\"senders\":[\"Alice\",\"Bob\",\"alice\",\"bob\"]}",
+      "expected_output": "bob"
+    },
+    {
+      "input": "{\"messages\":[\"Word\",\"Word\",\"Word\",\"Word\"],\"senders\":[\"alpha\",\"Beta\",\"Gamma\",\"delta\"]}",
+      "expected_output": "delta"
+    },
+    {
+      "input": "{\"messages\":[\"This is the only message\"],\"senders\":[\"LoneSender\"]}",
+      "expected_output": "LoneSender"
+    },
+    {
+      "input": "{\"messages\":[\"one\"],\"senders\":[\"Only\"]}",
+      "expected_output": "Only"
+    },
+    {
+      "input": "{\"messages\":[\"a b\",\"c\",\"d e f\"],\"senders\":[\"P1\",\"P2\",\"P3\"]}",
+      "expected_output": "P3"
+    },
+    {
+      "input": "{\"messages\":[\"a b\",\"c d\",\"e f\"],\"senders\":[\"P1\",\"P2\",\"P3\"]}",
+      "expected_output": "P3"
+    },
+    {
+      "input": "{\"messages\":[\"one\",\"two\",\"three\"],\"senders\":[\"A\",\"B\",\"C\"]}",
+      "expected_output": "C"
+    },
+    {
+      "input": "{\"messages\":[\"word\",\"word\",\"word\"],\"senders\":[\"AAAAAAAAAA\",\"BBBBBBBBBB\",\"CCCCCCCCCC\"]}",
+      "expected_output": "CCCCCCCCCC"
+    },
+    {
+      "input": "{\"messages\":[\"1\",\"2\",\"3\"],\"senders\":[\"Alice\",\"Alicia\",\"Alic\"]}",
+      "expected_output": "Alicia"
+    },
+    {
+      "input": "{\"messages\":[\"aAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA\"],\"senders\":[\"LongWordSender\"]}",
+      "expected_output": "LongWordSender"
+    },
+    {
+      "input": "{\"messages\":[\"Hello\",\"World\",\"Foo\",\"Bar\"],\"senders\":[\"Alice\",\"Bob\",\"Alice\",\"Bob\"]}",
+      "expected_output": "Bob"
+    },
+    {
+      "input": "{\"messages\":[\"One Two Three Four Five\",\"One Two Three Four Five\",\"One Two Three Four Five\"],\"senders\":[\"SenderA\",\"SenderB\",\"SenderC\"]}",
+      "expected_output": "SenderC"
+    },
+    {
+      "input": "{\"messages\":[\"A B C D E\",\"F G H I J\",\"K L M N O\"],\"senders\":[\"Zebra\",\"Apple\",\"Banana\"]}",
+      "expected_output": "Zebra"
+    },
+    {
+      "input": "{\"messages\":[\"Hello\",\"World\",\"Chat\",\"Log\",\"Test\"],\"senders\":[\"A\",\"B\",\"C\",\"D\",\"E\"]}",
+      "expected_output": "E"
+    },
+    {
+      "input": "{\"messages\":[\"message with three words\",\"another message two words\"],\"senders\":[\"SenderX\",\"SenderY\"]}",
+      "expected_output": "SenderX"
+    },
+    {
+      "input": "{\"messages\":[\"one\",\"two three\",\"four five six\"],\"senders\":[\"Alpha\",\"Beta\",\"Gamma\"]}",
+      "expected_output": "Gamma"
+    },
+    {
+      "input": "{\"messages\":[\"word\",\"word\",\"word\",\"word\",\"word\",\"word\"],\"senders\":[\"A\",\"B\",\"C\",\"D\",\"E\",\"F\"]}",
+      "expected_output": "F"
+    },
+    {
+      "input": "{\"messages\":[\"shortest\",\"longest possible message with many words for testing the exact maximum length constraint\"],\"senders\":[\"Shorty\",\"Longy\"]}",
+      "expected_output": "Longy"
+    },
+    {
+      "input": "{\"messages\":[\"one word\",\"two words\",\"three words\",\"four words\",\"five words\"],\"senders\":[\"Alex\",\"Blake\",\"Casey\",\"David\",\"Erica\"]}",
+      "expected_output": "Erica"
+    },
+    {
+      "input": "{\"messages\":[\"message one\",\"message two\",\"message three\"],\"senders\":[\"A\",\"a\",\"Z\"]}",
+      "expected_output": "Z"
+    },
+    {
+      "input": "{\"messages\":[\"one\",\"one\",\"one\",\"one\",\"one\"],\"senders\":[\"Zoe\",\"Amy\",\"Bob\",\"Charlie\",\"David\"]}",
+      "expected_output": "Zoe"
+    },
+    {
+      "input": "{\"messages\":[\"this is a very long message with many words to test the length constraint of one hundred characters\"],\"senders\":[\"MaxLenMsg\"]}",
+      "expected_output": "MaxLenMsg"
+    },
+    {
+      "input": "{\"messages\":[\"one\",\"one\"],\"senders\":[\"UserA\",\"userA\"]}",
+      "expected_output": "userA"
+    },
+    {
+      "input": "{\"messages\":[\"one two\",\"three four\",\"five six\"],\"senders\":[\"AAA\",\"AAB\",\"AAC\"]}",
+      "expected_output": "AAC"
+    },
+    {
+      "input": "{\"messages\":[\"word\",\"word\",\"word\"],\"senders\":[\"A_sender_A\",\"B_sender_B\",\"C_sender_C\"]}",
+      "expected_output": "C_sender_C"
+    }
+  ]
+}

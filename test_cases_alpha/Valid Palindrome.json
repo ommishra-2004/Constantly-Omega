@@ -1,0 +1,196 @@
+{
+  "test_cases": [
+    {
+      "input": "A man, a plan, a canal: Panama",
+      "expected_output": "true"
+    },
+    {
+      "input": "race a car",
+      "expected_output": "false"
+    },
+    {
+      "input": " ",
+      "expected_output": "true"
+    },
+    {
+      "input": "a",
+      "expected_output": "true"
+    },
+    {
+      "input": "Z",
+      "expected_output": "true"
+    },
+    {
+      "input": "7",
+      "expected_output": "true"
+    },
+    {
+      "input": ".",
+      "expected_output": "true"
+    },
+    {
+      "input": "aa",
+      "expected_output": "true"
+    },
+    {
+      "input": "ab",
+      "expected_output": "false"
+    },
+    {
+      "input": "A,a",
+      "expected_output": "true"
+    },
+    {
+      "input": "A,b",
+      "expected_output": "false"
+    },
+    {
+      "input": "12",
+      "expected_output": "false"
+    },
+    {
+      "input": "11",
+      "expected_output": "true"
+    },
+    {
+      "input": "madam",
+      "expected_output": "true"
+    },
+    {
+      "input": "level",
+      "expected_output": "true"
+    },
+    {
+      "input": "12321",
+      "expected_output": "true"
+    },
+    {
+      "input": "rotor",
+      "expected_output": "true"
+    },
+    {
+      "input": "hello",
+      "expected_output": "false"
+    },
+    {
+      "input": "world",
+      "expected_output": "false"
+    },
+    {
+      "input": "12345",
+      "expected_output": "false"
+    },
+    {
+      "input": "abcbaZ",
+      "expected_output": "false"
+    },
+    {
+      "input": "Madam, I'm Adam",
+      "expected_output": "true"
+    },
+    {
+      "input": "No lemon, no melon.",
+      "expected_output": "true"
+    },
+    {
+      "input": "Was it a car or a cat I saw?",
+      "expected_output": "true"
+    },
+    {
+      "input": "Eva, can I see bees in a cave?",
+      "expected_output": "true"
+    },
+    {
+      "input": "0P",
+      "expected_output": "false"
+    },
+    {
+      "input": "A.B.A",
+      "expected_output": "true"
+    },
+    {
+      "input": "A!_!A",
+      "expected_output": "true"
+    },
+    {
+      "input": "R@c@R",
+      "expected_output": "true"
+    },
+    {
+      "input": "race a car is not",
+      "expected_output": "false"
+    },
+    {
+      "input": "Hello World!",
+      "expected_output": "false"
+    },
+    {
+      "input": "123 ABC",
+      "expected_output": "false"
+    },
+    {
+      "input": "A man, a plan, a canal: Panam",
+      "expected_output": "false"
+    },
+    {
+      "input": "!!!",
+      "expected_output": "true"
+    },
+    {
+      "input": ".,;:_ ",
+      "expected_output": "true"
+    },
+    {
+      "input": "!@#$%",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab",
+      "expected_output": "false"
+    },
+    {
+      "input": "A long string that is a palindrome, emordnilap a si taht gnirts gnol A",
+      "expected_output": "true"
+    },
+    {
+      "input": "A long string that is NOT a palindrome, emordnilap a si taht gnirts gnol A",
+      "expected_output": "false"
+    },
+    {
+      "input": "Top Spot",
+      "expected_output": "true"
+    },
+    {
+      "input": "My age is 0, 0 si ega yM",
+      "expected_output": "true"
+    },
+    {
+      "input": "xyzzyx",
+      "expected_output": "true"
+    },
+    {
+      "input": "zyxw",
+      "expected_output": "false"
+    },
+    {
+      "input": "a bc b a",
+      "expected_output": "true"
+    },
+    {
+      "input": "  .,!!a!!.,  ",
+      "expected_output": "true"
+    },
+    {
+      "input": "P@la@P",
+      "expected_output": "true"
+    },
+    {
+      "input": "Was it a cat I saw?",
+      "expected_output": "true"
+    }
+  ]
+}

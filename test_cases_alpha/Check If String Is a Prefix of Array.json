@@ -1,0 +1,148 @@
+{
+  "test_cases": [
+    {
+      "input": "s = \"iloveleetcode\", words = [\"i\",\"love\",\"leetcode\",\"apples\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"iloveleetcode\", words = [\"apples\",\"i\",\"love\",\"leetcode\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"hello\", words = [\"hello\", \"world\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"helloworld\", words = [\"hello\", \"world\", \"again\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcde\", words = [\"a\", \"b\", \"c\", \"d\", \"e\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"helloworldagain\", words = [\"hello\", \"world\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"h\", words = [\"hello\", \"world\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"helloworl\", words = [\"hello\", \"world\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"helloworldx\", words = [\"hello\", \"worldy\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"banana\", words = [\"apple\", \"banana\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"single\", words = [\"single\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"singleword\", words = [\"single\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"sing\", words = [\"single\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", words = [\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", words = [\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", words = [\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\",\"a\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"z\", words = [\"z\", \"x\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"z\", words = [\"y\", \"x\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", words = [\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\",\"abcde\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaaaaabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", words = [\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaaa\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcdef\", words = [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbb\", words = [\"aaaaaaaaaaaaaaaaaaaa\",\"bbbbbbbbbbbbbbbbbbbb\",\"cccccccccccccccccccc\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbx\", words = [\"aaaaaaaaaaaaaaaaaaaa\",\"bbbbbbbbbbbbbbbbbbbb\",\"cccccccccccccccccccc\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"applepie\", words = [\"apple\", \"pie\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"ple\", words = [\"apple\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"cat\", words = [\"cat\", \"dog\", \"mouse\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"dogcat\", words = [\"dog\", \"rat\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"ab\", words = [\"abc\", \"d\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"longwordtest\", words = [\"long\", \"word\", \"test\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabcabc\", words = [\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\",\"abc\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"concaten\", words = [\"concate\", \"nation\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abacaba\", words = [\"a\", \"b\", \"a\", \"c\", \"a\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"aaaaa\", words = [\"a\", \"a\", \"a\", \"a\", \"a\", \"a\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aaaaa\", words = [\"aa\", \"aaa\", \"a\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aaaaa\", words = [\"aa\", \"aa\", \"b\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcdefghijklm\", words = [\"abc\", \"defghijkl\"]",
+      "expected_output": "false"
+    }
+  ]
+}

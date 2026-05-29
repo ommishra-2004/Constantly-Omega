@@ -1,0 +1,200 @@
+{
+  "test_cases": [
+    {
+      "input": "s1 = \"abc\", s2 = \"abb\", s3 = \"ab\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "s1 = \"dac\", s2 = \"bac\", s3 = \"cac\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "s1 = \"abc\", s2 = \"abc\", s3 = \"abc\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s1 = \"ab\", s2 = \"abc\", s3 = \"abcd\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s1 = \"xabc\", s2 = \"ydef\", s3 = \"zghi\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "s1 = \"ax\", s2 = \"ay\", s3 = \"az\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s1 = \"a\", s2 = \"a\", s3 = \"a\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s1 = \"a\", s2 = \"b\", s3 = \"c\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "s1 = \"a\", s2 = \"a\", s3 = \"b\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "s1 = \"aaaaa\", s2 = \"aaaaab\", s3 = \"aaaaac\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "s1 = \"longestcommonprefix\", s2 = \"longestcommonprefix_suffix1\", s3 = \"longestcommonprefix_suffix2\"",
+      "expected_output": "20"
+    },
+    {
+      "input": "s1 = \"abcdefg\", s2 = \"abcefg\", s3 = \"abcfg\"",
+      "expected_output": "9"
+    },
+    {
+      "input": "s1 = \"topcoder\", s2 = \"topcoderopen\", s3 = \"topcoderopencompetition\"",
+      "expected_output": "19"
+    },
+    {
+      "input": "s1 = \"a\", s2 = \"ab\", s3 = \"abc\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s1 = \"z\", s2 = \"y\", s3 = \"x\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "s1 = \"zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz\", s2 = \"zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz\", s3 = \"zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s1 = \"abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\", s2 = \"accccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\", s3 = \"addddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd\"",
+      "expected_output": "297"
+    },
+    {
+      "input": "s1 = \"baaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", s2 = \"caaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", s3 = \"daaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "s1 = \"x\", s2 = \"xa\", s3 = \"xab\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s1 = \"apple\", s2 = \"apricot\", s3 = \"apply\"",
+      "expected_output": "11"
+    },
+    {
+      "input": "s1 = \"race\", s2 = \"racing\", s3 = \"races\"",
+      "expected_output": "6"
+    },
+    {
+      "input": "s1 = \"flower\", s2 = \"flow\", s3 = \"flight\"",
+      "expected_output": "10"
+    },
+    {
+      "input": "s1 = \"aa\", s2 = \"ab\", s3 = \"ac\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s1 = \"shortest\", s2 = \"short\", s3 = \"shorter\"",
+      "expected_output": "5"
+    },
+    {
+      "input": "s1 = \"zxy\", s2 = \"zya\", s3 = \"zxb\"",
+      "expected_output": "6"
+    },
+    {
+      "input": "s1 = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", s2 = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", s3 = \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "s1 = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", s2 = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", s3 = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s1 = \"longstring_x\", s2 = \"longstring_y\", s3 = \"longstring_z\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s1 = \"veryverylongprefix1\", s2 = \"veryverylongprefix2\", s3 = \"veryverylongprefix3\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s1 = \"xabcd\", s2 = \"yabcd\", s3 = \"zabcd\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "s1 = \"a\", s2 = \"ab\", s3 = \"ac\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "s1 = \"abcde\", s2 = \"abxde\", s3 = \"abyde\"",
+      "expected_output": "9"
+    },
+    {
+      "input": "s1 = \"test\", s2 = \"testing\", s3 = \"tested\"",
+      "expected_output": "5"
+    },
+    {
+      "input": "s1 = \"apple\", s2 = \"banana\", s3 = \"cherry\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "s1 = \"a\", s2 = \"bcd\", s3 = \"efg\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "s1 = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", s2 = \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\", s3 = \"cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "s1 = \"abc\", s2 = \"abc\", s3 = \"xbc\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "s1 = \"abc\", s2 = \"abc\", s3 = \"abd\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s1 = \"xza\", s2 = \"yba\", s3 = \"zca\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "s1 = \"prefix\", s2 = \"prefixsuffix1\", s3 = \"prefixsuffix2\"",
+      "expected_output": "20"
+    },
+    {
+      "input": "s1 = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaax\", s2 = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaay\", s3 = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaz\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s1 = \"ab\", s2 = \"ac\", s3 = \"ad\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s1 = \"ab\", s2 = \"cd\", s3 = \"ef\"",
+      "expected_output": "-1"
+    },
+    {
+      "input": "s1 = \"apple\", s2 = \"apricot\", s3 = \"applypie\"",
+      "expected_output": "14"
+    },
+    {
+      "input": "s1 = \"sameprefix_x\", s2 = \"sameprefix_y\", s3 = \"sameprefix_z\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s1 = \"middle\", s2 = \"middleware\", s3 = \"midlife\"",
+      "expected_output": "8"
+    },
+    {
+      "input": "s1 = \"hello\", s2 = \"hell\", s3 = \"he\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s1 = \"a\", s2 = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", s3 = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"",
+      "expected_output": "148"
+    },
+    {
+      "input": "s1 = \"commonprefix\", s2 = \"commonprefixx\", s3 = \"commonprefixxy\"",
+      "expected_output": "3"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": "a"
+    },
+    {
+      "input": "z",
+      "expected_output": "z"
+    },
+    {
+      "input": "aa",
+      "expected_output": "aa"
+    },
+    {
+      "input": "ab",
+      "expected_output": "ab"
+    },
+    {
+      "input": "ba",
+      "expected_output": "ab"
+    },
+    {
+      "input": "az",
+      "expected_output": "az"
+    },
+    {
+      "input": "za",
+      "expected_output": "az"
+    },
+    {
+      "input": "abc",
+      "expected_output": "abc"
+    },
+    {
+      "input": "cba",
+      "expected_output": "abc"
+    },
+    {
+      "input": "aaa",
+      "expected_output": "aaa"
+    },
+    {
+      "input": "rat",
+      "expected_output": "art"
+    },
+    {
+      "input": "leetcode",
+      "expected_output": "cdelotee"
+    },
+    {
+      "input": "zyxw",
+      "expected_output": "wxyz"
+    },
+    {
+      "input": "aaaabbbbcccc",
+      "expected_output": "abccbaabccba"
+    },
+    {
+      "input": "aaabbb",
+      "expected_output": "abbaab"
+    },
+    {
+      "input": "aacc",
+      "expected_output": "acca"
+    },
+    {
+      "input": "acac",
+      "expected_output": "acca"
+    },
+    {
+      "input": "abacaba",
+      "expected_output": "abcbaaa"
+    },
+    {
+      "input": "ababa",
+      "expected_output": "abbaa"
+    },
+    {
+      "input": "azaz",
+      "expected_output": "azza"
+    },
+    {
+      "input": "abracadabra",
+      "expected_output": "abcdrbraaaa"
+    },
+    {
+      "input": "mississippi",
+      "expected_output": "impsspiissi"
+    },
+    {
+      "input": "banana",
+      "expected_output": "abnnaa"
+    },
+    {
+      "input": "apple",
+      "expected_output": "aelpp"
+    },
+    {
+      "input": "test",
+      "expected_output": "estt"
+    },
+    {
+      "input": "hello",
+      "expected_output": "ehllo"
+    },
+    {
+      "input": "world",
+      "expected_output": "dlorw"
+    },
+    {
+      "input": "programming",
+      "expected_output": "agimnoprrmg"
+    },
+    {
+      "input": "racecar",
+      "expected_output": "acerrca"
+    },
+    {
+      "input": "level",
+      "expected_output": "ellv"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "abcdefghijklmnopqrstuvwxyz"
+    },
+    {
+      "input": "zyxwuvtsrqponmlkjihgfedcba",
+      "expected_output": "abcdefghijklmnopqrstuvwxyz"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzzyxwuvtsrqponmlkjihgfedcba",
+      "expected_output": "abcdefghijklmnopqrstuvwxyzzyxwuvtsrqponmlkjihgfedcba"
+    },
+    {
+      "input": "topcoderopen",
+      "expected_output": "cdenoprtopeo"
+    },
+    {
+      "input": "bacacb",
+      "expected_output": "abccba"
+    },
+    {
+      "input": "xxyyzz",
+      "expected_output": "xyzyxz"
+    },
+    {
+      "input": "zzzaaccc",
+      "expected_output": "aczzcaacz"
+    },
+    {
+      "input": "aaabbbcccdd",
+      "expected_output": "abcd_dcba_abc"
+    },
+    {
+      "input": "zzzaaaccceeefff",
+      "expected_output": "acefzfeacacefz"
+    },
+    {
+      "input": "a",
+      "expected_output": "a"
+    },
+    {
+      "input": "z",
+      "expected_output": "z"
+    },
+    {
+      "input": "aaaaa",
+      "expected_output": "aaaaa"
+    },
+    {
+      "input": "bbbbb",
+      "expected_output": "bbbbb"
+    },
+    {
+      "input": "ccccc",
+      "expected_output": "ccccc"
+    },
+    {
+      "input": "abcde",
+      "expected_output": "abcde"
+    },
+    {
+      "input": "edcba",
+      "expected_output": "abcde"
+    },
+    {
+      "input": "zaqwsxcderfvbgtyhnmjiuklop",
+      "expected_output": "abcdefghijklmnopqrstuvwxyz"
+    },
+    {
+      "input": "azbycxdwevfugthsirjqkplomn",
+      "expected_output": "abcdefghijklmnopqrstuvwxyz"
+    },
+    {
+      "input": "xzyabc",
+      "expected_output": "abcxyz"
+    },
+    {
+      "input": "cba",
+      "expected_output": "abc"
+    }
+  ]
+}

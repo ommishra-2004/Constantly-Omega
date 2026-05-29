@@ -1,0 +1,168 @@
+{
+  "test_cases": [
+    {
+      "input": "2523533",
+      "expected_output": "23"
+    },
+    {
+      "input": "221",
+      "expected_output": "21"
+    },
+    {
+      "input": "22",
+      "expected_output": ""
+    },
+    {
+      "input": "11",
+      "expected_output": ""
+    },
+    {
+      "input": "12",
+      "expected_output": ""
+    },
+    {
+      "input": "21",
+      "expected_output": ""
+    },
+    {
+      "input": "122",
+      "expected_output": "12"
+    },
+    {
+      "input": "1333",
+      "expected_output": "13"
+    },
+    {
+      "input": "3331",
+      "expected_output": "31"
+    },
+    {
+      "input": "2211",
+      "expected_output": ""
+    },
+    {
+      "input": "123",
+      "expected_output": ""
+    },
+    {
+      "input": "987654321987654321",
+      "expected_output": ""
+    },
+    {
+      "input": "2233",
+      "expected_output": ""
+    },
+    {
+      "input": "123123123",
+      "expected_output": ""
+    },
+    {
+      "input": "555554444",
+      "expected_output": "54"
+    },
+    {
+      "input": "1223334444",
+      "expected_output": "12"
+    },
+    {
+      "input": "99999999988888888",
+      "expected_output": "98"
+    },
+    {
+      "input": "88888888999999999",
+      "expected_output": "89"
+    },
+    {
+      "input": "7777777666666",
+      "expected_output": "76"
+    },
+    {
+      "input": "122333444455555666666777777788888888999999999",
+      "expected_output": "12"
+    },
+    {
+      "input": "123456789123456789123456789123456789123456789123456789123456789123456789123456789123456789",
+      "expected_output": ""
+    },
+    {
+      "input": "1212",
+      "expected_output": ""
+    },
+    {
+      "input": "112233",
+      "expected_output": ""
+    },
+    {
+      "input": "323223",
+      "expected_output": ""
+    },
+    {
+      "input": "4343343334",
+      "expected_output": ""
+    },
+    {
+      "input": "1122333",
+      "expected_output": "23"
+    },
+    {
+      "input": "1111111111111111111111111111111111111111111111111111111111111111111111111111111123233",
+      "expected_output": "23"
+    },
+    {
+      "input": "133322",
+      "expected_output": "13"
+    },
+    {
+      "input": "333122",
+      "expected_output": "31"
+    },
+    {
+      "input": "1111111111",
+      "expected_output": ""
+    },
+    {
+      "input": "9999999999",
+      "expected_output": ""
+    },
+    {
+      "input": "22333",
+      "expected_output": "23"
+    },
+    {
+      "input": "33322",
+      "expected_output": "32"
+    },
+    {
+      "input": "4444333",
+      "expected_output": "43"
+    },
+    {
+      "input": "3334444",
+      "expected_output": "34"
+    },
+    {
+      "input": "2214444",
+      "expected_output": "21"
+    },
+    {
+      "input": "142536142536",
+      "expected_output": ""
+    },
+    {
+      "input": "66666655555",
+      "expected_output": "65"
+    },
+    {
+      "input": "888888887777777",
+      "expected_output": "87"
+    },
+    {
+      "input": "123456789",
+      "expected_output": ""
+    },
+    {
+      "input": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+      "expected_output": ""
+    }
+  ]
+}

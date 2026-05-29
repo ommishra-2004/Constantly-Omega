@@ -1,0 +1,116 @@
+{
+  "test_cases": [
+    {
+      "input": "nums = [1,-1,1], limit = 3, goal = -4",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums = [1,-10,9,1], limit = 100, goal = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [1,2,3], limit = 10, goal = 6",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums = [-5,5], limit = 1, goal = 0",
+      "expected_output": "0"
+    },
+    {
+      "input": "nums = [0], limit = 10, goal = 5",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [0], limit = 10, goal = -5",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [0], limit = 10, goal = 10",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [0], limit = 10, goal = -10",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [0], limit = 10, goal = 30",
+      "expected_output": "3"
+    },
+    {
+      "input": "nums = [0], limit = 10, goal = -30",
+      "expected_output": "3"
+    },
+    {
+      "input": "nums = [0], limit = 10, goal = 35",
+      "expected_output": "4"
+    },
+    {
+      "input": "nums = [0], limit = 10, goal = -35",
+      "expected_output": "4"
+    },
+    {
+      "input": "nums = [0], limit = 1, goal = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [1], limit = 1, goal = 5",
+      "expected_output": "4"
+    },
+    {
+      "input": "nums = [-1], limit = 1, goal = -5",
+      "expected_output": "4"
+    },
+    {
+      "input": "nums = [1000000], limit = 1000000, goal = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [0], limit = 1000000, goal = 1000000000",
+      "expected_output": "1000"
+    },
+    {
+      "input": "nums = [1000000], limit = 1, goal = -1000000000",
+      "expected_output": "1001000000"
+    },
+    {
+      "input": "nums = [-1000000], limit = 1, goal = 1000000000",
+      "expected_output": "1001000000"
+    },
+    {
+      "input": "nums = [10,-5,2], limit = 7, goal = 10",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [-10,5,-2], limit = 7, goal = -10",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [10,-5,2], limit = 7, goal = 20",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums = [10,-5,2], limit = 7, goal = -10",
+      "expected_output": "3"
+    },
+    {
+      "input": "nums = [5,5,-5], limit = 5, goal = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [5,5,5], limit = 5, goal = 0",
+      "expected_output": "3"
+    },
+    {
+      "input": "nums = [-10], limit = 5, goal = -20",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums = [10], limit = 5, goal = -10",
+      "expected_output": "4"
+    },
+    {
+      "input": "nums = [-10], limit = 5, goal = 10",
+      "expected_output": "4"
+    }
+  ]
+}

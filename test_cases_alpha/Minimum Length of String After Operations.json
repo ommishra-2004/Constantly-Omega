@@ -1,0 +1,200 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "aa",
+      "expected_output": "2"
+    },
+    {
+      "input": "aaa",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaaa",
+      "expected_output": "2"
+    },
+    {
+      "input": "aaaaa",
+      "expected_output": "1"
+    },
+    {
+      "input": "abcde",
+      "expected_output": "5"
+    },
+    {
+      "input": "topcoderopen",
+      "expected_output": "12"
+    },
+    {
+      "input": "abaacbcbb",
+      "expected_output": "5"
+    },
+    {
+      "input": "abacaba",
+      "expected_output": "5"
+    },
+    {
+      "input": "mississippi",
+      "expected_output": "7"
+    },
+    {
+      "input": "axaxaxa",
+      "expected_output": "3"
+    },
+    {
+      "input": "bab",
+      "expected_output": "3"
+    },
+    {
+      "input": "abccba",
+      "expected_output": "6"
+    },
+    {
+      "input": "abcdcba",
+      "expected_output": "7"
+    },
+    {
+      "input": "ababa",
+      "expected_output": "3"
+    },
+    {
+      "input": "ababaaba",
+      "expected_output": "4"
+    },
+    {
+      "input": "aab",
+      "expected_output": "3"
+    },
+    {
+      "input": "baa",
+      "expected_output": "3"
+    },
+    {
+      "input": "zzza",
+      "expected_output": "2"
+    },
+    {
+      "input": "zzzaaa",
+      "expected_output": "2"
+    },
+    {
+      "input": "azbycxdw",
+      "expected_output": "8"
+    },
+    {
+      "input": "xoxox",
+      "expected_output": "1"
+    },
+    {
+      "input": "racecar",
+      "expected_output": "7"
+    },
+    {
+      "input": "google",
+      "expected_output": "6"
+    },
+    {
+      "input": "banana",
+      "expected_output": "6"
+    },
+    {
+      "input": "zzzza",
+      "expected_output": "2"
+    },
+    {
+      "input": "zyxwvutsrqponmlkjihgfedcba",
+      "expected_output": "26"
+    },
+    {
+      "input": "qwertyuiopasdfghjklzxcvbnm",
+      "expected_output": "26"
+    },
+    {
+      "input": "level",
+      "expected_output": "5"
+    },
+    {
+      "input": "madam",
+      "expected_output": "5"
+    },
+    {
+      "input": "rotor",
+      "expected_output": "3"
+    },
+    {
+      "input": "noon",
+      "expected_output": "4"
+    },
+    {
+      "input": "aaaaaa",
+      "expected_output": "2"
+    },
+    {
+      "input": "aaaaaaaa",
+      "expected_output": "2"
+    },
+    {
+      "input": "aaaaaaaaa",
+      "expected_output": "1"
+    },
+    {
+      "input": "abccbadefggfe",
+      "expected_output": "13"
+    },
+    {
+      "input": "xoxoxox",
+      "expected_output": "1"
+    },
+    {
+      "input": "abcdefghihgfedcba",
+      "expected_output": "17"
+    },
+    {
+      "input": "xyzaxyza",
+      "expected_output": "8"
+    },
+    {
+      "input": "azaza",
+      "expected_output": "3"
+    },
+    {
+      "input": "abracadabra",
+      "expected_output": "7"
+    },
+    {
+      "input": "bookkeeper",
+      "expected_output": "10"
+    },
+    {
+      "input": "teststring",
+      "expected_output": "10"
+    },
+    {
+      "input": "zzzaazzzaa",
+      "expected_output": "6"
+    },
+    {
+      "input": "abccbaa",
+      "expected_output": "7"
+    },
+    {
+      "input": "abccbaab",
+      "expected_output": "8"
+    },
+    {
+      "input": "zzzaazzzaaz",
+      "expected_output": "7"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzzzyxwuvtsrqponmlkjihgfedcba",
+      "expected_output": "51"
+    },
+    {
+      "input": "z",
+      "expected_output": "1"
+    }
+  ]
+}

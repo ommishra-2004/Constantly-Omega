@@ -1,0 +1,176 @@
+{
+  "test_cases": [
+    {
+      "input": "num1 = 12, num2 = 5",
+      "expected_output": "17"
+    },
+    {
+      "input": "num1 = -10, num2 = 4",
+      "expected_output": "-6"
+    },
+    {
+      "input": "num1 = 0, num2 = 0",
+      "expected_output": "0"
+    },
+    {
+      "input": "num1 = 50, num2 = 50",
+      "expected_output": "100"
+    },
+    {
+      "input": "num1 = -50, num2 = -50",
+      "expected_output": "-100"
+    },
+    {
+      "input": "num1 = 100, num2 = 0",
+      "expected_output": "100"
+    },
+    {
+      "input": "num1 = 0, num2 = 100",
+      "expected_output": "100"
+    },
+    {
+      "input": "num1 = -100, num2 = 0",
+      "expected_output": "-100"
+    },
+    {
+      "input": "num1 = 0, num2 = -100",
+      "expected_output": "-100"
+    },
+    {
+      "input": "num1 = 100, num2 = 100",
+      "expected_output": "200"
+    },
+    {
+      "input": "num1 = -100, num2 = -100",
+      "expected_output": "-200"
+    },
+    {
+      "input": "num1 = 100, num2 = -100",
+      "expected_output": "0"
+    },
+    {
+      "input": "num1 = -100, num2 = 100",
+      "expected_output": "0"
+    },
+    {
+      "input": "num1 = 1, num2 = 1",
+      "expected_output": "2"
+    },
+    {
+      "input": "num1 = -1, num2 = -1",
+      "expected_output": "-2"
+    },
+    {
+      "input": "num1 = 1, num2 = -1",
+      "expected_output": "0"
+    },
+    {
+      "input": "num1 = -1, num2 = 1",
+      "expected_output": "0"
+    },
+    {
+      "input": "num1 = 99, num2 = 1",
+      "expected_output": "100"
+    },
+    {
+      "input": "num1 = 1, num2 = 99",
+      "expected_output": "100"
+    },
+    {
+      "input": "num1 = -99, num2 = -1",
+      "expected_output": "-100"
+    },
+    {
+      "input": "num1 = -1, num2 = -99",
+      "expected_output": "-100"
+    },
+    {
+      "input": "num1 = 100, num2 = -1",
+      "expected_output": "99"
+    },
+    {
+      "input": "num1 = -100, num2 = 1",
+      "expected_output": "-99"
+    },
+    {
+      "input": "num1 = 5, num2 = -12",
+      "expected_output": "-7"
+    },
+    {
+      "input": "num1 = -12, num2 = 5",
+      "expected_output": "-7"
+    },
+    {
+      "input": "num1 = 12, num2 = -5",
+      "expected_output": "7"
+    },
+    {
+      "input": "num1 = -5, num2 = 12",
+      "expected_output": "7"
+    },
+    {
+      "input": "num1 = 25, num2 = 75",
+      "expected_output": "100"
+    },
+    {
+      "input": "num1 = -25, num2 = -75",
+      "expected_output": "-100"
+    },
+    {
+      "input": "num1 = 50, num2 = -25",
+      "expected_output": "25"
+    },
+    {
+      "input": "num1 = -50, num2 = 25",
+      "expected_output": "-25"
+    },
+    {
+      "input": "num1 = 30, num2 = 60",
+      "expected_output": "90"
+    },
+    {
+      "input": "num1 = -30, num2 = -60",
+      "expected_output": "-90"
+    },
+    {
+      "input": "num1 = 70, num2 = -30",
+      "expected_output": "40"
+    },
+    {
+      "input": "num1 = -70, num2 = 30",
+      "expected_output": "-40"
+    },
+    {
+      "input": "num1 = 45, num2 = 45",
+      "expected_output": "90"
+    },
+    {
+      "input": "num1 = -45, num2 = -45",
+      "expected_output": "-90"
+    },
+    {
+      "input": "num1 = 45, num2 = -45",
+      "expected_output": "0"
+    },
+    {
+      "input": "num1 = -45, num2 = 45",
+      "expected_output": "0"
+    },
+    {
+      "input": "num1 = 99, num2 = 0",
+      "expected_output": "99"
+    },
+    {
+      "input": "num1 = -99, num2 = 0",
+      "expected_output": "-99"
+    },
+    {
+      "input": "num1 = 0, num2 = 99",
+      "expected_output": "99"
+    },
+    {
+      "input": "num1 = 0, num2 = -99",
+      "expected_output": "-99"
+    }
+  ]
+}

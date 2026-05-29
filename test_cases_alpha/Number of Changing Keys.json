@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": "0"
+    },
+    {
+      "input": "A",
+      "expected_output": "0"
+    },
+    {
+      "input": "aa",
+      "expected_output": "0"
+    },
+    {
+      "input": "AA",
+      "expected_output": "0"
+    },
+    {
+      "input": "aA",
+      "expected_output": "0"
+    },
+    {
+      "input": "Aa",
+      "expected_output": "0"
+    },
+    {
+      "input": "ab",
+      "expected_output": "1"
+    },
+    {
+      "input": "AB",
+      "expected_output": "1"
+    },
+    {
+      "input": "aB",
+      "expected_output": "1"
+    },
+    {
+      "input": "Ab",
+      "expected_output": "1"
+    },
+    {
+      "input": "aAbBcC",
+      "expected_output": "2"
+    },
+    {
+      "input": "AaAaAaaA",
+      "expected_output": "0"
+    },
+    {
+      "input": "abc",
+      "expected_output": "2"
+    },
+    {
+      "input": "ABC",
+      "expected_output": "2"
+    },
+    {
+      "input": "aBc",
+      "expected_output": "2"
+    },
+    {
+      "input": "apple",
+      "expected_output": "3"
+    },
+    {
+      "input": "banana",
+      "expected_output": "4"
+    },
+    {
+      "input": "Mississippi",
+      "expected_output": "7"
+    },
+    {
+      "input": "Programming",
+      "expected_output": "9"
+    },
+    {
+      "input": "zzzyyyxxx",
+      "expected_output": "2"
+    },
+    {
+      "input": "ZZzzyYyYxxX",
+      "expected_output": "2"
+    },
+    {
+      "input": "aaaaaaaaaa",
+      "expected_output": "0"
+    },
+    {
+      "input": "aAaAaAaAaA",
+      "expected_output": "0"
+    },
+    {
+      "input": "abcdefghij",
+      "expected_output": "9"
+    },
+    {
+      "input": "zyxwutsrqp",
+      "expected_output": "9"
+    },
+    {
+      "input": "aZAzaZAzaZ",
+      "expected_output": "5"
+    },
+    {
+      "input": "zYzYzY",
+      "expected_output": "2"
+    },
+    {
+      "input": "aBaBaB",
+      "expected_output": "2"
+    },
+    {
+      "input": "TYPEWRITER",
+      "expected_output": "9"
+    },
+    {
+      "input": "tYpEwRiTeR",
+      "expected_output": "9"
+    },
+    {
+      "input": "TheQuickBrownFox",
+      "expected_output": "15"
+    },
+    {
+      "input": "thequickbrownfoxjumpsoverthelazyfox",
+      "expected_output": "31"
+    },
+    {
+      "input": "ABCDEFGHIJKLMNOPQRSTUVWXYZ",
+      "expected_output": "25"
+    },
+    {
+      "input": "zyxwuvtsrqponmlkjihgfedcba",
+      "expected_output": "25"
+    },
+    {
+      "input": "aBcDeFgHiJkLmNoPqRsTuVwXyZ",
+      "expected_output": "25"
+    },
+    {
+      "input": "ZzYyXxWwVvUuTtSsRrQqPpOoNnMmLlKkJjIiHhGgFfEeDdCcBbAa",
+      "expected_output": "25"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "0"
+    },
+    {
+      "input": "aA",
+      "expected_output": "0"
+    },
+    {
+      "input": "ab",
+      "expected_output": "99"
+    },
+    {
+      "input": "abc",
+      "expected_output": "99"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyzABCD",
+      "expected_output": "79"
+    },
+    {
+      "input": "aBcDeFgHiJkLmNoPqRsTuVwXyZaBcDeFgHiJkLmNoPqRsTuVwXyZaBcDeFgHiJkLmNoPqRsTuVwXyZ",
+      "expected_output": "77"
+    },
+    {
+      "input": "zYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzYzY",
+      "expected_output": "98"
+    },
+    {
+      "input": "Zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+      "expected_output": "0"
+    },
+    {
+      "input": "ZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+      "expected_output": "2"
+    },
+    {
+      "input": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzyzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+      "expected_output": "2"
+    },
+    {
+      "input": "AZBYCXDWEVFUGTHSIRJKOQPLMNzyxwuvtsrqponmlkjihgfedcba",
+      "expected_output": "51"
+    },
+    {
+      "input": "aaaaaBbbbbCCCCCdddddEEEEEfffffGGGGGhhhhhIIIIIjjjjjKKKKKllllLmmmmMNNNNNoooooPPPPpQqqqqRRRRRsssssTTTTTUUUUUvvvvvWWWWWXXXXXYYYYYZZZZZ",
+      "expected_output": "25"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcd",
+      "expected_output": "77"
+    }
+  ]
+}

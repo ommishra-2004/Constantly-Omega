@@ -1,0 +1,132 @@
+{
+  "test_cases": [
+    {
+      "input": "words = [\"a\",\"b\",\"c\",\"ab\",\"bc\",\"abc\"], s = \"abc\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "words = [\"a\",\"a\"], s = \"aa\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "words = [\"a\", \"ab\", \"abc\", \"abcd\"], s = \"abcd\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "words = [\"b\", \"c\", \"bcd\"], s = \"abc\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"abcd\", \"a\", \"abcde\", \"abc\"], s = \"abc\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "words = [\"abc\", \"def\", \"ghi\"], s = \"abc\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "words = [\"a\", \"b\", \"c\"], s = \"a\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "words = [\"a\", \"abc\", \"abcdefghij\", \"xyz\", \"abcdefghijk\", \"ab\"], s = \"abcdefghij\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "words = [\"x\", \"y\", \"z\"], s = \"abcdefghij\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"a\", \"a\", \"a\"], s = \"abc\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "words = [\"b\", \"b\", \"b\"], s = \"abc\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"a\", \"aa\", \"aaa\", \"aaaaa\", \"aaaaaa\", \"b\"], s = \"aaaaa\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "words = [\"abc\"], s = \"abcdef\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "words = [\"def\"], s = \"abcdef\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"b\", \"ab\", \"cde\"], s = \"a\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"a\", \"a\", \"b\", \"c\"], s = \"a\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "words = [\"a\", \"b\", \"ab\", \"abc\", \"x\", \"a\"], s = \"ab\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "words = [\"ap\", \"app\", \"appl\", \"apple\", \"apply\", \"appx\"], s = \"apple\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "words = [\"a\"], s = \"a\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "words = [\"b\"], s = \"a\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"p\", \"pr\", \"pro\", \"prog\", \"progra\", \"program\", \"programming\", \"prograx\", \"m\", \"g\", \"a\"], s = \"program\"",
+      "expected_output": "6"
+    },
+    {
+      "input": "words = [\"t\", \"te\", \"tes\", \"test\", \"testi\", \"testin\"], s = \"testing\"",
+      "expected_output": "6"
+    },
+    {
+      "input": "words = [\"da\", \"data\", \"dat\", \"data\", \"d\", \"data\"], s = \"data\"",
+      "expected_output": "6"
+    },
+    {
+      "input": "words = [\"world\", \"goodbye\", \"hi\"], s = \"hello\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"apricot\", \"application\", \"apt\", \"a\"], s = \"apple\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "words = [\"a\", \"b\", \"c\", \"ab\", \"ac\", \"abc\", \"ax\", \"ay\"], s = \"abcdefghij\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "words = [\"a\", \"ab\", \"abc\", \"abcd\", \"abcde\", \"abcdef\", \"abcdefg\", \"abcdefgh\", \"abcdefghi\", \"abcdefghij\"], s = \"abcdefghij\"",
+      "expected_output": "10"
+    },
+    {
+      "input": "words = [\"z\", \"zy\", \"zyx\", \"zyxwuvtsrq\", \"zyxwuvtsrqa\", \"x\", \"zyxwuvtsra\"], s = \"zyxwuvtsrq\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "words = [\"t\", \"te\", \"tes\", \"test\", \"testst\", \"teststri\", \"teststring\", \"tester\", \"text\", \"top\", \"tea\", \"testt\", \"testr\"], s = \"teststring\"",
+      "expected_output": "7"
+    },
+    {
+      "input": "words = [\"a\", \"a\", \"a\", \"a\", \"a\"], s = \"a\"",
+      "expected_output": "5"
+    },
+    {
+      "input": "words = [\"b\", \"c\", \"d\", \"e\", \"f\"], s = \"a\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"a\", \"ab\", \"aba\", \"abab\", \"ababa\", \"ababab\", \"b\", \"bab\"], s = \"ababab\"",
+      "expected_output": "6"
+    }
+  ]
+}

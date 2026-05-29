@@ -1,0 +1,136 @@
+{
+  "test_cases": [
+    {
+      "input": "successes",
+      "expected_output": "6"
+    },
+    {
+      "input": "aeiaeia",
+      "expected_output": "3"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "z",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaaaa",
+      "expected_output": "5"
+    },
+    {
+      "input": "bbbbb",
+      "expected_output": "5"
+    },
+    {
+      "input": "aeiouaeiou",
+      "expected_output": "2"
+    },
+    {
+      "input": "bcdfghjklmnpqrstvwxyz",
+      "expected_output": "1"
+    },
+    {
+      "input": "rhythm",
+      "expected_output": "1"
+    },
+    {
+      "input": "euouae",
+      "expected_output": "2"
+    },
+    {
+      "input": "apple",
+      "expected_output": "3"
+    },
+    {
+      "input": "banana",
+      "expected_output": "5"
+    },
+    {
+      "input": "mississippi",
+      "expected_output": "8"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "2"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "100"
+    },
+    {
+      "input": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+      "expected_output": "100"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "expected_output": "100"
+    },
+    {
+      "input": "aeioubbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "expected_output": "96"
+    },
+    {
+      "input": "bbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "100"
+    },
+    {
+      "input": "programmingisfun",
+      "expected_output": "4"
+    },
+    {
+      "input": "hello",
+      "expected_output": "3"
+    },
+    {
+      "input": "world",
+      "expected_output": "2"
+    },
+    {
+      "input": "mystery",
+      "expected_output": "3"
+    },
+    {
+      "input": "crypt",
+      "expected_output": "1"
+    },
+    {
+      "input": "zzzaaaccceeeiiiooouuu",
+      "expected_output": "6"
+    },
+    {
+      "input": "aeiou",
+      "expected_output": "1"
+    },
+    {
+      "input": "bcdf",
+      "expected_output": "1"
+    },
+    {
+      "input": "bbaacccdddeee",
+      "expected_output": "6"
+    },
+    {
+      "input": "zyxw",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaaaabbbbbccceeefffiiiooouuuu",
+      "expected_output": "10"
+    },
+    {
+      "input": "qwertyyuiopasdfghjklzxcvbnm",
+      "expected_output": "3"
+    },
+    {
+      "input": "zxcvbnmlkjhgfdsaqwertyuiop",
+      "expected_output": "2"
+    },
+    {
+      "input": "aaaaabbbcceeefffggghhhiiijjjoookkklllmmm",
+      "expected_output": "8"
+    }
+  ]
+}

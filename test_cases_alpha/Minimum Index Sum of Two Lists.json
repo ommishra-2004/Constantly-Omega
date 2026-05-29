@@ -1,0 +1,88 @@
+{
+  "test_cases": [
+    {
+      "input": "list1 = [\"Shogun\",\"Tapioca Express\",\"Burger King\",\"KFC\"], list2 = [\"Piatti\",\"The Grill at Torrey Pines\",\"Hungry Hunter Steakhouse\",\"Shogun\"]",
+      "expected_output": "[\"Shogun\"]"
+    },
+    {
+      "input": "list1 = [\"Shogun\",\"Tapioca Express\",\"Burger King\",\"KFC\"], list2 = [\"KFC\",\"Shogun\",\"Burger King\"]",
+      "expected_output": "[\"Shogun\"]"
+    },
+    {
+      "input": "list1 = [\"happy\",\"sad\",\"good\"], list2 = [\"sad\",\"happy\",\"good\"]",
+      "expected_output": "[\"happy\",\"sad\"]"
+    },
+    {
+      "input": "list1 = [\"A\"], list2 = [\"A\"]",
+      "expected_output": "[\"A\"]"
+    },
+    {
+      "input": "list1 = [\"A\",\"B\"], list2 = [\"A\",\"C\"]",
+      "expected_output": "[\"A\"]"
+    },
+    {
+      "input": "list1 = [\"A\",\"B\",\"C\"], list2 = [\"B\",\"A\",\"D\"]",
+      "expected_output": "[\"A\",\"B\"]"
+    },
+    {
+      "input": "list1 = [\"Item1\",\"Item2\",\"Item3\"], list2 = [\"Item3\",\"Item2\",\"Item1\"]",
+      "expected_output": "[\"Item1\",\"Item2\",\"Item3\"]"
+    },
+    {
+      "input": "list1 = [\"long string one\",\"short string\"], list2 = [\"another string\",\"long string one\"]",
+      "expected_output": "[\"long string one\"]"
+    },
+    {
+      "input": "list1 = [\"very long string with spaces 1\",\"very long string with spaces 2\"], list2 = [\"very long string with spaces 2\",\"very long string with spaces 1\"]",
+      "expected_output": "[\"very long string with spaces 1\",\"very long string with spaces 2\"]"
+    },
+    {
+      "input": "list1 = [\"apple\",\"banana\",\"cherry\",\"date\"], list2 = [\"grape\",\"apple\",\"kiwi\",\"banana\",\"cherry\"]",
+      "expected_output": "[\"apple\"]"
+    },
+    {
+      "input": "list1 = [\"a\",\"b\",\"c\",\"d\"], list2 = [\"d\",\"c\",\"b\",\"a\"]",
+      "expected_output": "[\"a\",\"b\",\"c\",\"d\"]"
+    },
+    {
+      "input": "list1 = [\"X\",\"Y\",\"Z\",\"A\"], list2 = [\"A\"]",
+      "expected_output": "[\"A\"]"
+    },
+    {
+      "input": "list1 = [\"A\"], list2 = [\"X\",\"Y\",\"Z\",\"A\"]",
+      "expected_output": "[\"A\"]"
+    },
+    {
+      "input": "list1 = [\" \",\"  \"], list2 = [\"  \",\" \"]",
+      "expected_output": "[\" \",\"  \"]"
+    },
+    {
+      "input": "list1 = [\"  item1\",\"item2   \"], list2 = [\"item2   \",\"  item1\"]",
+      "expected_output": "[\"  item1\",\"item2   \"]"
+    },
+    {
+      "input": "list1 = [\"apple\",\"banana\",\"orange\",\"grape\",\"kiwi\",\"melon\"], list2 = [\"fig\",\"orange\",\"pear\",\"grape\",\"mango\"]",
+      "expected_output": "[\"orange\"]"
+    },
+    {
+      "input": "list1 = [\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"h\",\"i\",\"j\",\"k\",\"l\",\"m\",\"n\",\"o\",\"p\",\"q\",\"r\",\"s\",\"t\",\"u\",\"v\",\"w\",\"x\",\"y\",\"z\"], list2 = [\"z\",\"y\",\"x\",\"w\",\"v\",\"u\",\"t\",\"s\",\"r\",\"q\",\"p\",\"o\",\"n\",\"m\",\"l\",\"k\",\"j\",\"i\",\"h\",\"g\",\"f\",\"e\",\"d\",\"c\",\"b\",\"a\"]",
+      "expected_output": "[\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"h\",\"i\",\"j\",\"k\",\"l\",\"m\",\"n\",\"o\",\"p\",\"q\",\"r\",\"s\",\"t\",\"u\",\"v\",\"w\",\"x\",\"y\",\"z\"]"
+    },
+    {
+      "input": "list1 = [\"red\",\"green\",\"blue\"], list2 = [\"blue\",\"yellow\",\"green\",\"red\"]",
+      "expected_output": "[\"blue\"]"
+    },
+    {
+      "input": "list1 = [\"A\",\"B\",\"C\",\"D\"], list2 = [\"X\",\"Y\",\"Z\",\"A\"]",
+      "expected_output": "[\"A\"]"
+    },
+    {
+      "input": "list1 = [\"a\",\"b\",\"c\",\"d\",\"e\"], list2 = [\"x\",\"y\",\"z\",\"a\",\"b\"]",
+      "expected_output": "[\"a\"]"
+    },
+    {
+      "input": "list1 = [\"R1\",\"R2\",\"R3\",\"R4\",\"R5\",\"R6\",\"R7\",\"R8\",\"R9\",\"R10\"], list2 = [\"S1\",\"S2\",\"R3\",\"R10\",\"R4\",\"R2\",\"S3\",\"R6\",\"R1\",\"S4\",\"R5\"]",
+      "expected_output": "[\"R3\"]"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "test_cases": [
+    {
+      "input": "[\"a\", \"b\", \"c\"]",
+      "expected_output": "[\"a\", \"b\", \"c\"]"
+    },
+    {
+      "input": "[\"a\", \"a\", \"b\"]",
+      "expected_output": "[\"a\", \"a(1)\", \"b\"]"
+    },
+    {
+      "input": "[\"file\", \"file\", \"file\"]",
+      "expected_output": "[\"file\", \"file(1)\", \"file(2)\"]"
+    },
+    {
+      "input": "[\"gta\", \"gta(1)\", \"gta\", \"avalon\"]",
+      "expected_output": "[\"gta\", \"gta(1)\", \"gta(2)\", \"avalon\"]"
+    },
+    {
+      "input": "[\"onepiece\", \"onepiece(1)\", \"onepiece(2)\", \"onepiece(3)\", \"onepiece\"]",
+      "expected_output": "[\"onepiece\", \"onepiece(1)\", \"onepiece(2)\", \"onepiece(3)\", \"onepiece(4)\"]"
+    },
+    {
+      "input": "[\"doc\", \"doc(5)\", \"doc\"]",
+      "expected_output": "[\"doc\", \"doc(5)\", \"doc(1)\"]"
+    },
+    {
+      "input": "[\"test\", \"test(1)\", \"test(2)\", \"test\", \"test(1)\", \"test(3)\"]",
+      "expected_output": "[\"test\", \"test(1)\", \"test(2)\", \"test(3)\", \"test(1)(1)\", \"test(3)(1)\"]"
+    },
+    {
+      "input": "[\"(1)\", \"(1)\", \"(2)\"]",
+      "expected_output": "[\"(1)\", \"(1)(1)\", \"(2)\"]"
+    },
+    {
+      "input": "[\"verylongfoldername\", \"verylongfoldername\", \"anothername\"]",
+      "expected_output": "[\"verylongfoldername\", \"verylongfoldername(1)\", \"anothername\"]"
+    },
+    {
+      "input": "[\"a\"]",
+      "expected_output": "[\"a\"]"
+    },
+    {
+      "input": "[\"aaaaaaaaaaaaaaaaaaaa\", \"aaaaaaaaaaaaaaaaaaaa\"]",
+      "expected_output": "[\"aaaaaaaaaaaaaaaaaaaa\", \"aaaaaaaaaaaaaaaaaaaa(1)\"]"
+    },
+    {
+      "input": "[\"file\", \"file(1)\", \"file(2)\", \"file(3)\", \"file(4)\", \"file(5)\", \"file\"]",
+      "expected_output": "[\"file\", \"file(1)\", \"file(2)\", \"file(3)\", \"file(4)\", \"file(5)\", \"file(6)\"]"
+    },
+    {
+      "input": "[\"folder(name)\", \"folder(name)(1)\", \"folder(name)\"]",
+      "expected_output": "[\"folder(name)\", \"folder(name)(1)\", \"folder(name)(2)\"]"
+    },
+    {
+      "input": "[\"a\", \"a(1)\", \"a(2)\", \"a(3)\", \"a(4)\", \"a(5)\", \"a(6)\", \"a(7)\", \"a(8)\", \"a(9)\", \"a\"]",
+      "expected_output": "[\"a\", \"a(1)\", \"a(2)\", \"a(3)\", \"a(4)\", \"a(5)\", \"a(6)\", \"a(7)\", \"a(8)\", \"a(9)\", \"a(10)\"]"
+    },
+    {
+      "input": "[\"file(0)\", \"file\"]",
+      "expected_output": "[\"file(0)\", \"file\"]"
+    },
+    {
+      "input": "[\"a\", \"a(1)\", \"a(1)(1)\", \"a(1)\"]",
+      "expected_output": "[\"a\", \"a(1)\", \"a(1)(1)\", \"a(1)(2)\"]"
+    },
+    {
+      "input": "[\"x\", \"y\", \"z\", \"x\", \"y\", \"z\", \"x\", \"y\", \"z\"]",
+      "expected_output": "[\"x\", \"y\", \"z\", \"x(1)\", \"y(1)\", \"z(1)\", \"x(2)\", \"y(2)\", \"z(2)\"]"
+    },
+    {
+      "input": "[\"apple\", \"banana\", \"apple\", \"apple(1)\", \"banana\", \"apple\", \"apple(2)\"]",
+      "expected_output": "[\"apple\", \"banana\", \"apple(2)\", \"apple(1)\", \"banana(1)\", \"apple(3)\", \"apple(2)(1)\"]"
+    },
+    {
+      "input": "[\"dir\", \"dir\", \"dir(1)\", \"dir\", \"dir(2)\"]",
+      "expected_output": "[\"dir\", \"dir(1)\", \"dir(1)(1)\", \"dir(2)\", \"dir(2)(1)\"]"
+    },
+    {
+      "input": "[\"name(1)\", \"name\", \"name(1)\", \"name\"]",
+      "expected_output": "[\"name(1)\", \"name\", \"name(1)(1)\", \"name(2)\"]"
+    },
+    {
+      "input": "[\"a\", \"b\", \"c\", \"d\", \"e\", \"a\", \"f\", \"g\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\", \"a\"]",
+      "expected_output": "[\"a\", \"b\", \"c\", \"d\", \"e\", \"a(1)\", \"f\", \"g\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\", \"a(2)\"]"
+    },
+    {
+      "input": "[\"folder\", \"folder(1)\", \"folder(1)(1)\", \"folder(1)(2)\", \"folder(1)\"]",
+      "expected_output": "[\"folder\", \"folder(1)\", \"folder(1)(1)\", \"folder(1)(2)\", \"folder(1)(3)\"]"
+    },
+    {
+      "input": "[\"0\", \"0(1)\", \"0\", \"0(2)\", \"0\"]",
+      "expected_output": "[\"0\", \"0(1)\", \"0(2)\", \"0(2)(1)\", \"0(3)\"]"
+    },
+    {
+      "input": "[\"a\", \"a\", \"a(1)\", \"a(2)\", \"a\", \"a(1)\"]",
+      "expected_output": "[\"a\", \"a(1)\", \"a(1)(1)\", \"a(2)\", \"a(3)\", \"a(1)(2)\"]"
+    },
+    {
+      "input": "[\"path\", \"path(1)\", \"path\", \"path(2)\", \"path(1)\", \"path\"]",
+      "expected_output": "[\"path\", \"path(1)\", \"path(2)\", \"path(2)(1)\", \"path(1)(1)\", \"path(3)\"]"
+    },
+    {
+      "input": "[\"d\", \"d(1)\", \"d(2)\", \"d(3)\", \"d\", \"d(1)\", \"d(2)\", \"d\"]",
+      "expected_output": "[\"d\", \"d(1)\", \"d(2)\", \"d(3)\", \"d(4)\", \"d(1)(1)\", \"d(2)(1)\", \"d(5)\"]"
+    },
+    {
+      "input": "[\"logs\", \"logs\", \"logs\", \"logs(1)\", \"logs(2)\", \"logs(3)\", \"logs\"]",
+      "expected_output": "[\"logs\", \"logs(1)\", \"logs(2)\", \"logs(1)(1)\", \"logs(2)(1)\", \"logs(3)(1)\", \"logs(3)\"]"
+    },
+    {
+      "input": "[\"f\", \"f\", \"f\", \"f\", \"f\", \"f\", \"f\", \"f\", \"f\", \"f\"]",
+      "expected_output": "[\"f\", \"f(1)\", \"f(2)\", \"f(3)\", \"f(4)\", \"f(5)\", \"f(6)\", \"f(7)\", \"f(8)\", \"f(9)\"]"
+    },
+    {
+      "input": "[\"data_0\", \"data_1\", \"data_0\", \"data_2\", \"data_1\"]",
+      "expected_output": "[\"data_0\", \"data_1\", \"data_0(1)\", \"data_2\", \"data_1(1)\"]"
+    },
+    {
+      "input": "[\"file_a\", \"file_b\", \"file_c\", \"file_a(1)\", \"file_b(1)\", \"file_a\", \"file_b\"]",
+      "expected_output": "[\"file_a\", \"file_b\", \"file_c\", \"file_a(1)\", \"file_b(1)\", \"file_a(2)\", \"file_b(2)\"]"
+    },
+    {
+      "input": "[\"root\", \"root(1)\", \"root(2)\", \"root(3)\", \"root(4)\", \"root(5)\", \"root(6)\", \"root(7)\", \"root(8)\", \"root(9)\", \"root(10)\", \"root\"]",
+      "expected_output": "[\"root\", \"root(1)\", \"root(2)\", \"root(3)\", \"root(4)\", \"root(5)\", \"root(6)\", \"root(7)\", \"root(8)\", \"root(9)\", \"root(10)\", \"root(11)\"]"
+    },
+    {
+      "input": "[\"a(b)\", \"a(b)(1)\", \"a(b)\"]",
+      "expected_output": "[\"a(b)\", \"a(b)(1)\", \"a(b)(2)\"]"
+    },
+    {
+      "input": "[\"123\", \"123\", \"123(1)\", \"123\"]",
+      "expected_output": "[\"123\", \"123(1)\", \"123(1)(1)\", \"123(2)\"]"
+    },
+    {
+      "input": "[\"z\", \"z\", \"z\", \"z\", \"z(1)\", \"z(1)(1)\", \"z\"]",
+      "expected_output": "[\"z\", \"z(1)\", \"z(2)\", \"z(3)\", \"z(1)(1)\", \"z(1)(1)(1)\", \"z(4)\"]"
+    },
+    {
+      "input": "[\"photos\", \"photos(1)\", \"photos(1)(1)\", \"photos(2)\", \"photos(1)\"]",
+      "expected_output": "[\"photos\", \"photos(1)\", \"photos(1)(1)\", \"photos(2)\", \"photos(1)(2)\"]"
+    },
+    {
+      "input": "[\"x\", \"y\", \"x\", \"y(1)\", \"x(1)\", \"y\"]",
+      "expected_output": "[\"x\", \"y\", \"x(2)\", \"y(1)\", \"x(1)\", \"y(2)\"]"
+    },
+    {
+      "input": "[\"test\", \"test(1)\", \"test(2)\", \"test(3)\", \"test(1)(1)\", \"test\"]",
+      "expected_output": "[\"test\", \"test(1)\", \"test(2)\", \"test(3)\", \"test(1)(1)\", \"test(4)\"]"
+    },
+    {
+      "input": "[\"abc\", \"def\", \"abc(1)\", \"abc\", \"def(1)\", \"abc(2)\", \"def\"]",
+      "expected_output": "[\"abc\", \"def\", \"abc(1)\", \"abc(3)\", \"def(1)\", \"abc(2)\", \"def(2)\"]"
+    },
+    {
+      "input": "[\"video\", \"audio\", \"video(1)\", \"audio(1)\", \"video\", \"audio\", \"video(1)(1)\"]",
+      "expected_output": "[\"video\", \"audio\", \"video(1)\", \"audio(1)\", \"video(2)\", \"audio(2)\", \"video(1)(1)\"]"
+    },
+    {
+      "input": "[\"a\", \"b\", \"c\", \"d\", \"a(1)\", \"b(1)\", \"c(1)\", \"d(1)\", \"a\", \"b\", \"c\", \"d\"]",
+      "expected_output": "[\"a\", \"b\", \"c\", \"d\", \"a(1)\", \"b(1)\", \"c(1)\", \"d(1)\", \"a(2)\", \"b(2)\", \"c(2)\", \"d(2)\"]"
+    },
+    {
+      "input": "[\"name\", \"name\", \"name\", \"name\", \"name\", \"name\", \"name\", \"name\", \"name\", \"name\"]",
+      "expected_output": "[\"name\", \"name(1)\", \"name(2)\", \"name(3)\", \"name(4)\", \"name(5)\", \"name(6)\", \"name(7)\", \"name(8)\", \"name(9)\"]"
+    },
+    {
+      "input": "[\"folder(a)\", \"folder(a)(1)\", \"folder(a)(2)\", \"folder(b)\", \"folder(a)\"]",
+      "expected_output": "[\"folder(a)\", \"folder(a)(1)\", \"folder(a)(2)\", \"folder(b)\", \"folder(a)(3)\"]"
+    },
+    {
+      "input": "[\"x\", \"x\", \"x(1)\", \"x(2)\", \"x\", \"x(1)\", \"x\"]",
+      "expected_output": "[\"x\", \"x(1)\", \"x(1)(1)\", \"x(2)\", \"x(3)\", \"x(1)(2)\", \"x(4)\"]"
+    },
+    {
+      "input": "[\"files\", \"files\", \"files(1)\", \"files(2)\", \"files\", \"files(3)\", \"files\"]",
+      "expected_output": "[\"files\", \"files(1)\", \"files(1)(1)\", \"files(2)\", \"files(3)\", \"files(3)(1)\", \"files(4)\"]"
+    },
+    {
+      "input": "[\"a\", \"a(1)\", \"a(1)\", \"a\"]",
+      "expected_output": "[\"a\", \"a(1)\", \"a(1)(1)\", \"a(2)\"]"
+    },
+    {
+      "input": "[\"apple\", \"banana\", \"cherry\", \"apple\", \"banana(1)\", \"cherry(1)\", \"apple(1)\", \"banana\"]",
+      "expected_output": "[\"apple\", \"banana\", \"cherry\", \"apple(2)\", \"banana(1)\", \"cherry(1)\", \"apple(1)\", \"banana(2)\"]"
+    },
+    {
+      "input": "[\"my_doc\", \"my_doc\", \"my_doc(1)\", \"my_doc(2)\", \"my_doc\"]",
+      "expected_output": "[\"my_doc\", \"my_doc(1)\", \"my_doc(1)(1)\", \"my_doc(2)\", \"my_doc(3)\"]"
+    },
+    {
+      "input": "[\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\"]",
+      "expected_output": "[\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\"]"
+    },
+    {
+      "input": "[\"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\", \"a\"]",
+      "expected_output": "[\"a\", \"a(1)\", \"a(2)\", \"a(3)\", \"a(4)\", \"a(5)\", \"a(6)\", \"a(7)\", \"a(8)\", \"a(9)\", \"a(10)\", \"a(11)\", \"a(12)\", \"a(13)\", \"a(14)\", \"a(15)\", \"a(16)\", \"a(17)\", \"a(18)\", \"a(19)\", \"a(20)\", \"a(21)\", \"a(22)\", \"a(23)\", \"a(24)\", \"a(25)\", \"a(26)\", \"a(27)\", \"a(28)\", \"a(29)\", \"a(30)\", \"a(31)\", \"a(32)\", \"a(33)\", \"a(34)\", \"a(35)\", \"a(36)\", \"a(37)\", \"a(38)\", \"a(39)\", \"a(40)\", \"a(41)\", \"a(42)\", \"a(43)\", \"a(44)\", \"a(45)\", \"a(46)\", \"a(47)\", \"a(48)\", \"a(49)\"]"
+    }
+  ]
+}

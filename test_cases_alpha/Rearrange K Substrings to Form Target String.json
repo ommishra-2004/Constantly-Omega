@@ -1,0 +1,200 @@
+{
+  "test_cases": [
+    {
+      "input": "s = \"a\", t = \"a\", k = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"ab\", t = \"ab\", k = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"ab\", t = \"ba\", k = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abc\", t = \"abc\", k = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abc\", t = \"bca\", k = 1",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abc\", t = \"bca\", k = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aabb\", t = \"bbaa\", k = 4",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcd\", t = \"cdab\", k = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aabbcc\", t = \"bbaacc\", k = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aabbcc\", t = \"bbaacc\", k = 2",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abac\", t = \"caab\", k = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abab\", t = \"baba\", k = 2",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcdefghijkl\", t = \"ghijklabcdef\", k = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"topcodercodertop\", t = \"codertoptopcoder\", k = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aaabbbccc\", t = \"bbbaaaacc\", k = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"bananapeel\", t = \"peelbanana\", k = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcabcabc\", t = \"abcabccba\", k = 3",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"listen\", t = \"silent\", k = 2",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"topcoderopen\", t = \"codertopopen\", k = 2",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"aabbccdd\", t = \"cdabdcab\", k = 4",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"aaaaa\", t = \"aaaaa\", k = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aaaaa\", t = \"aaaaa\", k = 5",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aaaaaa\", t = \"aaaaaa\", k = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aaaaaa\", t = \"aaaaaa\", k = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"a\" * 200000, t = \"a\" * 200000, k = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"a\" * 200000, t = \"a\" * 200000, k = 200000",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"a\" * 200000, t = \"a\" * 200000, k = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = (\"a\" * 100000) + (\"b\" * 100000), t = (\"b\" * 100000) + (\"a\" * 100000), k = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = (\"ab\" * 50000) + (\"ab\" * 50000), t = (\"ba\" * 50000) + (\"ba\" * 50000), k = 2",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = (\"a\" * 50000) + (\"b\" * 50000) + (\"c\" * 50000) + (\"d\" * 50000), t = (\"d\" * 50000) + (\"c\" * 50000) + (\"b\" * 50000) + (\"a\" * 50000), k = 4",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = (\"a\" * 50000) + (\"b\" * 50000) + (\"c\" * 50000) + (\"d\" * 50000), t = (\"a\" * 50000) + (\"c\" * 50000) + (\"b\" * 50000) + (\"d\" * 50000), k = 2",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = (\"a\" * 50 + \"b\" * 50) * 1000 + (\"c\" * 50 + \"d\" * 50) * 1000, t = (\"c\" * 50 + \"d\" * 50) * 1000 + (\"a\" * 50 + \"b\" * 50) * 1000, k = 2000",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = (\"a\" * 50 + \"b\" * 50) * 2000, t = (\"b\" * 50 + \"a\" * 50) * 2000, k = 2000",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = (\"ab\" * 50000) + (\"cd\" * 50000), t = (\"cd\" * 50000) + (\"ab\" * 50000), k = 100000",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = (\"aa\" * 50000) + (\"bb\" * 50000), t = (\"ab\" * 50000) + (\"ba\" * 50000), k = 100000",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"aaaaabbbbb\", t = \"bbbbbaaaaa\", k = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"ababababab\", t = \"bababababa\", k = 5",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ\", t = \"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz\", k = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz\", t = \"azbycxdwevfuhtgjisrlqkpmnoazbycxdwevfuhtgjisrlqkpmno\", k = 2",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcde\", t = \"abcde\", k = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcde\", t = \"edcba\", k = 5",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"a\"*60 + \"b\"*60, t = \"b\"*60 + \"a\"*60, k = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"a\"*40 + \"b\"*40 + \"c\"*40, t = \"c\"*40 + \"a\"*40 + \"b\"*40, k = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = (\"abc\"*8)*5, t = (\"bca\"*8)*5, k = 5",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcdefabcdef\", t = \"defabcabcdef\", k = 2",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcabcabc\", t = \"bcacababc\", k = 3",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"topcodertopcoder\", t = \"topcoderrodcepot\", k = 2",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcdefgh\", t = \"cdabghef\", k = 2",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcdefgh\", t = \"ghefcdab\", k = 2",
+      "expected_output": "true"
+    }
+  ]
+}

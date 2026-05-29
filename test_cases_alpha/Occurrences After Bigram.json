@@ -1,0 +1,132 @@
+{
+  "test_cases": [
+    {
+      "input": "text = \"alice is a good girl she is a good student\", first = \"a\", second = \"good\"",
+      "expected_output": "[\"girl\",\"student\"]"
+    },
+    {
+      "input": "text = \"we will we will rock you\", first = \"we\", second = \"will\"",
+      "expected_output": "[\"we\",\"rock\"]"
+    },
+    {
+      "input": "text = \"hello world\", first = \"foo\", second = \"bar\"",
+      "expected_output": "[]"
+    },
+    {
+      "input": "text = \"hello world\", first = \"hello\", second = \"bar\"",
+      "expected_output": "[]"
+    },
+    {
+      "input": "text = \"apple banana\", first = \"apple\", second = \"banana\"",
+      "expected_output": "[]"
+    },
+    {
+      "input": "text = \"hello world first second\", first = \"first\", second = \"second\"",
+      "expected_output": "[]"
+    },
+    {
+      "input": "text = \"x y z\", first = \"x\", second = \"y\"",
+      "expected_output": "[\"z\"]"
+    },
+    {
+      "input": "text = \"aaaaaaaaaa bbbbbbbbbb cccccccccc\", first = \"aaaaaaaaaa\", second = \"bbbbbbbbbb\"",
+      "expected_output": "[\"cccccccccc\"]"
+    },
+    {
+      "input": "text = \"a a b a a c a a d\", first = \"a\", second = \"a\"",
+      "expected_output": "[\"b\",\"c\",\"d\"]"
+    },
+    {
+      "input": "text = \"apple banana apple apple banana banana apple banana orange\", first = \"apple\", second = \"banana\"",
+      "expected_output": "[\"apple\",\"orange\"]"
+    },
+    {
+      "input": "text = \"first second\", first = \"first\", second = \"second\"",
+      "expected_output": "[]"
+    },
+    {
+      "input": "text = \"word\", first = \"word\", second = \"word\"",
+      "expected_output": "[]"
+    },
+    {
+      "input": "text = \"a a\", first = \"a\", second = \"a\"",
+      "expected_output": "[]"
+    },
+    {
+      "input": "text = \"a a b\", first = \"a\", second = \"a\"",
+      "expected_output": "[\"b\"]"
+    },
+    {
+      "input": "text = \"this is first and this is second but not together\", first = \"first\", second = \"second\"",
+      "expected_output": "[]"
+    },
+    {
+      "input": "text = \"firstly second third\", first = \"first\", second = \"second\"",
+      "expected_output": "[]"
+    },
+    {
+      "input": "text = \"first secondly third\", first = \"first\", second = \"second\"",
+      "expected_output": "[]"
+    },
+    {
+      "input": "text = \"one one one one one\", first = \"one\", second = \"one\"",
+      "expected_output": "[\"one\",\"one\",\"one\"]"
+    },
+    {
+      "input": "text = \"lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt mollit anim id est laborum foo bar baz foo bar qux first second third first second\", first = \"foo\", second = \"bar\"",
+      "expected_output": "[\"baz\",\"qux\"]"
+    },
+    {
+      "input": "text = \"lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt mollit anim id est laborum foo bar baz foo bar qux first second third first second\", first = \"first\", second = \"second\"",
+      "expected_output": "[\"third\"]"
+    },
+    {
+      "input": "text = \"the a the a the b the a the c\", first = \"the\", second = \"a\"",
+      "expected_output": "[\"the\",\"the\",\"c\"]"
+    },
+    {
+      "input": "text = \"a b c d e f g h i j k l m n o p q r s t u v w x y z\", first = \"u\", second = \"v\"",
+      "expected_output": "[\"w\"]"
+    },
+    {
+      "input": "text = \"a a a a\", first = \"a\", second = \"a\"",
+      "expected_output": "[\"a\",\"a\"]"
+    },
+    {
+      "input": "text = \"first second third\", first = \"first\", second = \"second\"",
+      "expected_output": "[\"third\"]"
+    },
+    {
+      "input": "text = \"apple pie apple sauce\", first = \"apple\", second = \"pie\"",
+      "expected_output": "[\"apple\"]"
+    },
+    {
+      "input": "text = \"one two three two three four\", first = \"two\", second = \"three\"",
+      "expected_output": "[\"four\"]"
+    },
+    {
+      "input": "text = \"dog dog dog dog dog\", first = \"dog\", second = \"dog\"",
+      "expected_output": "[\"dog\",\"dog\",\"dog\"]"
+    },
+    {
+      "input": "text = \"a is a cat is a dog is a bird\", first = \"a\", second = \"is\"",
+      "expected_output": "[\"a\",\"a\",\"a\"]"
+    },
+    {
+      "input": "text = \"verylongword veryshortword\", first = \"verylongword\", second = \"veryshortword\"",
+      "expected_output": "[]"
+    },
+    {
+      "input": "text = \"apple banana cherry date elder fig grape honeydew kiwi lemon mango nectarine orange pear quince raspberry strawberry tangerine ume vivace watermelon xray yellow zebra first second third one two three four five six seven eight nine ten\", first = \"first\", second = \"second\"",
+      "expected_output": "[\"third\"]"
+    },
+    {
+      "input": "text = \"first some word second another word\", first = \"first\", second = \"second\"",
+      "expected_output": "[]"
+    },
+    {
+      "input": "text = \"first second first second\", first = \"first\", second = \"second\"",
+      "expected_output": "[]"
+    }
+  ]
+}

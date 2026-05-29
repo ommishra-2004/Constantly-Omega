@@ -1,0 +1,180 @@
+{
+  "test_cases": [
+    {
+      "input": "words1 = [\"leetcode\",\"is\",\"amazing\",\"as\",\"is\"] words2 = [\"amazing\",\"leetcode\",\"is\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "words1 = [\"b\",\"bb\",\"bbb\"] words2 = [\"a\",\"aa\",\"aaa\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"a\",\"ab\"] words2 = [\"a\",\"a\",\"a\",\"ab\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "words1 = [\"apple\"] words2 = [\"apple\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "words1 = [\"apple\"] words2 = [\"banana\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"a\",\"a\",\"b\"] words2 = [\"a\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"a\"] words2 = [\"a\",\"a\",\"b\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"a\",\"a\",\"b\"] words2 = [\"a\",\"a\",\"c\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"x\",\"y\",\"z\"] words2 = [\"a\",\"b\",\"c\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"only\"] words2 = [\"unique\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"a\",\"b\",\"c\"] words2 = [\"c\",\"b\",\"a\"]",
+      "expected_output": "3"
+    },
+    {
+      "input": "words1 = [\"apple\",\"banana\",\"apple\"] words2 = [\"apple\",\"orange\",\"banana\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "words1 = [\"x\",\"y\",\"z\",\"x\"] words2 = [\"y\",\"w\",\"y\",\"z\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "words1 = [\"test\",\"test\",\"test\"] words2 = [\"test\",\"test\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"test\"] words2 = [\"test\",\"test\",\"test\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"abcdefghijklmnopqrstuvwxyzabcd\"] words2 = [\"abcdefghijklmnopqrstuvwxyzabcd\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "words1 = [\"abcdefghijklmnopqrstuvwxyzabcd\",\"short\"] words2 = [\"abcdefghijklmnopqrstuvwxyzabcd\",\"longword\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "words1 = [\"abcdefghijklmnopqrstuvwxyzabcd\",\"bcdefghijklmnopqrstuvwxyzabcde\",\"abcdefghijklmnopqrstuvwxyzabcd\"] words2 = [\"abcdefghijklmnopqrstuvwxyzabcd\",\"bcdefghijklmnopqrstuvwxyzabcde\",\"bcdefghijklmnopqrstuvwxyzabcde\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"a\",\"b\",\"c\"] words2 = [\"a\",\"b\",\"d\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "words1 = [\"a\",\"a\",\"b\"] words2 = [\"a\",\"c\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"h\",\"i\",\"j\"] words2 = [\"a\",\"j\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "words1 = [\"a\",\"j\"] words2 = [\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"h\",\"i\",\"j\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "words1 = [\"a\",\"b\",\"c\",\"d\",\"e\"] words2 = [\"f\",\"g\",\"h\",\"i\",\"j\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"apple\",\"banana\",\"cherry\"] words2 = [\"apple\",\"banana\",\"date\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "words1 = [\"red\",\"green\",\"blue\",\"red\"] words2 = [\"red\",\"green\",\"yellow\",\"blue\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "words1 = [\"one\",\"two\",\"three\",\"one\",\"two\"] words2 = [\"one\",\"four\",\"two\",\"five\",\"two\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"cat\",\"dog\",\"mouse\"] words2 = [\"dog\",\"cat\",\"mouse\",\"mouse\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "words1 = [\"foo\",\"bar\",\"baz\",\"foo\"] words2 = [\"baz\",\"foo\",\"qux\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "words1 = [\"a\"] words2 = [\"b\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"alpha\",\"beta\"] words2 = [\"alpha\",\"beta\",\"gamma\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "words1 = [\"x\",\"y\",\"z\"] words2 = [\"x\",\"y\",\"z\",\"a\",\"b\",\"c\"]",
+      "expected_output": "3"
+    },
+    {
+      "input": "words1 = [\"single\"] words2 = [\"single\",\"single\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"duplicate\",\"duplicate\"] words2 = [\"duplicate\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"a\",\"b\",\"c\",\"d\",\"e\"] words2 = [\"e\",\"d\",\"c\",\"b\",\"a\"]",
+      "expected_output": "5"
+    },
+    {
+      "input": "words1 = [\"aaaaa\",\"bbbbb\",\"ccccc\"] words2 = [\"aaaaa\",\"bbbbb\",\"ddddd\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "words1 = [\"one\",\"one\",\"two\",\"two\",\"three\"] words2 = [\"one\",\"two\",\"three\",\"four\",\"five\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "words1 = [\"zero\",\"one\",\"one\",\"two\",\"two\",\"two\"] words2 = [\"zero\",\"one\",\"two\",\"three\",\"four\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "words1 = [\"longwordxxxxxxxxxxxxxxxxxxxxxx\",\"short\",\"anotherwordzzzzzzzzzzzzzzzzz\"] words2 = [\"anotherwordzzzzzzzzzzzzzzzzz\",\"longwordxxxxxxxxxxxxxxxxxxxxxx\",\"mediumwordssssssssssssssssssss\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "words1 = [\"onlyinone\"] words2 = [\"onlyintwo\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"a\",\"a\"] words2 = [\"b\",\"b\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"a\",\"b\",\"c\"] words2 = [\"a\",\"a\",\"c\",\"c\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"x\",\"x\",\"y\"] words2 = [\"x\",\"y\",\"y\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"hello\",\"world\",\"hello\"] words2 = [\"world\",\"hello\",\"world\"]",
+      "expected_output": "0"
+    },
+    {
+      "input": "words1 = [\"p\",\"q\",\"r\",\"q\"] words2 = [\"p\",\"r\",\"s\"]",
+      "expected_output": "2"
+    }
+  ]
+}

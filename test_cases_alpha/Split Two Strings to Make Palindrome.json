@@ -1,0 +1,200 @@
+{
+  "test_cases": [
+    {
+      "input": "a = \"x\", b = \"y\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"x\", b = \"x\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"ab\", b = \"ba\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"aa\", b = \"bb\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"ax\", b = \"by\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "a = \"az\", b = \"za\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"aba\", b = \"cdc\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"abc\", b = \"cba\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"abx\", b = \"yba\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"abc\", b = \"xyz\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "a = \"top\", b = \"pot\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"aaa\", b = \"aab\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"aaaa\", b = \"bbbb\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"race\", b = \"ecar\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"abcd\", b = \"wxyz\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "a = \"abcc\", b = \"cbaa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"abcc\", b = \"cdda\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "a = \"ulacfd\", b = \"jizalu\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"xbdef\", b = \"xecab\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "a = \"abcde\", b = \"edcba\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"level\", b = \"world\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"hello\", b = \"olleh\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"rotor\", b = \"motor\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"racec\", b = \"arace\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "a = \"abccba\", b = \"abcdea\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"abccdx\", b = \"xdecba\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"google\", b = \"elgoog\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"banana\", b = \"ananab\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"topcod\", b = \"docpot\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"abcdef\", b = \"fedcba\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"racecar\", b = \"toolset\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"abacaba\", b = \"acacaca\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"pqrstuv\", b = \"vutsrqp\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"xabccba\", b = \"ydeffed\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"topcoder\", b = \"redocpot\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"abcdefgh\", b = \"hgfedcba\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"xabccbay\", b = \"ybaccbax\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"zyxwzyxw\", b = \"wxyzxyzw\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"abacaba\", b = \"xacabax\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"x\" + \"a\".repeat(99998) + \"y\", b = \"x\" + \"b\".repeat(99998) + \"x\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"",
+      "expected_output": "false"
+    },
+    {
+      "input": "a = \"",
+      "expected_output": "false"
+    },
+    {
+      "input": "a = \"abacaba\", b = \"babacab\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"aaaaab\", b = \"baaaaa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"abccba\", b = \"adccda\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"abccba\", b = \"acbca\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "a = \"abcde\", b = \"abcde\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "a = \"racecarx\", b = \"xracerac\"",
+      "expected_output": "true"
+    }
+  ]
+}

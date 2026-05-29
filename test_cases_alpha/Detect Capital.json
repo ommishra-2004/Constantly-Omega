@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "A",
+      "expected_output": "true"
+    },
+    {
+      "input": "a",
+      "expected_output": "true"
+    },
+    {
+      "input": "AB",
+      "expected_output": "true"
+    },
+    {
+      "input": "ab",
+      "expected_output": "true"
+    },
+    {
+      "input": "Ab",
+      "expected_output": "true"
+    },
+    {
+      "input": "aB",
+      "expected_output": "false"
+    },
+    {
+      "input": "USA",
+      "expected_output": "true"
+    },
+    {
+      "input": "usa",
+      "expected_output": "true"
+    },
+    {
+      "input": "Usa",
+      "expected_output": "true"
+    },
+    {
+      "input": "UsA",
+      "expected_output": "false"
+    },
+    {
+      "input": "uSA",
+      "expected_output": "false"
+    },
+    {
+      "input": "usA",
+      "expected_output": "false"
+    },
+    {
+      "input": "Google",
+      "expected_output": "true"
+    },
+    {
+      "input": "leetcode",
+      "expected_output": "true"
+    },
+    {
+      "input": "LEETCODE",
+      "expected_output": "true"
+    },
+    {
+      "input": "FlaG",
+      "expected_output": "false"
+    },
+    {
+      "input": "fLAG",
+      "expected_output": "false"
+    },
+    {
+      "input": "goOgle",
+      "expected_output": "false"
+    },
+    {
+      "input": "leetCode",
+      "expected_output": "false"
+    },
+    {
+      "input": "LEETcode",
+      "expected_output": "false"
+    },
+    {
+      "input": "GooglE",
+      "expected_output": "false"
+    },
+    {
+      "input": "aBCde",
+      "expected_output": "false"
+    },
+    {
+      "input": "ABCd",
+      "expected_output": "false"
+    },
+    {
+      "input": "aBCdE",
+      "expected_output": "false"
+    },
+    {
+      "input": "AbCdE",
+      "expected_output": "false"
+    },
+    {
+      "input": "ABCDfG",
+      "expected_output": "false"
+    },
+    {
+      "input": "aBCDEFg",
+      "expected_output": "false"
+    },
+    {
+      "input": "AbcDEfg",
+      "expected_output": "false"
+    },
+    {
+      "input": "PyThOn",
+      "expected_output": "false"
+    },
+    {
+      "input": "jAvA",
+      "expected_output": "false"
+    },
+    {
+      "input": "ALLCAPS",
+      "expected_output": "true"
+    },
+    {
+      "input": "alllowercase",
+      "expected_output": "true"
+    },
+    {
+      "input": "Firstcap",
+      "expected_output": "true"
+    },
+    {
+      "input": "SECONDcap",
+      "expected_output": "false"
+    },
+    {
+      "input": "lastcaP",
+      "expected_output": "false"
+    },
+    {
+      "input": "miXEd",
+      "expected_output": "false"
+    },
+    {
+      "input": "MiXeD",
+      "expected_output": "false"
+    },
+    {
+      "input": "MIxeD",
+      "expected_output": "false"
+    },
+    {
+      "input": "miXEdWoRd",
+      "expected_output": "false"
+    },
+    {
+      "input": "WORDWITHONElower",
+      "expected_output": "false"
+    },
+    {
+      "input": "wordwithONEcapital",
+      "expected_output": "false"
+    },
+    {
+      "input": "WordWithOneCapital",
+      "expected_output": "false"
+    },
+    {
+      "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "true"
+    },
+    {
+      "input": "Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "true"
+    },
+    {
+      "input": "aAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "expected_output": "false"
+    },
+    {
+      "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAa",
+      "expected_output": "false"
+    },
+    {
+      "input": "AaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaB",
+      "expected_output": "false"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "false"
+    },
+    {
+      "input": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "expected_output": "false"
+    }
+  ]
+}

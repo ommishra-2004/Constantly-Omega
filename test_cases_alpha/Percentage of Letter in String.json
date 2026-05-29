@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "s = \"foobar\", letter = \"o\"",
+      "expected_output": "33"
+    },
+    {
+      "input": "s = \"jjjj\", letter = \"k\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"a\", letter = \"a\"",
+      "expected_output": "100"
+    },
+    {
+      "input": "s = \"a\", letter = \"b\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", letter = \"a\"",
+      "expected_output": "100"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", letter = \"b\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\", letter = \"a\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"baaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\", letter = \"a\"",
+      "expected_output": "99"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\", letter = \"a\"",
+      "expected_output": "50"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\", letter = \"b\"",
+      "expected_output": "50"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\", letter = \"a\"",
+      "expected_output": "33"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\", letter = \"a\"",
+      "expected_output": "67"
+    },
+    {
+      "input": "s = \"ab\", letter = \"a\"",
+      "expected_output": "50"
+    },
+    {
+      "input": "s = \"aba\", letter = \"a\"",
+      "expected_output": "66"
+    },
+    {
+      "input": "s = \"abb\", letter = \"a\"",
+      "expected_output": "33"
+    },
+    {
+      "input": "s = \"ababa\", letter = \"a\"",
+      "expected_output": "60"
+    },
+    {
+      "input": "s = \"ababb\", letter = \"a\"",
+      "expected_output": "40"
+    },
+    {
+      "input": "s = \"abcde\", letter = \"a\"",
+      "expected_output": "20"
+    },
+    {
+      "input": "s = \"banana\", letter = \"a\"",
+      "expected_output": "50"
+    },
+    {
+      "input": "s = \"banana\", letter = \"n\"",
+      "expected_output": "33"
+    },
+    {
+      "input": "s = \"mississippi\", letter = \"s\"",
+      "expected_output": "36"
+    },
+    {
+      "input": "s = \"mississippi\", letter = \"i\"",
+      "expected_output": "36"
+    },
+    {
+      "input": "s = \"teststring\", letter = \"t\"",
+      "expected_output": "30"
+    },
+    {
+      "input": "s = \"helloworld\", letter = \"l\"",
+      "expected_output": "30"
+    },
+    {
+      "input": "s = \"aaaaabaaaaa\", letter = \"a\"",
+      "expected_output": "90"
+    },
+    {
+      "input": "s = \"aaaaabaaaaa\", letter = \"b\"",
+      "expected_output": "9"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyz\", letter = \"a\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s = \"bbbbba\", letter = \"a\"",
+      "expected_output": "16"
+    },
+    {
+      "input": "s = \"bbbbbbbbba\", letter = \"a\"",
+      "expected_output": "10"
+    },
+    {
+      "input": "s = \"bbbbbbbbbbbbbbbbbbbbbbbbbba\", letter = \"a\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s = \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba\", letter = \"a\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "s = \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba\", letter = \"a\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbba\", letter = \"a\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"aaaaabc\", letter = \"a\"",
+      "expected_output": "71"
+    },
+    {
+      "input": "s = \"abacaba\", letter = \"a\"",
+      "expected_output": "57"
+    },
+    {
+      "input": "s = \"aaaaaaabaaaaaa\", letter = \"a\"",
+      "expected_output": "92"
+    },
+    {
+      "input": "s = \"bbbbbbbbbbbbba\", letter = \"a\"",
+      "expected_output": "7"
+    },
+    {
+      "input": "s = \"zzzaaccc\", letter = \"z\"",
+      "expected_output": "37"
+    },
+    {
+      "input": "s = \"zzzaaccc\", letter = \"a\"",
+      "expected_output": "25"
+    },
+    {
+      "input": "s = \"zzzaaccc\", letter = \"c\"",
+      "expected_output": "37"
+    },
+    {
+      "input": "s = \"longstringwithvariousletters\", letter = \"o\"",
+      "expected_output": "7"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyzaabcdefghijklmnopqrstuvwxyzaa\", letter = \"a\"",
+      "expected_output": "5"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbcccccccccccccccccccccccccddddddddddddddddddddddddd\", letter = \"a\"",
+      "expected_output": "25"
+    },
+    {
+      "input": "s = \"abacaba\", letter = \"c\"",
+      "expected_output": "14"
+    },
+    {
+      "input": "s = \"qqqqqq\", letter = \"q\"",
+      "expected_output": "100"
+    },
+    {
+      "input": "s = \"abcdef\", letter = \"x\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"zyxw\", letter = \"z\"",
+      "expected_output": "25"
+    },
+    {
+      "input": "s = \"aaaaabbbbbccccccc\", letter = \"a\"",
+      "expected_output": "29"
+    },
+    {
+      "input": "s = \"aaaaabbbbbccccccc\", letter = \"b\"",
+      "expected_output": "29"
+    },
+    {
+      "input": "s = \"aaaaabbbbbccccccc\", letter = \"c\"",
+      "expected_output": "41"
+    }
+  ]
+}

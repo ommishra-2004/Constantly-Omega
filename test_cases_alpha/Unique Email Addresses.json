@@ -1,0 +1,124 @@
+{
+  "test_cases": [
+    {
+      "input": "[\"test.email+alex@leetcode.com\",\"test.e.mail+bob.cathy@leetcode.com\",\"testemail+david@lee.tcode.com\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"a@leetcode.com\",\"b@leetcode.com\",\"c@leetcode.com\"]",
+      "expected_output": "3"
+    },
+    {
+      "input": "[\"abc@def.com\", \"a.bc@def.com\", \"ab.c@def.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"abc+xyz@def.com\", \"abc+123@def.com\", \"abc@def.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"a.bc+xyz@def.com\", \"abc+123@ghi.com\", \"ab.c@def.com\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"a@b.com\", \"b@c.com\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"a.b@c.com\", \"ab@c.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"a+b@c.com\", \"a@c.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"john.doe+alias.test@example.com\", \"johndoe@example.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"test@mail.sub.domain.com\", \"test@mailsub.domain.com\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"a..b@c.com\", \"ab@c.com\", \"a...b@c.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"abc+@def.com\", \"abc@def.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"test.email@leetcode.com\", \"test.email@example.com\", \"testemail+abc@leetcode.com\", \"another.one@test.com\", \"anotherone@test.com\"]",
+      "expected_output": "3"
+    },
+    {
+      "input": "[\"a.b@c.com\", \"ab@d.com\"]",
+      "expected_output": "2"
+    },
+    {
+      "input": "[\"abcdefghijklmnopqrstuvwxyz.1234567890+filter@long.sub.domain.name.com\", \"abcdefghijklmnopqrstuvwxyz1234567890@long.sub.domain.name.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"onlylocal@domain.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"no.plus.or.dots@nodots.com\", \"noplusordots@nodots.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"user.name+tag@example.com\", \"username+tag2@example.com\", \"user.name@example.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"first.last@mail.com\", \"firstlast@mail.com\", \"first.last+spam@mail.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"f.o.o.b.a.r@baz.com\", \"foobar@baz.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"a@x.com\", \"a@y.com\", \"a@z.com\"]",
+      "expected_output": "3"
+    },
+    {
+      "input": "[\"t.e.s.t@domain.com\", \"test@domain.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"long.local.name.with.many.dots.and.a.plus+tag.to.ignore@very.long.domain.name.with.sub.domains.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"min@a.com\", \"m.in@a.com\", \"mi.n@a.com\", \"min+tag@a.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"test@google.com\", \"test@google.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"test.email@google.com\", \"testemail@google.com\", \"test.email+tag@google.com\", \"testemail+tag@google.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"a@b.com\", \"a@c.com\", \"b@b.com\"]",
+      "expected_output": "3"
+    },
+    {
+      "input": "[\"x.y.z@abc.com\", \"xyz@abc.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"abc+def+ghi@domain.com\"]",
+      "expected_output": "1"
+    },
+    {
+      "input": "[\"a.b.c@x.y.com\", \"abc@x.y.com\"]",
+      "expected_output": "1"
+    }
+  ]
+}

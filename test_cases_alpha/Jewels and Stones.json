@@ -1,0 +1,200 @@
+{
+  "test_cases": [
+    {
+      "input": "jewels = \"aA\", stones = \"aAAbbbb\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "jewels = \"z\", stones = \"ZZ\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "jewels = \"abc\", stones = \"DEF\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "jewels = \"aAbB\", stones = \"aAbBaAbB\"",
+      "expected_output": "8"
+    },
+    {
+      "input": "jewels = \"a\", stones = \"aaaaa\"",
+      "expected_output": "5"
+    },
+    {
+      "input": "jewels = \"a\", stones = \"bbbbb\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "jewels = \"c\", stones = \"aaabbbccc\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "jewels = \"a\", stones = \"A\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "jewels = \"A\", stones = \"a\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "jewels = \"aA\", stones = \"Aa\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "jewels = \"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWX\", stones = \"aaaaaaaaaaaaaaaaaaaaaaaaaBBBBBBBBBBBBBBBBBBBBBBBBB\"",
+      "expected_output": "50"
+    },
+    {
+      "input": "jewels = \"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWX\", stones = \"YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "jewels = \"X\", stones = \"XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\"",
+      "expected_output": "50"
+    },
+    {
+      "input": "jewels = \"X\", stones = \"YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "jewels = \"x\", stones = \"x\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "jewels = \"x\", stones = \"y\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "jewels = \"ABC\", stones = \"AaBbCc\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "jewels = \"abc\", stones = \"AaBbCc\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "jewels = \"abcdefghijklmnopqrstuvwxyz\", stones = \"abcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcde\"",
+      "expected_output": "50"
+    },
+    {
+      "input": "jewels = \"ABCDEFGHIJKLMNOPQRSTUVWXYZ\", stones = \"ABCDEABCDEABCDEABCDEABCDEABCDEABCDEABCDEABCDEABCDE\"",
+      "expected_output": "50"
+    },
+    {
+      "input": "jewels = \"aBcDeFgHiJkLmNoPqRsTuVwXyZ\", stones = \"aBcDeFgHiJkLmNoPqRsTuVwXyZ\"",
+      "expected_output": "26"
+    },
+    {
+      "input": "jewels = \"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWX\", stones = \"aB\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "jewels = \"aB\", stones = \"aaaaaaaaaaaaaaaaaaaaaaaaaBBBBBBBBBBBBBBBBBBBBBBBBB\"",
+      "expected_output": "50"
+    },
+    {
+      "input": "jewels = \"aX\", stones = \"aAbBcCdDeEfFgGhHiIjJkKlLmMnNoOpPqQrRsStTuUvVwWxXyYzZ\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "jewels = \"abcdABCD\", stones = \"aaabbbcccDDD\"",
+      "expected_output": "9"
+    },
+    {
+      "input": "jewels = \"xyzXYZ\", stones = \"xxxyyyzzzXXX\"",
+      "expected_output": "9"
+    },
+    {
+      "input": "jewels = \"abcXYZ\", stones = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"",
+      "expected_output": "50"
+    },
+    {
+      "input": "jewels = \"abcXYZ\", stones = \"dddddddddddddddddddddddddddddddddddddddddddddddddddd\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "jewels = \"A\", stones = \"A\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "jewels = \"c\", stones = \"cCcCcCcCcCcCcCcCcCcCcCcCcCcCcCcCcCcCcCcCcCcCcCcCcCc\"",
+      "expected_output": "25"
+    },
+    {
+      "input": "jewels = \"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWX\", stones = \"p\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "jewels = \"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWX\", stones = \"Y\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "jewels = \"a\", stones = \"AAAAAAAAAAAAA\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "jewels = \"A\", stones = \"AAAAAAAAAAAAA\"",
+      "expected_output": "13"
+    },
+    {
+      "input": "jewels = \"L\", stones = \"LLLLllll\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "jewels = \"l\", stones = \"LLLLllll\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "jewels = \"tT\", stones = \"ttTtTtttTTT\"",
+      "expected_output": "8"
+    },
+    {
+      "input": "jewels = \"zYxB\", stones = \"BxyzZY\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "jewels = \"abc\", stones = \"abcdefgh\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "jewels = \"abcdefgh\", stones = \"abc\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "jewels = \"abc\", stones = \"ABCDEFGHIJ\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "jewels = \"ABC\", stones = \"abcdefghij\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "jewels = \"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWX\", stones = \"abcdefghijklmnopqrstuvwxyZABCDEFGHIJKLMNOPQRSTUVW\"",
+      "expected_output": "48"
+    },
+    {
+      "input": "jewels = \"aB\", stones = \"aC\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "jewels = \"abC\", stones = \"aaaaaaaaaaaaaaa\"",
+      "expected_output": "15"
+    },
+    {
+      "input": "jewels = \"abC\", stones = \"ddddddddddddddd\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "jewels = \"AZaz\", stones = \"AZazAZaz\"",
+      "expected_output": "8"
+    },
+    {
+      "input": "jewels = \"aBc\", stones = \"aaaaaaaaa\"",
+      "expected_output": "9"
+    },
+    {
+      "input": "jewels = \"aBc\", stones = \"aaaaaaaaaBcc\"",
+      "expected_output": "12"
+    }
+  ]
+}

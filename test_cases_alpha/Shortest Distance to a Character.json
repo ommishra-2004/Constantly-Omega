@@ -1,0 +1,168 @@
+{
+  "test_cases": [
+    {
+      "input": "loveleetcode",
+      "expected_output": "[3,2,1,0,1,0,0,1,2,2,1,0]"
+    },
+    {
+      "input": "aaab",
+      "expected_output": "[3,2,1,0]"
+    },
+    {
+      "input": "a",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "abcde",
+      "expected_output": "[0,1,2,3,4]"
+    },
+    {
+      "input": "abcde",
+      "expected_output": "[4,3,2,1,0]"
+    },
+    {
+      "input": "abcde",
+      "expected_output": "[2,1,0,1,2]"
+    },
+    {
+      "input": "aaaaa",
+      "expected_output": "[0,0,0,0,0]"
+    },
+    {
+      "input": "abacaba",
+      "expected_output": "[1,0,1,2,1,0,1]"
+    },
+    {
+      "input": "abbba",
+      "expected_output": "[1,0,0,0,1]"
+    },
+    {
+      "input": "level",
+      "expected_output": "[0,1,2,1,0]"
+    },
+    {
+      "input": "helloworld",
+      "expected_output": "[2,1,0,0,1,2,1,0,1,2]"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "[25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0]"
+    },
+    {
+      "input": "technology",
+      "expected_output": "[4,3,2,1,0,1,0,1,2,3]"
+    },
+    {
+      "input": "zyxwabc",
+      "expected_output": "[0,1,2,3,4,5,6]"
+    },
+    {
+      "input": "xabcdefghijkyz",
+      "expected_output": "[12,11,10,9,8,7,6,5,4,3,2,1,0,1]"
+    },
+    {
+      "input": "abracadabra",
+      "expected_output": "[0,1,0,1,0,1,0,2,1,0,1]"
+    },
+    {
+      "input": "abababab",
+      "expected_output": "[0,1,0,1,0,1,0,1]"
+    },
+    {
+      "input": "abababab",
+      "expected_output": "[1,0,1,0,1,0,1,0]"
+    },
+    {
+      "input": "applepie",
+      "expected_output": "[1,0,0,1,2,1,0,1]"
+    },
+    {
+      "input": "banana",
+      "expected_output": "[2,1,0,1,0,1]"
+    },
+    {
+      "input": "pneumonoultramicroscopicsilicovolcanoconiosis",
+      "expected_output": "[1,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,0,1,2,3,4,5,6,7,8,9,10,11,12,13,0,1,2,3]"
+    },
+    {
+      "input": "abcdefghijkloqrstuvwxyz",
+      "expected_output": "[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24]"
+    },
+    {
+      "input": "abcdefghijkloqrstuvwxyz",
+      "expected_output": "[24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0]"
+    },
+    {
+      "input": "axbyczdwef",
+      "expected_output": "[9,8,7,6,5,4,3,2,1,0]"
+    },
+    {
+      "input": "xxxxx",
+      "expected_output": "[0,0,0,0,0]"
+    },
+    {
+      "input": "thequickbrownfoxjumpsoverthelazydogz",
+      "expected_output": "[35,34,33,32,31,30,29,28,27,26,25,24,23,22,21,20,19,18,17,16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0]"
+    },
+    {
+      "input": "hellol",
+      "expected_output": "[2,1,0,0,1,0]"
+    },
+    {
+      "input": "ab",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "ab",
+      "expected_output": "[1,0]"
+    },
+    {
+      "input": "abc",
+      "expected_output": "[1,0,1]"
+    },
+    {
+      "input": "maximum",
+      "expected_output": "[0,1,2,1,0,1,2]"
+    },
+    {
+      "input": "octopus",
+      "expected_output": "[0,1,2,1,0,1,2]"
+    },
+    {
+      "input": "racecar",
+      "expected_output": "[0,1,2,3,2,1,0]"
+    },
+    {
+      "input": "abracadabra",
+      "expected_output": "[1,0,1,2,3,4,3,2,1,0,1]"
+    },
+    {
+      "input": "xxxxabc",
+      "expected_output": "[0,0,0,0,1,2,3]"
+    },
+    {
+      "input": "abcxxxx",
+      "expected_output": "[3,2,1,0,0,0,0]"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "[12,11,10,9,8,7,6,5,4,3,2,1,0,1,2,3,4,5,6,7,8,9,10,11,12,13]"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "[16,15,14,13,12,11,10,9,8,7,6,5,4,3,2,1,0,1,2,3,4,5,6,7,8,9]"
+    },
+    {
+      "input": "pppppp",
+      "expected_output": "[0,0,0,0,0,0]"
+    },
+    {
+      "input": "abcdefghijkl",
+      "expected_output": "[5,4,3,2,1,0,1,2,3,4,5,6]"
+    },
+    {
+      "input": "abccdefgc",
+      "expected_output": "[2,1,0,0,1,2,1,0,1]"
+    }
+  ]
+}

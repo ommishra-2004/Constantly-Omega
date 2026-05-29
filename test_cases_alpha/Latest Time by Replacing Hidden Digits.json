@@ -1,0 +1,176 @@
+{
+  "test_cases": [
+    {
+      "input": "??:??",
+      "expected_output": "23:59"
+    },
+    {
+      "input": "00:00",
+      "expected_output": "00:00"
+    },
+    {
+      "input": "23:59",
+      "expected_output": "23:59"
+    },
+    {
+      "input": "12:34",
+      "expected_output": "12:34"
+    },
+    {
+      "input": "?0:00",
+      "expected_output": "20:00"
+    },
+    {
+      "input": "?3:00",
+      "expected_output": "23:00"
+    },
+    {
+      "input": "?4:00",
+      "expected_output": "14:00"
+    },
+    {
+      "input": "?9:00",
+      "expected_output": "19:00"
+    },
+    {
+      "input": "?0:59",
+      "expected_output": "20:59"
+    },
+    {
+      "input": "?3:59",
+      "expected_output": "23:59"
+    },
+    {
+      "input": "?4:59",
+      "expected_output": "14:59"
+    },
+    {
+      "input": "?9:59",
+      "expected_output": "19:59"
+    },
+    {
+      "input": "0?:00",
+      "expected_output": "09:00"
+    },
+    {
+      "input": "1?:00",
+      "expected_output": "19:00"
+    },
+    {
+      "input": "2?:00",
+      "expected_output": "23:00"
+    },
+    {
+      "input": "0?:59",
+      "expected_output": "09:59"
+    },
+    {
+      "input": "1?:59",
+      "expected_output": "19:59"
+    },
+    {
+      "input": "2?:59",
+      "expected_output": "23:59"
+    },
+    {
+      "input": "??:00",
+      "expected_output": "23:00"
+    },
+    {
+      "input": "??:59",
+      "expected_output": "23:59"
+    },
+    {
+      "input": "00:?0",
+      "expected_output": "00:50"
+    },
+    {
+      "input": "23:?0",
+      "expected_output": "23:50"
+    },
+    {
+      "input": "00:?9",
+      "expected_output": "00:59"
+    },
+    {
+      "input": "23:?9",
+      "expected_output": "23:59"
+    },
+    {
+      "input": "00:0?",
+      "expected_output": "00:09"
+    },
+    {
+      "input": "23:0?",
+      "expected_output": "23:09"
+    },
+    {
+      "input": "00:5?",
+      "expected_output": "00:59"
+    },
+    {
+      "input": "23:5?",
+      "expected_output": "23:59"
+    },
+    {
+      "input": "00:??",
+      "expected_output": "00:59"
+    },
+    {
+      "input": "23:??",
+      "expected_output": "23:59"
+    },
+    {
+      "input": "2?:?0",
+      "expected_output": "23:50"
+    },
+    {
+      "input": "0?:3?",
+      "expected_output": "09:39"
+    },
+    {
+      "input": "1?:22",
+      "expected_output": "19:22"
+    },
+    {
+      "input": "?0:?0",
+      "expected_output": "20:50"
+    },
+    {
+      "input": "?5:?0",
+      "expected_output": "15:50"
+    },
+    {
+      "input": "?0:0?",
+      "expected_output": "20:09"
+    },
+    {
+      "input": "?5:0?",
+      "expected_output": "15:09"
+    },
+    {
+      "input": "0?:??",
+      "expected_output": "09:59"
+    },
+    {
+      "input": "1?:??",
+      "expected_output": "19:59"
+    },
+    {
+      "input": "2?:??",
+      "expected_output": "23:59"
+    },
+    {
+      "input": "??:?0",
+      "expected_output": "23:50"
+    },
+    {
+      "input": "??:0?",
+      "expected_output": "23:09"
+    },
+    {
+      "input": "??:3?",
+      "expected_output": "23:39"
+    }
+  ]
+}

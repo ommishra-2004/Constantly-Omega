@@ -1,0 +1,200 @@
+{
+  "test_cases": [
+    {
+      "input": "ac,b",
+      "expected_output": "false"
+    },
+    {
+      "input": "abcc,aab",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcde,fghij",
+      "expected_output": "true"
+    },
+    {
+      "input": "a,b",
+      "expected_output": "true"
+    },
+    {
+      "input": "a,a",
+      "expected_output": "true"
+    },
+    {
+      "input": "ab,c",
+      "expected_output": "false"
+    },
+    {
+      "input": "a,bc",
+      "expected_output": "false"
+    },
+    {
+      "input": "aa,bb",
+      "expected_output": "true"
+    },
+    {
+      "input": "abc,def",
+      "expected_output": "true"
+    },
+    {
+      "input": "abacaba,zyx",
+      "expected_output": "true"
+    },
+    {
+      "input": "hello,world",
+      "expected_output": "true"
+    },
+    {
+      "input": "a,bcdef",
+      "expected_output": "false"
+    },
+    {
+      "input": "aaaaa,bcdef",
+      "expected_output": "false"
+    },
+    {
+      "input": "abc,aaaaa",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaa,bbb",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaa,a",
+      "expected_output": "true"
+    },
+    {
+      "input": "aa,b",
+      "expected_output": "false"
+    },
+    {
+      "input": "abc,ab",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz,abcdefghijklmnopqrstuvwxy",
+      "expected_output": "true"
+    },
+    {
+      "input": "a,abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "false"
+    },
+    {
+      "input": "longwordwithmanyrepeatslongwordwithmanyrepeats,anotherlongwordwithsomeotherepeats",
+      "expected_output": "false"
+    },
+    {
+      "input": "zzzaaccc,bbbccddd",
+      "expected_output": "true"
+    },
+    {
+      "input": "topcoderopen,programming",
+      "expected_output": "true"
+    },
+    {
+      "input": "equal,apple",
+      "expected_output": "true"
+    },
+    {
+      "input": "test,case",
+      "expected_output": "true"
+    },
+    {
+      "input": "abc,de",
+      "expected_output": "false"
+    },
+    {
+      "input": "ab,cde",
+      "expected_output": "false"
+    },
+    {
+      "input": "a,bb",
+      "expected_output": "false"
+    },
+    {
+      "input": "single,char",
+      "expected_output": "false"
+    },
+    {
+      "input": "distinct,different",
+      "expected_output": "true"
+    },
+    {
+      "input": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz,abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "expected_output": "true"
+    },
+    {
+      "input": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz,zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+      "expected_output": "true"
+    },
+    {
+      "input": "a,abcdefghijklmnopqrstuvwxy",
+      "expected_output": "false"
+    },
+    {
+      "input": "abacaba,zyxw",
+      "expected_output": "false"
+    },
+    {
+      "input": "program,grammar",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaaaabbbbb,ccccddddd",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaaaabbbbb,cccccc",
+      "expected_output": "false"
+    },
+    {
+      "input": "qwerty,ytrqwe",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcde,abcdd",
+      "expected_output": "true"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz,azbycxdwevfugthsirjqkplomn",
+      "expected_output": "true"
+    },
+    {
+      "input": "aaaa,bbbc",
+      "expected_output": "true"
+    },
+    {
+      "input": "ab,ac",
+      "expected_output": "true"
+    },
+    {
+      "input": "topcoderopen,codetoperen",
+      "expected_output": "true"
+    },
+    {
+      "input": "aab,aba",
+      "expected_output": "true"
+    },
+    {
+      "input": "x,y",
+      "expected_output": "true"
+    },
+    {
+      "input": "z,y",
+      "expected_output": "true"
+    },
+    {
+      "input": "z,z",
+      "expected_output": "true"
+    }
+  ]
+}

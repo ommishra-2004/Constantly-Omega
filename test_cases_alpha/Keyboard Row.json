@@ -1,0 +1,160 @@
+{
+  "test_cases": [
+    {
+      "input": "[\"Hello\",\"Alaska\",\"Dad\",\"Peace\"]",
+      "expected_output": "[\"Alaska\",\"Dad\"]"
+    },
+    {
+      "input": "[\"omk\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"adsdf\",\"sfd\"]",
+      "expected_output": "[\"adsdf\",\"sfd\"]"
+    },
+    {
+      "input": "[\"Qwerty\",\"Type\",\"Oui\"]",
+      "expected_output": "[\"Qwerty\",\"Type\",\"Oui\"]"
+    },
+    {
+      "input": "[\"Alaska\",\"Sad\",\"Flask\"]",
+      "expected_output": "[\"Alaska\",\"Sad\",\"Flask\"]"
+    },
+    {
+      "input": "[\"Zm\",\"Vbn\",\"Cvx\"]",
+      "expected_output": "[\"Zm\",\"Vbn\",\"Cvx\"]"
+    },
+    {
+      "input": "[\"Hello\",\"World\",\"Python\",\"Java\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"Alaska\",\"Keyboard\",\"Dad\",\"Computer\",\"Zombie\"]",
+      "expected_output": "[\"Alaska\",\"Dad\"]"
+    },
+    {
+      "input": "[\"Q\",\"A\",\"Z\",\"W\",\"S\",\"X\"]",
+      "expected_output": "[\"Q\",\"A\",\"Z\",\"W\",\"S\",\"X\"]"
+    },
+    {
+      "input": "[\"q\",\"A\",\"z\",\"W\",\"s\",\"X\"]",
+      "expected_output": "[\"q\",\"A\",\"z\",\"W\",\"s\",\"X\"]"
+    },
+    {
+      "input": "[\"Poytreuiqwe\",\"Topoiuytrewq\",\"Typewriter\"]",
+      "expected_output": "[\"Poytreuiqwe\",\"Topoiuytrewq\",\"Typewriter\"]"
+    },
+    {
+      "input": "[\"Asdfghjkl\",\"Ladghfsa\",\"Jklasdfgh\"]",
+      "expected_output": "[\"Asdfghjkl\",\"Ladghfsa\",\"Jklasdfgh\"]"
+    },
+    {
+      "input": "[\"Zxcvbnm\",\"Mnnbvcxz\",\"Cvbmnzx\"]",
+      "expected_output": "[\"Zxcvbnm\",\"Mnnbvcxz\",\"Cvbmnzx\"]"
+    },
+    {
+      "input": "[\"Qazwsxedc\",\"Asdfghjklpoiuytrewq\",\"Zxcvbnmpoiuytrewqasdfghjkl\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"QuErTy\",\"aLaSkA\",\"zXcV\"]",
+      "expected_output": "[\"QuErTy\",\"aLaSkA\",\"zXcV\"]"
+    },
+    {
+      "input": "[\"HeLLo\",\"WorLD\",\"PyThoN\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"Alaska\"]",
+      "expected_output": "[\"Alaska\"]"
+    },
+    {
+      "input": "[\"Keyboard\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"Qq\",\"Ww\",\"Ee\",\"Rr\",\"Tt\",\"Yy\",\"Uu\",\"Ii\",\"Oo\",\"Pp\",\"Aa\",\"Ss\",\"Dd\",\"Ff\",\"Gg\",\"Hh\",\"Jj\",\"Kk\",\"Ll\",\"Zz\"]",
+      "expected_output": "[\"Qq\",\"Ww\",\"Ee\",\"Rr\",\"Tt\",\"Yy\",\"Uu\",\"Ii\",\"Oo\",\"Pp\",\"Aa\",\"Ss\",\"Dd\",\"Ff\",\"Gg\",\"Hh\",\"Jj\",\"Kk\",\"Ll\",\"Zz\"]"
+    },
+    {
+      "input": "[\"Qaz\",\"Wsa\",\"Edc\",\"Rfg\",\"Tgb\",\"Yhn\",\"Ujm\",\"Ikp\",\"Ol\",\"Plo\",\"Aqw\",\"Sde\",\"Dfr\",\"Fgt\",\"Ghy\",\"Hju\",\"Jki\",\"Klo\",\"Lpo\",\"Zaq\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"Alaska\",\"Keyboard\",\"Dad\",\"Computer\",\"Typewriter\",\"Hello\",\"Qwerty\",\"Asdf\",\"Zxcv\",\"Python\",\"Peace\",\"World\",\"Omk\",\"Flag\",\"Quiz\",\"Bank\",\"Manga\",\"Lamp\",\"Sky\",\"Chair\"]",
+      "expected_output": "[\"Alaska\",\"Dad\",\"Typewriter\",\"Qwerty\",\"Asdf\",\"Zxcv\",\"Flag\"]"
+    },
+    {
+      "input": "[\"Qwertyuiop\",\"Asdfghjkl\",\"Zxcvbnm\"]",
+      "expected_output": "[\"Qwertyuiop\",\"Asdfghjkl\",\"Zxcvbnm\"]"
+    },
+    {
+      "input": "[\"PppOooIIIUu\",\"LllKkkJJj\",\"MmmNnnBbb\"]",
+      "expected_output": "[\"PppOooIIIUu\",\"LllKkkJJj\",\"MmmNnnBbb\"]"
+    },
+    {
+      "input": "[\"zaz\",\"qiq\",\"lal\"]",
+      "expected_output": "[\"zaz\",\"qiq\",\"lal\"]"
+    },
+    {
+      "input": "[\"QqWwEeRrTtYyUuIiOoPp\",\"AaSsDdFfGgHhJjKkLl\",\"ZzXxCcVvBbNnMm\"]",
+      "expected_output": "[\"QqWwEeRrTtYyUuIiOoPp\",\"AaSsDdFfGgHhJjKkLl\",\"ZzXxCcVvBbNnMm\"]"
+    },
+    {
+      "input": "[\"qa\",\"az\",\"zq\",\"ws\",\"xd\",\"ce\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"qqq\",\"aaa\",\"zzz\",\"qqq\",\"sss\",\"zzz\",\"ppppp\",\"lllll\",\"mmmmm\"]",
+      "expected_output": "[\"qqq\",\"aaa\",\"zzz\",\"qqq\",\"sss\",\"zzz\",\"ppppp\",\"lllll\",\"mmmmm\"]"
+    },
+    {
+      "input": "[\"a\",\"B\",\"c\",\"Def\",\"GhI\",\"jKl\",\"mno\",\"PqRst\",\"uVwxyZ\",\"AbCdEfGhIjK\"]",
+      "expected_output": "[\"a\",\"B\",\"c\",\"jKl\"]"
+    },
+    {
+      "input": "[\"Qwertyuio\",\"Asdfghjk\",\"Zxcvbn\"]",
+      "expected_output": "[\"Qwertyuio\",\"Asdfghjk\",\"Zxcvbn\"]"
+    },
+    {
+      "input": "[\"qwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiop\",\"asdfghjklasdfghjklasdfghjklasdfghjklasdfghjklasdfghjklasdfghjklasdfghjklasdfghjklasdfghjklasdfghjkla\",\"zxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzx\"]",
+      "expected_output": "[\"qwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiop\",\"asdfghjklasdfghjklasdfghjklasdfghjklasdfghjklasdfghjklasdfghjklasdfghjklasdfghjklasdfghjklasdfghjkla\",\"zxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzxcvbnmzx\"]"
+    },
+    {
+      "input": "[\"QwErTyUiOpQwErTyUiOpQwErTyUiOpQwErTyUiOpQwErTyUiOpQwErTyUiOpQwErTyUiOpQwErTyUiOpQwErTyUiOpQwErTyUiOp\",\"AsDfGhJkLaSdFgHjKlAsDfGhJkLaSdFgHjKlAsDfGhJkLaSdFgHjKlAsDfGhJkLaSdFgHjKlAsDfGhJkLaSdFgHjKlAsDfGhJkLa\",\"ZxCvBnMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzX\"]",
+      "expected_output": "[\"QwErTyUiOpQwErTyUiOpQwErTyUiOpQwErTyUiOpQwErTyUiOpQwErTyUiOpQwErTyUiOpQwErTyUiOpQwErTyUiOpQwErTyUiOp\",\"AsDfGhJkLaSdFgHjKlAsDfGhJkLaSdFgHjKlAsDfGhJkLaSdFgHjKlAsDfGhJkLaSdFgHjKlAsDfGhJkLaSdFgHjKlAsDfGhJkLa\",\"ZxCvBnMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzXcVbNmMzX\"]"
+    },
+    {
+      "input": "[\"Q\",\"Alaska\",\"qwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiop\",\"z\",\"Keyboard\",\"Qazwsxedcrfvtgbyhnujmikolp\",\"Dad\",\"ads\",\"adsdfghjkladsdfghjkladsdfghjkladsdfghjkladsdfghjkladsdfghjkladsdfghjkladsdfghjkladsdfghjkla\"]",
+      "expected_output": "[\"Q\",\"Alaska\",\"qwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiopqwertyuiop\",\"z\",\"Dad\",\"ads\",\"adsdfghjkladsdfghjkladsdfghjkladsdfghjkladsdfghjkladsdfghjklasdfghjkladsdfghjkladsdfghjkla\"]"
+    },
+    {
+      "input": "[\"q\",\"a\",\"z\"]",
+      "expected_output": "[\"q\",\"a\",\"z\"]"
+    },
+    {
+      "input": "[\"qq\",\"aa\",\"zz\",\"we\",\"sd\",\"xc\"]",
+      "expected_output": "[\"qq\",\"aa\",\"zz\",\"we\",\"sd\",\"xc\"]"
+    },
+    {
+      "input": "[\"qa\",\"az\",\"zq\",\"aq\",\"za\",\"qz\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"Alaska\",\"Dad\",\"Alaska\",\"Dad\",\"Hello\"]",
+      "expected_output": "[\"Alaska\",\"Dad\",\"Alaska\",\"Dad\"]"
+    },
+    {
+      "input": "[\"QwertyuiopasdfghjklzxcvbnmQwertyuiopasdfghjklzxcvbnmQwertyuiopasdfghjklzxcvbnm\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"qqq\",\"aaa\",\"zzz\",\"qqqA\",\"aaq\",\"zzQ\"]",
+      "expected_output": "[\"qqq\",\"aaa\",\"zzz\"]"
+    },
+    {
+      "input": "[\"Hello\",\"Dad\",\"Typewriter\",\"Zm\",\"Qaz\",\"Asdfghjkl\",\"Qwertyuiop\"]",
+      "expected_output": "[\"Dad\",\"Typewriter\",\"Zm\",\"Asdfghjkl\",\"Qwertyuiop\"]"
+    }
+  ]
+}

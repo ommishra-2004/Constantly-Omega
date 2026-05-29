@@ -1,0 +1,112 @@
+{
+  "test_cases": [
+    {
+      "input": "G",
+      "expected_output": "G"
+    },
+    {
+      "input": "()",
+      "expected_output": "o"
+    },
+    {
+      "input": "(al)",
+      "expected_output": "al"
+    },
+    {
+      "input": "GGGG",
+      "expected_output": "GGGG"
+    },
+    {
+      "input": "()()()",
+      "expected_output": "ooo"
+    },
+    {
+      "input": "(al)(al)(al)",
+      "expected_output": "alalal"
+    },
+    {
+      "input": "G()",
+      "expected_output": "Go"
+    },
+    {
+      "input": "G(al)",
+      "expected_output": "Gal"
+    },
+    {
+      "input": "()(al)",
+      "expected_output": "oal"
+    },
+    {
+      "input": "G()(al)",
+      "expected_output": "Goal"
+    },
+    {
+      "input": "G()()()()(al)",
+      "expected_output": "Gooooal"
+    },
+    {
+      "input": "(al)G(al)()()G",
+      "expected_output": "alGalooG"
+    },
+    {
+      "input": "G()G()G()",
+      "expected_output": "GoGoGo"
+    },
+    {
+      "input": "G(al)G(al)",
+      "expected_output": "GalGal"
+    },
+    {
+      "input": "()(al)()(al)",
+      "expected_output": "oaloal"
+    },
+    {
+      "input": "GG()()",
+      "expected_output": "GGoo"
+    },
+    {
+      "input": "GG(al)(al)",
+      "expected_output": "GGalal"
+    },
+    {
+      "input": "()()(al)(al)",
+      "expected_output": "ooalal"
+    },
+    {
+      "input": "G()G(al)G()G(al)",
+      "expected_output": "GoGalGoGal"
+    },
+    {
+      "input": "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+      "expected_output": "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG"
+    },
+    {
+      "input": "()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()()",
+      "expected_output": "oooooooooooooooooooooooooooooooooooooooooooooooooo"
+    },
+    {
+      "input": "(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)",
+      "expected_output": "alalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalalal"
+    },
+    {
+      "input": "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG()()()()()()()()()()()()()()()()()()()()()()()()()",
+      "expected_output": "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGooooooooooooooooooooooooo"
+    },
+    {
+      "input": "()()()()()()()()()()()()()()()()()()()()()()()()()(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)G",
+      "expected_output": "oooooooooooooooooooooooooalalaalalaalalaalalaalalaalalaalalaalalaalalaalalaalalaalalaG"
+    },
+    {
+      "input": "(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)(al)GGGGGGGGGGGGGGGGGGGGGGGGGGG()()()()()()()()()()()()G",
+      "expected_output": "alalaalalaalalaalalaalalaalalaalalaalalaalalaalalaalalaalaGGGGGGGGGGGGGGGGGGGGGGGGGGGooooooooooooG"
+    },
+    {
+      "input": "G()(al)G()(al)G()(al)G()(al)G()(al)G()(al)G()(al)G()(al)G()(al)G()(al)G()(al)G()(al)G()(al)G()(al)G",
+      "expected_output": "GoalGoalGoalGoalGoalGoalGoalGoalGoalGoalGoalGoalGoalGoalG"
+    },
+    {
+      "input": "G()(al)G()G()G()(al)G()G()G()(al)G()G()G()(al)G()G()G()(al)G()G()G()(al)G()G()G()(al)G()G()G()G()G",
+      "expected_output": "GoalGoGoGoalGoGoGoalGoGoGoalGoGoGoalGoGoGoalGoGoGoalGoGoGoGoG"
+    }
+  ]
+}

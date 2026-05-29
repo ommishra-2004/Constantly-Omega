@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "[21,4,7]",
+      "expected_output": "32"
+    },
+    {
+      "input": "[21,21]",
+      "expected_output": "64"
+    },
+    {
+      "input": "[1,2,3,4,5]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[1]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[2]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[4]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[6]",
+      "expected_output": "12"
+    },
+    {
+      "input": "[8]",
+      "expected_output": "15"
+    },
+    {
+      "input": "[12]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[6, 8]",
+      "expected_output": "27"
+    },
+    {
+      "input": "[6, 7, 8]",
+      "expected_output": "27"
+    },
+    {
+      "input": "[1,2,3,4,5,7,9,11,13,16]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[6, 6, 6]",
+      "expected_output": "36"
+    },
+    {
+      "input": "[8, 8, 21]",
+      "expected_output": "62"
+    },
+    {
+      "input": "[99991]",
+      "expected_output": "107796"
+    },
+    {
+      "input": "[99998]",
+      "expected_output": "150000"
+    },
+    {
+      "input": "[79507]",
+      "expected_output": "81400"
+    },
+    {
+      "input": "[100000]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[99991, 99998, 79507, 100000, 99997]",
+      "expected_output": "339196"
+    },
+    {
+      "input": "[6, 10, 14]",
+      "expected_output": "54"
+    },
+    {
+      "input": "[8, 27, 125]",
+      "expected_output": "211"
+    },
+    {
+      "input": "[49]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[121]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[169]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[289]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[361]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[16]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[24]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[30]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[36]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[100]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[6, 8, 10, 12, 14, 15, 16, 21, 22, 25, 26, 27]",
+      "expected_output": "281"
+    },
+    {
+      "input": "[10, 14, 15, 21, 22, 26, 33, 34, 35, 38]",
+      "expected_output": "394"
+    },
+    {
+      "input": "[1, 2, 3, 4, 5, 7, 9, 11, 13, 17, 19, 23, 25, 29, 31, 37, 41]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[2, 3, 4, 6, 8, 9, 10, 12, 14, 15, 16, 21, 25, 27, 30]",
+      "expected_output": "165"
+    },
+    {
+      "input": "[437]",
+      "expected_output": "480"
+    },
+    {
+      "input": "[667]",
+      "expected_output": "720"
+    },
+    {
+      "input": "[1331]",
+      "expected_output": "1464"
+    },
+    {
+      "input": "[961]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[343]",
+      "expected_output": "400"
+    },
+    {
+      "input": "[1, 6, 12, 21, 27, 100, 125, 343, 99991]",
+      "expected_output": "191060"
+    },
+    {
+      "input": "[2, 8, 16, 30, 49, 1000]",
+      "expected_output": "15"
+    },
+    {
+      "input": "[6, 8, 10, 15, 27, 35, 91]",
+      "expected_output": "217"
+    },
+    {
+      "input": "[1, 2, 3, 4, 5, 7, 9, 11, 13, 17, 19, 23, 25, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[4, 9, 25, 49, 121, 169, 289, 361, 529, 841, 961]",
+      "expected_output": "0"
+    },
+    {
+      "input": "[247]",
+      "expected_output": "280"
+    },
+    {
+      "input": "[391]",
+      "expected_output": "432"
+    },
+    {
+      "input": "[713]",
+      "expected_output": "768"
+    },
+    {
+      "input": "[899]",
+      "expected_output": "960"
+    },
+    {
+      "input": "[2*5*7, 2*3*5, 2*3*7]",
+      "expected_output": "0"
+    }
+  ]
+}

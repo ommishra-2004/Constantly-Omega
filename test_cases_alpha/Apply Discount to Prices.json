@@ -1,0 +1,104 @@
+{
+  "test_cases": [
+    {
+      "input": "there are $1 $2 and 5$ candies in the shop",
+      "expected_output": "there are $0.50 $1.00 and 5$ candies in the shop"
+    },
+    {
+      "input": "1 2 $3 4 $5 $6 7 8$ $9 $10$",
+      "expected_output": "1 2 $0.00 4 $0.00 $0.00 7 8$ $0.00 $10$"
+    },
+    {
+      "input": "this is $100 and $200",
+      "expected_output": "this is $90.00 and $180.00"
+    },
+    {
+      "input": "$100 $50",
+      "expected_output": "$100.00 $50.00"
+    },
+    {
+      "input": "$1 $100 $9999999999",
+      "expected_output": "$0.00 $0.00 $0.00"
+    },
+    {
+      "input": "$1 $2 $10",
+      "expected_output": "$0.50 $1.00 $5.00"
+    },
+    {
+      "input": "$3",
+      "expected_output": "$2.01"
+    },
+    {
+      "input": "$10",
+      "expected_output": "$9.70"
+    },
+    {
+      "input": "$7",
+      "expected_output": "$4.69"
+    },
+    {
+      "input": "$1",
+      "expected_output": "$0.67"
+    },
+    {
+      "input": "hello world 123 abc$",
+      "expected_output": "hello world 123 abc$"
+    },
+    {
+      "input": "$ $abc $1e5 $10$",
+      "expected_output": "$ $abc $1e5 $10$"
+    },
+    {
+      "input": "item $10 is better than $5 $ and $abc",
+      "expected_output": "item $9.00 is better than $4.50 $ and $abc"
+    },
+    {
+      "input": "$9999999999",
+      "expected_output": "$9899999999.01"
+    },
+    {
+      "input": "$1000000000",
+      "expected_output": "$500000000.00"
+    },
+    {
+      "input": "$50",
+      "expected_output": "$37.50"
+    },
+    {
+      "input": "hello",
+      "expected_output": "hello"
+    },
+    {
+      "input": "$10 $20 $30",
+      "expected_output": "$9.50 $19.00 $28.50"
+    },
+    {
+      "input": "$5 apples and $10 for bread",
+      "expected_output": "$4.00 apples and $8.00 for bread"
+    },
+    {
+      "input": "apples $5 and bread $10",
+      "expected_output": "apples $4.00 and bread $8.00"
+    },
+    {
+      "input": "$100",
+      "expected_output": "$1.00"
+    },
+    {
+      "input": "$1",
+      "expected_output": "$0.01"
+    },
+    {
+      "input": "word",
+      "expected_output": "word"
+    },
+    {
+      "input": "12345",
+      "expected_output": "12345"
+    },
+    {
+      "input": "$",
+      "expected_output": "$ tremendous"
+    }
+  ]
+}

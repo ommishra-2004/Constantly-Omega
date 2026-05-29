@@ -1,0 +1,192 @@
+{
+  "test_cases": [
+    {
+      "input": "[[\"leetcode\",\"google\",\"facebook\"],[\"google\",\"microsoft\"],[\"google\",\"facebook\"],[\"google\"],[\"amazon\"]]",
+      "expected_output": "[0,1,4]"
+    },
+    {
+      "input": "[[\"leetcode\",\"google\",\"facebook\"],[\"leetcode\",\"amazon\"],[\"facebook\",\"google\"]]",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "[[\"leetcode\"],[\"google\"],[\"facebook\"],[\"amazon\"]]",
+      "expected_output": "[0,1,2,3]"
+    },
+    {
+      "input": "[[\"apple\",\"banana\",\"cherry\"]]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "[[\"apple\",\"banana\",\"cherry\"],[\"apple\",\"banana\"]]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "[[\"apple\",\"banana\"],[\"apple\",\"banana\",\"cherry\"]]",
+      "expected_output": "[1]"
+    },
+    {
+      "input": "[[\"a\",\"b\"],[\"c\",\"d\"],[\"e\",\"f\"]]",
+      "expected_output": "[0,1,2]"
+    },
+    {
+      "input": "[[\"a\",\"b\",\"c\",\"d\"],[\"a\",\"b\",\"c\"],[\"a\",\"b\"],[\"a\"]]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "[[\"a\"],[\"a\",\"b\"],[\"a\",\"b\",\"c\"],[\"a\",\"b\",\"c\",\"d\"]]",
+      "expected_output": "[3]"
+    },
+    {
+      "input": "[[\"master\",\"a\",\"b\",\"c\"],[\"a\",\"b\"],[\"master\",\"c\"],[\"a\"]]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "[[\"apple\",\"banana\",\"cherry\"],[\"apple\",\"banana\",\"date\"],[\"apple\",\"banana\"]]",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "[[\"X\",\"Y\",\"Z\",\"A\"],[\"X\",\"Y\",\"Z\",\"B\"],[\"X\",\"Y\",\"Z\"]]",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "[[\"a\"],[\"b\"],[\"c\"],[\"d\"],[\"e\"]]",
+      "expected_output": "[0,1,2,3,4]"
+    },
+    {
+      "input": "[[\"c1\",\"c2\",\"c3\",\"c4\",\"c5\"],[\"c6\",\"c7\",\"c8\",\"c9\",\"c10\"]]",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "[[\"c1\",\"c2\",\"c3\",\"c4\",\"c5\"],[\"c1\",\"c2\",\"c3\",\"c4\"]]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "[[\"A\",\"B\",\"C\",\"D\",\"E\"],[\"F\",\"G\",\"H\",\"I\",\"J\"],[\"A\",\"B\",\"C\"],[\"G\",\"H\"],[\"M\",\"N\"],[\"A\"],[\"K\",\"L\"]]",
+      "expected_output": "[0,1,4,6]"
+    },
+    {
+      "input": "[[\"company1\",\"company2\",\"company3\",\"company4\",\"company5\"],[\"company1\",\"company2\"],[\"company3\",\"company4\"],[\"company1\"],[\"company5\"]]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "[[\"apple\",\"banana\"],[\"banana\",\"cherry\"],[\"cherry\",\"date\"]]",
+      "expected_output": "[0,1,2]"
+    },
+    {
+      "input": "[[\"c1\"],[\"c2\"],[\"c3\"],[\"c4\"],[\"c5\"],[\"c6\"],[\"c7\"],[\"c8\"],[\"c9\"],[\"c10\"],[\"c11\"],[\"c12\"],[\"c13\"],[\"c14\"],[\"c15\"],[\"c16\"],[\"c17\"],[\"c18\"],[\"c19\"],[\"c20\"]]",
+      "expected_output": "[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]"
+    },
+    {
+      "input": "[[\"c1\",\"c2\",\"c3\",\"c4\",\"c5\",\"c6\",\"c7\",\"c8\",\"c9\",\"c10\",\"c11\",\"c12\",\"c13\",\"c14\",\"c15\",\"c16\",\"c17\",\"c18\",\"c19\",\"c20\"],[\"c1\"],[\"c2\"],[\"c3\"],[\"c4\"],[\"c5\"],[\"c6\"],[\"c7\"],[\"c8\"],[\"c9\"],[\"c10\"],[\"c11\"],[\"c12\"],[\"c13\"],[\"c14\"],[\"c15\"],[\"c16\"],[\"c17\"],[\"c18\"],[\"c19\"]]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "[[\"aaaaaaaaaaaaaaaaaaaa\"],[\"bbbbbbbbbbbbbbbbbbbb\",\"aaaaaaaaaaaaaaaaaaaa\"]]",
+      "expected_output": "[1]"
+    },
+    {
+      "input": "[[\"a\",\"bb\",\"ccc\"],[\"a\",\"bb\"]]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "[[\"a\",\"b\"],[\"a\",\"c\"],[\"b\",\"c\"]]",
+      "expected_output": "[0,1,2]"
+    },
+    {
+      "input": "[[\"a\"],[\"a\",\"b\"],[\"a\",\"b\",\"c\"]]",
+      "expected_output": "[2]"
+    },
+    {
+      "input": "[[\"a\",\"b\",\"c\"],[\"a\",\"b\"],[\"a\"]]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "[[\"a\",\"b\",\"c\"],[\"a\",\"b\",\"d\"],[\"a\",\"b\"]]",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "[[\"alpha\",\"beta\",\"gamma\"],[\"beta\",\"delta\"],[\"epsilon\",\"zeta\"]]",
+      "expected_output": "[0,1,2]"
+    },
+    {
+      "input": "[[\"google\",\"microsoft\"],[\"apple\",\"amazon\"]]",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "[[\"longcompanyname\"],[\"anotherlongcompanyname\"]]",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "[[\"apple\",\"banana\"],[\"apple\"]]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "[[\"a\",\"b\",\"c\",\"d\"],[\"a\",\"b\",\"c\",\"e\"]]",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "[[\"a\",\"b\",\"c\",\"d\"],[\"a\",\"b\",\"c\"]]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "[[\"core\",\"a\"],[\"core\",\"b\"],[\"core\",\"c\"],[\"core\"]]",
+      "expected_output": "[0,1,2]"
+    },
+    {
+      "input": "[[\"a\"],[\"b\",\"c\"],[\"d\",\"e\",\"f\"]]",
+      "expected_output": "[0,1,2]"
+    },
+    {
+      "input": "[[\"A\"],[\"A\",\"B\"],[\"C\"]]",
+      "expected_output": "[1,2]"
+    },
+    {
+      "input": "[[\"X\",\"Y\",\"Z\",\"A\",\"B\"],[\"A\",\"B\"],[\"P\",\"Q\",\"R\"],[\"X\",\"Y\"],[\"P\",\"Q\"]]",
+      "expected_output": "[0,2]"
+    },
+    {
+      "input": "[[\"compA\"],[\"compA\",\"compB\"],[\"compC\"]]",
+      "expected_output": "[1,2]"
+    },
+    {
+      "input": "[[\"c1\",\"c2\",\"c3\",\"c4\",\"c5\",\"c6\",\"c7\",\"c8\",\"c9\",\"c10\",\"c11\",\"c12\",\"c13\",\"c14\",\"c15\",\"c16\",\"c17\",\"c18\",\"c19\",\"c20\",\"c21\",\"c22\",\"c23\",\"c24\",\"c25\"],[\"c1\",\"c2\",\"c3\",\"c4\",\"c5\",\"c6\",\"c7\",\"c8\",\"c9\",\"c10\"],[\"c11\",\"c12\",\"c13\",\"c14\",\"c15\"]]",
+      "expected_output": "[0,2]"
+    },
+    {
+      "input": "[[\"apple\",\"microsoft\"],[\"appleinc\",\"google\"],[\"apple\",\"appleinc\",\"microsoft\",\"google\"]]",
+      "expected_output": "[2]"
+    },
+    {
+      "input": "[[\"A\"],[\"B\"],[\"C\"],[\"D\"],[\"E\"],[\"F\"],[\"G\"],[\"H\"],[\"I\"],[\"J\"]]",
+      "expected_output": "[0,1,2,3,4,5,6,7,8,9]"
+    },
+    {
+      "input": "[[\"c1\",\"c2\",\"c3\",\"c4\"],[\"c1\",\"c2\",\"c5\",\"c6\"],[\"c1\",\"c2\"]]",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "[[\"1\",\"2\",\"3\",\"4\",\"5\"],[\"1\",\"2\",\"3\",\"4\"],[\"6\",\"7\",\"8\"],[\"1\",\"2\"],[\"6\",\"7\"]]",
+      "expected_output": "[0,2]"
+    },
+    {
+      "input": "[[\"singlecomp\"]]",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "[[\"a\"],[\"b\"]]",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "[[\"alpha\",\"beta\",\"gamma\",\"delta\"],[\"alpha\",\"beta\"],[\"epsilon\",\"zeta\"]]",
+      "expected_output": "[0,2]"
+    },
+    {
+      "input": "[[\"compA\",\"compB\",\"compC\"],[\"compA\",\"compB\",\"compD\"],[\"compA\",\"compB\"]]",
+      "expected_output": "[0,1]"
+    },
+    {
+      "input": "[[\"c1\",\"c2\",\"c3\",\"c4\",\"c5\",\"c6\",\"c7\",\"c8\",\"c9\",\"c10\"],[\"c1\"],[\"c2\"],[\"c3\"],[\"c4\"],[\"c5\"],[\"c6\"],[\"c7\"],[\"c8\"],[\"c9\"]]",
+      "expected_output": "[0]"
+    }
+  ]
+}

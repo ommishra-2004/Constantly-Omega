@@ -1,0 +1,104 @@
+{
+  "test_cases": [
+    {
+      "input": "loginTime = \"09:31\", logoutTime = \"10:14\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "loginTime = \"21:30\", logoutTime = \"03:00\"",
+      "expected_output": "22"
+    },
+    {
+      "input": "loginTime = \"09:00\", logoutTime = \"10:00\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "loginTime = \"09:01\", logoutTime = \"09:14\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "loginTime = \"09:16\", logoutTime = \"09:29\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "loginTime = \"10:00\", logoutTime = \"10:15\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "loginTime = \"00:00\", logoutTime = \"00:15\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "loginTime = \"23:45\", logoutTime = \"00:00\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "loginTime = \"00:00\", logoutTime = \"23:45\"",
+      "expected_output": "95"
+    },
+    {
+      "input": "loginTime = \"00:01\", logoutTime = \"00:00\"",
+      "expected_output": "95"
+    },
+    {
+      "input": "loginTime = \"12:00\", logoutTime = \"11:59\"",
+      "expected_output": "95"
+    },
+    {
+      "input": "loginTime = \"00:00\", logoutTime = \"00:14\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "loginTime = \"00:15\", logoutTime = \"00:29\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "loginTime = \"00:16\", logoutTime = \"00:30\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "loginTime = \"23:00\", logoutTime = \"00:00\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "loginTime = \"23:44\", logoutTime = \"23:46\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "loginTime = \"00:00\", logoutTime = \"00:30\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "loginTime = \"12:07\", logoutTime = \"12:22\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "loginTime = \"23:59\", logoutTime = \"00:14\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "loginTime = \"23:45\", logoutTime = \"00:01\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "loginTime = \"10:00\", logoutTime = \"10:14\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "loginTime = \"09:07\", logoutTime = \"09:52\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "loginTime = \"13:15\", logoutTime = \"13:14\"",
+      "expected_output": "95"
+    },
+    {
+      "input": "loginTime = \"00:00\", logoutTime = \"23:00\"",
+      "expected_output": "92"
+    },
+    {
+      "input": "loginTime = \"09:59\", logoutTime = \"09:58\"",
+      "expected_output": "95"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "test_cases": [
+    {
+      "input": "words = [\"are\",\"amy\",\"u\"], left = 0, right = 2",
+      "expected_output": "2"
+    },
+    {
+      "input": "words = [\"hey\",\"aeo\",\"mu\",\"ooo\",\"artro\"], left = 1, right = 4",
+      "expected_output": "3"
+    },
+    {
+      "input": "words = [\"apple\",\"orange\",\"umbrella\",\"eye\"], left = 0, right = 3",
+      "expected_output": "4"
+    },
+    {
+      "input": "words = [\"hello\",\"world\",\"test\",\"python\"], left = 0, right = 3",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"apple\",\"banana\",\"grape\"], left = 0, right = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "words = [\"apple\",\"banana\",\"grape\"], left = 1, right = 1",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"a\",\"b\",\"e\",\"f\",\"i\",\"j\",\"o\",\"p\",\"u\",\"v\"], left = 0, right = 9",
+      "expected_output": "5"
+    },
+    {
+      "input": "words = [\"a\",\"b\",\"c\",\"d\",\"e\"], left = 0, right = 4",
+      "expected_output": "2"
+    },
+    {
+      "input": "words = [\"a\",\"e\",\"i\",\"o\",\"u\"], left = 0, right = 4",
+      "expected_output": "5"
+    },
+    {
+      "input": "words = [\"b\",\"c\",\"d\",\"f\",\"g\"], left = 0, right = 4",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"apple\",\"elephant\",\"igloo\",\"orange\",\"umbrella\",\"toy\",\"car\"], left = 0, right = 2",
+      "expected_output": "3"
+    },
+    {
+      "input": "words = [\"toy\",\"car\",\"apple\",\"elephant\",\"igloo\",\"orange\",\"umbrella\"], left = 4, right = 6",
+      "expected_output": "3"
+    },
+    {
+      "input": "words = [\"aeiou\",\"hello\",\"world\",\"apple\",\"banana\",\"eerie\",\"xylophone\",\"ubuntu\"], left = 0, right = 7",
+      "expected_output": "4"
+    },
+    {
+      "input": "words = [\"aaaaaaaaaa\",\"bbbbbbbbbb\",\"iouaeiouae\",\"qwertyuiop\",\"uiouaieoua\"], left = 0, right = 4",
+      "expected_output": "3"
+    },
+    {
+      "input": "words = [\"apple\",\"apple\",\"apple\",\"apple\"], left = 0, right = 3",
+      "expected_output": "4"
+    },
+    {
+      "input": "words = [\"banana\",\"banana\",\"banana\",\"banana\"], left = 0, right = 3",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"hello\",\"apple\",\"orange\",\"world\"], left = 1, right = 2",
+      "expected_output": "2"
+    },
+    {
+      "input": "words = [\"hello\",\"apple\",\"banana\",\"world\"], left = 1, right = 2",
+      "expected_output": "1"
+    },
+    {
+      "input": "words = [\"hello\",\"banana\",\"world\",\"apple\"], left = 1, right = 2",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"abc\"], left = 0, right = 0",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"aba\"], left = 0, right = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "words = [\"ae\",\"ia\",\"ou\"], left = 0, right = 2",
+      "expected_output": "3"
+    },
+    {
+      "input": "words = [\"ab\",\"ba\",\"xy\"], left = 0, right = 2",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"cat\",\"dog\",\"elephant\"], left = 0, right = 0",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"apple\",\"dog\",\"elephant\"], left = 0, right = 0",
+      "expected_output": "1"
+    },
+    {
+      "input": "words = [\"aeiouaeiou\",\"ieouaieoua\",\"ouaeiouaei\"], left = 0, right = 2",
+      "expected_output": "3"
+    },
+    {
+      "input": "words = [\"bcdfghjklm\",\"zxcvbnmasd\",\"qwertyuioppp\"], left = 0, right = 2",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"aaaaa\",\"eeeee\",\"iiiii\",\"ooooo\",\"uuuuu\"], left = 0, right = 4",
+      "expected_output": "5"
+    },
+    {
+      "input": "words = [\"aaaaa\",\"bee\",\"iiiii\",\"coo\",\"uuuuu\"], left = 0, right = 2",
+      "expected_output": "2"
+    },
+    {
+      "input": "words = [\"a\",\"apple\",\"e\",\"elephant\",\"i\",\"igloo\",\"o\",\"orange\",\"u\",\"umbrella\"], left = 0, right = 9",
+      "expected_output": "10"
+    }
+  ]
+}

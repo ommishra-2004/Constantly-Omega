@@ -1,0 +1,184 @@
+{
+  "test_cases": [
+    {
+      "input": "zbbz",
+      "expected_output": "aaaz"
+    },
+    {
+      "input": "xaxcd",
+      "expected_output": "aawcd"
+    },
+    {
+      "input": "lol",
+      "expected_output": "lol"
+    },
+    {
+      "input": "abc",
+      "expected_output": "abc"
+    },
+    {
+      "input": "zyxw",
+      "expected_output": "zyxw"
+    },
+    {
+      "input": "a",
+      "expected_output": "a"
+    },
+    {
+      "input": "z",
+      "expected_output": "a"
+    },
+    {
+      "input": "m",
+      "expected_output": "h"
+    },
+    {
+      "input": "zyxw",
+      "expected_output": "aaaa"
+    },
+    {
+      "input": "zzzz",
+      "expected_output": "aaaa"
+    },
+    {
+      "input": "ponmlk",
+      "expected_output": "aaaaaa"
+    },
+    {
+      "input": "azby",
+      "expected_output": "azby"
+    },
+    {
+      "input": "azby",
+      "expected_output": "aaay"
+    },
+    {
+      "input": "aaaaa",
+      "expected_output": "aaaaa"
+    },
+    {
+      "input": "mmmmm",
+      "expected_output": "aaaak"
+    },
+    {
+      "input": "mmmmm",
+      "expected_output": "aaaaa"
+    },
+    {
+      "input": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "input": "mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaimmmmmmmmmmmmmmmm"
+    },
+    {
+      "input": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab"
+    },
+    {
+      "input": "nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "input": "azaz",
+      "expected_output": "aaaa"
+    },
+    {
+      "input": "azaz",
+      "expected_output": "azaz"
+    },
+    {
+      "input": "za",
+      "expected_output": "aa"
+    },
+    {
+      "input": "nap",
+      "expected_output": "map"
+    },
+    {
+      "input": "nap",
+      "expected_output": "aap"
+    },
+    {
+      "input": "nap",
+      "expected_output": "aao"
+    },
+    {
+      "input": "topcoder",
+      "expected_output": "aaooder"
+    },
+    {
+      "input": "programming",
+      "expected_output": "aaaaaajjming"
+    },
+    {
+      "input": "zyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxwzyxw",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaat"
+    },
+    {
+      "input": "aaab",
+      "expected_output": "aaab"
+    },
+    {
+      "input": "baaa",
+      "expected_output": "aaaa"
+    },
+    {
+      "input": "baaa",
+      "expected_output": "baaa"
+    },
+    {
+      "input": "azbyc",
+      "expected_output": "aaaxc"
+    },
+    {
+      "input": "zyxw",
+      "expected_output": "aaat"
+    },
+    {
+      "input": "teststring",
+      "expected_output": "abststring"
+    },
+    {
+      "input": "longstringwithmanycharacters",
+      "expected_output": "aaaaaaaengwithmanycharacters"
+    },
+    {
+      "input": "a",
+      "expected_output": "a"
+    },
+    {
+      "input": "z",
+      "expected_output": "a"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijkl",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijkl",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaab"
+    },
+    {
+      "input": "abacaba",
+      "expected_output": "aaaaaaa"
+    },
+    {
+      "input": "zyxwabc",
+      "expected_output": "aavwabc"
+    },
+    {
+      "input": "mn",
+      "expected_output": "aa"
+    }
+  ]
+}

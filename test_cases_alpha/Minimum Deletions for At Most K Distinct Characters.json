@@ -1,0 +1,164 @@
+{
+  "test_cases": [
+    {
+      "input": "s = \"abc\", k = 3",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"abc\", k = 2",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"aabb\", k = 2",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"yyyzz\", k = 1",
+      "expected_output": "2"
+    },
+    {
+      "input": "s = \"abcdef\", k = 1",
+      "expected_output": "5"
+    },
+    {
+      "input": "s = \"aaabbc\", k = 1",
+      "expected_output": "3"
+    },
+    {
+      "input": "s = \"abcdefghijklmnop\", k = 16",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaabb\", k = 16",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"a\", k = 1",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"a\", k = 5",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaa\", k = 1",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"aaaaaaaaaaaaaaaa\", k = 10",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"abcdefghijklmnop\", k = 1",
+      "expected_output": "15"
+    },
+    {
+      "input": "s = \"abcdefghijklmnop\", k = 8",
+      "expected_output": "8"
+    },
+    {
+      "input": "s = \"aaaaabbbbbcccccddd\", k = 4",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"aaaaabbbbbcccccddd\", k = 3",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"topcoderopen\", k = 4",
+      "expected_output": "4"
+    },
+    {
+      "input": "s = \"abacaba\", k = 2",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"zzzaacccbb\", k = 2",
+      "expected_output": "4"
+    },
+    {
+      "input": "s = \"eeeeeetttpp\", k = 2",
+      "expected_output": "2"
+    },
+    {
+      "input": "s = \"gfgfggfgh\", k = 3",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"gfgfggfgh\", k = 2",
+      "expected_output": "1"
+    },
+    {
+      "input": "s = \"gfgfggfgh\", k = 1",
+      "expected_output": "4"
+    },
+    {
+      "input": "s = \"abcdefghijklmno\", k = 7",
+      "expected_output": "8"
+    },
+    {
+      "input": "s = \"abcdefghijklmno\", k = 15",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"aaaaabbbbbccdd\", k = 2",
+      "expected_output": "4"
+    },
+    {
+      "input": "s = \"aaaaabbbbbccdd\", k = 4",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"aaaaabbbbbccdd\", k = 1",
+      "expected_output": "9"
+    },
+    {
+      "input": "s = \"abc\", k = 3",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"abcdefg\", k = 3",
+      "expected_output": "4"
+    },
+    {
+      "input": "s = \"aaaaabbbbbbbbb\", k = 1",
+      "expected_output": "5"
+    },
+    {
+      "input": "s = \"aaaaabbbbbbbbb\", k = 2",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"aaabbbcccddddeee\", k = 3",
+      "expected_output": "6"
+    },
+    {
+      "input": "s = \"qwertyuiopasdfgh\", k = 1",
+      "expected_output": "15"
+    },
+    {
+      "input": "s = \"aaaaaaaabbbbbbbb\", k = 1",
+      "expected_output": "8"
+    },
+    {
+      "input": "s = \"aaaaaaaabbbbbbbb\", k = 2",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"helloworld\", k = 3",
+      "expected_output": "4"
+    },
+    {
+      "input": "s = \"z\", k = 1",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"zz\", k = 1",
+      "expected_output": "0"
+    },
+    {
+      "input": "s = \"za\", k = 1",
+      "expected_output": "1"
+    }
+  ]
+}

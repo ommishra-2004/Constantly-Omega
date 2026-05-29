@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "b",
+      "expected_output": "1"
+    },
+    {
+      "input": "aa",
+      "expected_output": "1"
+    },
+    {
+      "input": "bb",
+      "expected_output": "1"
+    },
+    {
+      "input": "ab",
+      "expected_output": "2"
+    },
+    {
+      "input": "ba",
+      "expected_output": "2"
+    },
+    {
+      "input": "aba",
+      "expected_output": "1"
+    },
+    {
+      "input": "bab",
+      "expected_output": "1"
+    },
+    {
+      "input": "aab",
+      "expected_output": "2"
+    },
+    {
+      "input": "baa",
+      "expected_output": "2"
+    },
+    {
+      "input": "abb",
+      "expected_output": "2"
+    },
+    {
+      "input": "abba",
+      "expected_output": "1"
+    },
+    {
+      "input": "baab",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaaa",
+      "expected_output": "1"
+    },
+    {
+      "input": "bbbb",
+      "expected_output": "1"
+    },
+    {
+      "input": "abaa",
+      "expected_output": "2"
+    },
+    {
+      "input": "aaba",
+      "expected_output": "2"
+    },
+    {
+      "input": "bbaa",
+      "expected_output": "2"
+    },
+    {
+      "input": "aabb",
+      "expected_output": "2"
+    },
+    {
+      "input": "abab",
+      "expected_output": "2"
+    },
+    {
+      "input": "baba",
+      "expected_output": "2"
+    },
+    {
+      "input": "ababa",
+      "expected_output": "1"
+    },
+    {
+      "input": "abb",
+      "expected_output": "2"
+    },
+    {
+      "input": "baabb",
+      "expected_output": "2"
+    },
+    {
+      "input": "aaaaa",
+      "expected_output": "1"
+    },
+    {
+      "input": "bbbbbb",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaabbbaaa",
+      "expected_output": "1"
+    },
+    {
+      "input": "abbba",
+      "expected_output": "1"
+    },
+    {
+      "input": "ababba",
+      "expected_output": "2"
+    },
+    {
+      "input": "babaaa",
+      "expected_output": "2"
+    },
+    {
+      "input": "aaababaaa",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaababbb",
+      "expected_output": "2"
+    },
+    {
+      "input": "babab",
+      "expected_output": "1"
+    },
+    {
+      "input": "bababa",
+      "expected_output": "2"
+    },
+    {
+      "input": "abaaba",
+      "expected_output": "2"
+    },
+    {
+      "input": "bbaabbaabb",
+      "expected_output": "1"
+    },
+    {
+      "input": "bbaabbaaba",
+      "expected_output": "2"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaabaaaaaaaaaaaaaaa",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaabaaaaaaaaaaaaaaab",
+      "expected_output": "2"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "b",
+      "expected_output": "1"
+    },
+    {
+      "input": "a",
+      "expected_output": "2"
+    },
+    {
+      "input": "b",
+      "expected_output": "2"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "a",
+      "expected_output": "2"
+    },
+    {
+      "input": "a",
+      "expected_output": "2"
+    },
+    {
+      "input": "ab",
+      "expected_output": "2"
+    },
+    {
+      "input": "ba",
+      "expected_output": "2"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "a",
+      "expected_output": "2"
+    }
+  ]
+}

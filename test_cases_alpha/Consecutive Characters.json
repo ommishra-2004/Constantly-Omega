@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaaaa",
+      "expected_output": "5"
+    },
+    {
+      "input": "abcdef",
+      "expected_output": "1"
+    },
+    {
+      "input": "leetcode",
+      "expected_output": "2"
+    },
+    {
+      "input": "abbcccddddeeeeedcba",
+      "expected_output": "5"
+    },
+    {
+      "input": "aaabbc",
+      "expected_output": "3"
+    },
+    {
+      "input": "abccddddd",
+      "expected_output": "5"
+    },
+    {
+      "input": "abccccde",
+      "expected_output": "4"
+    },
+    {
+      "input": "aaabbbccc",
+      "expected_output": "3"
+    },
+    {
+      "input": "ababab",
+      "expected_output": "1"
+    },
+    {
+      "input": "aabbaabb",
+      "expected_output": "2"
+    },
+    {
+      "input": "hello",
+      "expected_output": "2"
+    },
+    {
+      "input": "challenge",
+      "expected_output": "2"
+    },
+    {
+      "input": "goodmorning",
+      "expected_output": "2"
+    },
+    {
+      "input": "supercalifragilisticexpialidocious",
+      "expected_output": "2"
+    },
+    {
+      "input": "aabbaacccbbbaaa",
+      "expected_output": "3"
+    },
+    {
+      "input": "abcdddeeeefffffggh",
+      "expected_output": "5"
+    },
+    {
+      "input": "mmmaxxxxpppp",
+      "expected_output": "4"
+    },
+    {
+      "input": "qwertyuiopasdfghjklzxcvbnm",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaabaaa",
+      "expected_output": "3"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "test_cases": [
+    {
+      "input": "words = [\"cat\",\"bt\",\"hat\",\"tree\"], chars = \"atach\"",
+      "expected_output": "6"
+    },
+    {
+      "input": "words = [\"hello\",\"world\",\"leetcode\"], chars = \"welldonehoneyr\"",
+      "expected_output": "10"
+    },
+    {
+      "input": "words = [\"abc\",\"def\"], chars = \"ghi\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"apple\",\"banana\"], chars = \"xyz\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"a\",\"b\"], chars = \"ab\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "words = [\"abc\",\"bca\"], chars = \"abc\"",
+      "expected_output": "6"
+    },
+    {
+      "input": "words = [\"abc\",\"bca\"], chars = \"aaabbbccc\"",
+      "expected_output": "6"
+    },
+    {
+      "input": "words = [\"apple\",\"ple\"], chars = \"aple\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "words = [\"aaa\"], chars = \"aa\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"aaa\"], chars = \"aaa\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "words = [\"aa\",\"a\",\"aaa\"], chars = \"aaaa\"",
+      "expected_output": "6"
+    },
+    {
+      "input": "words = [\"balloon\"], chars = \"balon\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"balloon\"], chars = \"balonlo\"",
+      "expected_output": "7"
+    },
+    {
+      "input": "words = [\"a\",\"b\",\"aa\"], chars = \"a\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "words = [\"a\",\"b\",\"c\",\"d\"], chars = \"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "words = [\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"], chars = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"",
+      "expected_output": "100"
+    },
+    {
+      "input": "words = [\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"], chars = \"a\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"a\",\"a\",\"b\"], chars = \"ab\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "words = [\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"h\",\"i\",\"j\",\"k\",\"l\",\"m\",\"n\",\"o\",\"p\",\"q\",\"r\",\"s\",\"t\",\"u\",\"v\",\"w\",\"x\",\"y\",\"z\"], chars = \"abcdefghijklmnopqrstuvwxyz\"",
+      "expected_output": "26"
+    },
+    {
+      "input": "words = [\"aa\",\"bb\",\"cc\",\"dd\"], chars = \"aabbccddeeff\"",
+      "expected_output": "8"
+    },
+    {
+      "input": "words = [\"word\",\"anotherword\",\"test\",\"chars\",\"example\"], chars = \"abcdefghijklmnopqrstuvwxyz\"",
+      "expected_output": "31"
+    },
+    {
+      "input": "words = [\"aaaaa\"], chars = \"aaaaa\"",
+      "expected_output": "5"
+    },
+    {
+      "input": "words = [\"aaaaa\"], chars = \"aaaa\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"a\",\"aa\",\"aaa\",\"aaaa\"], chars = \"aaaaa\"",
+      "expected_output": "10"
+    },
+    {
+      "input": "words = [\"ab\",\"cd\",\"ef\",\"gh\"], chars = \"aceg\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "words = [\"a\",\"b\",\"c\",\"d\",\"e\",\"f\"], chars = \"aabbccddeeff\"",
+      "expected_output": "6"
+    },
+    {
+      "input": "words = [\"zzz\",\"zebra\",\"xylophone\"], chars = \"zzzxywabce\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "words = [\"a\",\"b\",\"c\"], chars = \"cba\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "words = [\"topcoder\",\"contest\",\"programmer\"], chars = \"topcderogr\"",
+      "expected_output": "8"
+    },
+    {
+      "input": "words = [\"apple\",\"aple\",\"pple\",\"appl\",\"banana\"], chars = \"aple\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "words = [\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"h\",\"i\",\"j\",\"k\",\"l\",\"m\",\"n\",\"o\",\"p\",\"q\",\"r\",\"s\",\"t\",\"u\",\"v\",\"w\",\"x\",\"y\",\"z\"], chars = \"abcdefghijklmnopqrstuvwxy\"",
+      "expected_output": "25"
+    },
+    {
+      "input": "words = [\"apple\",\"banana\",\"cherry\",\"date\"], chars = \"aplebanacherrydt\"",
+      "expected_output": "21"
+    },
+    {
+      "input": "words = [\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"h\",\"i\",\"j\"], chars = \"abc\"",
+      "expected_output": "3"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "test_cases": [
+    {
+      "input": "aab",
+      "expected_output": "-1"
+    },
+    {
+      "input": "abb",
+      "expected_output": "-1"
+    },
+    {
+      "input": "aaaaabbc",
+      "expected_output": "3"
+    },
+    {
+      "input": "abcabcab",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaabb",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbc",
+      "expected_output": "95"
+    },
+    {
+      "input": "abbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbc",
+      "expected_output": "-97"
+    },
+    {
+      "input": "zyyyyyaa",
+      "expected_output": "3"
+    },
+    {
+      "input": "zabcdefghijklmnopqrstuvwxyzaa",
+      "expected_output": "-1"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabcc",
+      "expected_output": "47"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaac",
+      "expected_output": "-49"
+    },
+    {
+      "input": "aaaaaaabbbcccdddeeeffg",
+      "expected_output": "5"
+    },
+    {
+      "input": "azazazbb",
+      "expected_output": "1"
+    },
+    {
+      "input": "abbcccddddeeeeeffffffggggggghhhhhhhhiiiiiiiiijjjjjjjjjjkkkkkkkkkkkllllllllllllmmmmmmmmmmmmmnnnnnnnnn",
+      "expected_output": "11"
+    },
+    {
+      "input": "xybbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbyz",
+      "expected_output": "-97"
+    },
+    {
+      "input": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyz",
+      "expected_output": "-1"
+    },
+    {
+      "input": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyz",
+      "expected_output": "3"
+    },
+    {
+      "input": "topcoderopenab",
+      "expected_output": "-1"
+    },
+    {
+      "input": "topcoderopenaaa",
+      "expected_output": "1"
+    },
+    {
+      "input": "abcc",
+      "expected_output": "-1"
+    }
+  ]
+}

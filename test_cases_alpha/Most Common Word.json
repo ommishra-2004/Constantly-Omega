@@ -1,0 +1,212 @@
+{
+  "test_cases": [
+    {
+      "input": "paragraph = \"Bob hit a ball, the hit BALL flew far after it was hit.\", banned = [\"hit\"]",
+      "expected_output": "ball"
+    },
+    {
+      "input": "paragraph = \"a.\", banned = []",
+      "expected_output": "a"
+    },
+    {
+      "input": "paragraph = \"apple orange apple banana\", banned = [\"apple\"]",
+      "expected_output": "orange"
+    },
+    {
+      "input": "paragraph = \"hello world hello\", banned = []",
+      "expected_output": "hello"
+    },
+    {
+      "input": "paragraph = \"a a b b c\", banned = [\"a\", \"c\"]",
+      "expected_output": "b"
+    },
+    {
+      "input": "paragraph = \"apple, banana. apple! orange, banana.\", banned = [\"apple\"]",
+      "expected_output": "banana"
+    },
+    {
+      "input": "paragraph = \",,,word,word...word???\", banned = []",
+      "expected_output": "word"
+    },
+    {
+      "input": "paragraph = \"   !@#$%,,. ?word.!!!   \", banned = []",
+      "expected_output": "word"
+    },
+    {
+      "input": "paragraph = \"one two three four four\", banned = [\"two\"]",
+      "expected_output": "four"
+    },
+    {
+      "input": "paragraph = \"BaNaNa banana BANANA apple.\", banned = [\"banana\"]",
+      "expected_output": "apple"
+    },
+    {
+      "input": "paragraph = \"test test test test\", banned = [\"notpresent\"]",
+      "expected_output": "test"
+    },
+    {
+      "input": "paragraph = \"foo bar baz foo bar\", banned = [\"foo\", \"baz\"]",
+      "expected_output": "bar"
+    },
+    {
+      "input": "paragraph = \"word\", banned = []",
+      "expected_output": "word"
+    },
+    {
+      "input": "paragraph = \"a\", banned = []",
+      "expected_output": "a"
+    },
+    {
+      "input": "paragraph = \"a!\", banned = []",
+      "expected_output": "a"
+    },
+    {
+      "input": "paragraph = \"hello! world? this. is, a'test. is! this?\", banned = []",
+      "expected_output": "is"
+    },
+    {
+      "input": "paragraph = \"it's a beautiful day, isn't it?\", banned = [\"a\", \"beautiful\"]",
+      "expected_output": "it"
+    },
+    {
+      "input": "paragraph = \"This is a long paragraph with many words. We need to find the most frequent non-banned word. Let's make sure the word that appears most often is not banned. For example, if 'the' is banned, and 'word' appears a lot. This word. Is. The. Answer. Word. Word. Word.\", banned = [\"the\", \"is\", \"a\", \"of\"]",
+      "expected_output": "word"
+    },
+    {
+      "input": "paragraph = \"a b a c b a\", banned = [\"a\", \"c\"]",
+      "expected_output": "b"
+    },
+    {
+      "input": "paragraph = \"apple apples banana\", banned = [\"apple\"]",
+      "expected_output": "apples"
+    },
+    {
+      "input": "paragraph = \"!start word. end! start?\", banned = []",
+      "expected_output": "start"
+    },
+    {
+      "input": "paragraph = \"Bob BOB bob apple\", banned = [\"bob\"]",
+      "expected_output": "apple"
+    },
+    {
+      "input": "paragraph = \"word1    word2   word1\", banned = []",
+      "expected_output": "word1"
+    },
+    {
+      "input": "paragraph = \"a a a b\", banned = [\"a\"]",
+      "expected_output": "b"
+    },
+    {
+      "input": "paragraph = \"b a b c b\", banned = [\"a\", \"c\"]",
+      "expected_output": "b"
+    },
+    {
+      "input": "paragraph = \"!!!!! . ? , ; ' a ! b . a ! ; c ? a\", banned = [\"b\", \"c\"]",
+      "expected_output": "a"
+    },
+    {
+      "input": "paragraph = \"abcdefghij abcdefghij abcdefghij kkkkkkkkkk lllllllll lllllllll\", banned = [\"abcdefghij\"]",
+      "expected_output": "lllllllll"
+    },
+    {
+      "input": "paragraph = \"banned_one banned_two target_word banned_three\", banned = [\"banned_one\", \"banned_two\", \"banned_three\"]",
+      "expected_output": "target_word"
+    },
+    {
+      "input": "paragraph = \"alpha beta gamma delta alpha beta gamma alpha beta alpha\", banned = [\"alpha\", \"gamma\"]",
+      "expected_output": "beta"
+    },
+    {
+      "input": "paragraph = \"a b c a b a\", banned = [\"a\"]",
+      "expected_output": "b"
+    },
+    {
+      "input": "paragraph = \"word1,word2.word3!word4'word5;word6?word7 word1\", banned = []",
+      "expected_output": "word1"
+    },
+    {
+      "input": "paragraph = \"HELLO WORLD HELLO\", banned = []",
+      "expected_output": "hello"
+    },
+    {
+      "input": "paragraph = \"hello world hello\", banned = [\"world\"]",
+      "expected_output": "hello"
+    },
+    {
+      "input": "paragraph = \"applepie, apple, applepie\", banned = [\"apple\"]",
+      "expected_output": "applepie"
+    },
+    {
+      "input": "paragraph = \"foo foo foo bar bar baz\", banned = [\"foo\"]",
+      "expected_output": "bar"
+    },
+    {
+      "input": "paragraph = \"word1,word2.word1\", banned = []",
+      "expected_output": "word1"
+    },
+    {
+      "input": "paragraph = \"bannedwordone bannedwordtwo aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa bannedwordthree\", banned = [\"bannedwordone\", \"bannedwordtwo\", \"bannedwordthree\"]",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "input": "paragraph = \"   word   \", banned = []",
+      "expected_output": "word"
+    },
+    {
+      "input": "paragraph = \"o'malley, o'brien\", banned = []",
+      "expected_output": "o"
+    },
+    {
+      "input": "paragraph = \"apple apple banana cherry\", banned = []",
+      "expected_output": "apple"
+    },
+    {
+      "input": "paragraph = \"a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x y z target target target target target a a a\", banned = [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\"]",
+      "expected_output": "target"
+    },
+    {
+      "input": "paragraph = \"a\", banned = []",
+      "expected_output": "a"
+    },
+    {
+      "input": "paragraph = \"AppLe ApPLE apple BanANA\", banned = [\"apple\"]",
+      "expected_output": "banana"
+    },
+    {
+      "input": "paragraph = \"a a a a a longestword longestword longestword longestword longestword longestword\", banned = []",
+      "expected_output": "longestword"
+    },
+    {
+      "input": "paragraph = \"longestword longestword longestword longestword longestword a a a a a a\", banned = []",
+      "expected_output": "a"
+    },
+    {
+      "input": "paragraph = \"wordone wordtwo wordthree wordfour targetword\", banned = [\"wordone\", \"wordtwo\", \"wordthree\", \"wordfour\"]",
+      "expected_output": "targetword"
+    },
+    {
+      "input": "paragraph = \"!!!.target_word.!!!\", banned = []",
+      "expected_output": "target_word"
+    },
+    {
+      "input": "paragraph = \"bannedword bannedword bannedword bannedword bannedword answerword answerword\", banned = [\"bannedword\"]",
+      "expected_output": "answerword"
+    },
+    {
+      "input": "paragraph = \"This is a test. Is this the most frequent word? A test!\", banned = [\"is\", \"a\"]",
+      "expected_output": "test"
+    },
+    {
+      "input": "paragraph = \"one,two;three!four?five.one\", banned = [\"two\",\"three\"]",
+      "expected_output": "one"
+    },
+    {
+      "input": "paragraph = \"word.word.word.banned\", banned = [\"banned\"]",
+      "expected_output": "word"
+    },
+    {
+      "input": "paragraph = \"word-word.word\", banned = []",
+      "expected_output": "word"
+    }
+  ]
+}

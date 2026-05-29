@@ -1,0 +1,192 @@
+{
+  "test_cases": [
+    {
+      "input": "s = \"annabelle\", k = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"leetcode\", k = 3",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"true\", k = 4",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"a\", k = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"a\", k = 2",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"aaaaa\", k = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aaaaa\", k = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aaaaa\", k = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aaaaa\", k = 4",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"aaaaa\", k = 5",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"aaaa\", k = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aaaa\", k = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aaaa\", k = 3",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"aaaa\", k = 4",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcde\", k = 1",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcde\", k = 5",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcde\", k = 6",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abacaba\", k = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abacaba\", k = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abacaba\", k = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abacaba\", k = 4",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abacaba\", k = 5",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"aabbccee\", k = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aabbccee\", k = 4",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aabbccee\", k = 5",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abc\", k = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abccba\", k = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abc\", k = 4",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abc\", k = 2",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz\", k = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz\", k = 26",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz\", k = 27",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz\", k = 52",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcdefghijk\", k = 1",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcdefghijk\", k = 11",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcdefghijk\", k = 12",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"a\".repeat(100000), k = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"a\".repeat(100000), k = 50000",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"a\".repeat(100000), k = 50001",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"a\".repeat(99999) + \"b\", k = 1",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"a\".repeat(99999) + \"b\", k = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"a\".repeat(99999) + \"b\", k = 50001",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"a\".repeat(99999) + \"b\", k = 50002",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"ab\", k = 1",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"aa\", k = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyz\", k = 26",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyz\", k = 27",
+      "expected_output": "false"
+    }
+  ]
+}

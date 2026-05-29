@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "20th Oct 2052",
+      "expected_output": "2052-10-20"
+    },
+    {
+      "input": "6th Jun 1933",
+      "expected_output": "1933-06-06"
+    },
+    {
+      "input": "26th May 1960",
+      "expected_output": "1960-05-26"
+    },
+    {
+      "input": "1st Jan 1900",
+      "expected_output": "1900-01-01"
+    },
+    {
+      "input": "31st Dec 1900",
+      "expected_output": "1900-12-31"
+    },
+    {
+      "input": "1st Jan 2100",
+      "expected_output": "2100-01-01"
+    },
+    {
+      "input": "31st Dec 2100",
+      "expected_output": "2100-12-31"
+    },
+    {
+      "input": "15th Jul 1900",
+      "expected_output": "1900-07-15"
+    },
+    {
+      "input": "15th Jul 2100",
+      "expected_output": "2100-07-15"
+    },
+    {
+      "input": "1st Feb 2020",
+      "expected_output": "2020-02-01"
+    },
+    {
+      "input": "2nd Mar 2020",
+      "expected_output": "2020-03-02"
+    },
+    {
+      "input": "3rd Apr 2020",
+      "expected_output": "2020-04-03"
+    },
+    {
+      "input": "4th May 2020",
+      "expected_output": "2020-05-04"
+    },
+    {
+      "input": "5th Jun 2020",
+      "expected_output": "2020-06-05"
+    },
+    {
+      "input": "9th Jul 2020",
+      "expected_output": "2020-07-09"
+    },
+    {
+      "input": "10th Aug 2020",
+      "expected_output": "2020-08-10"
+    },
+    {
+      "input": "11th Sep 2020",
+      "expected_output": "2020-09-11"
+    },
+    {
+      "input": "12th Oct 2020",
+      "expected_output": "2020-10-12"
+    },
+    {
+      "input": "13th Nov 2020",
+      "expected_output": "2020-11-13"
+    },
+    {
+      "input": "20th Jan 2020",
+      "expected_output": "2020-01-20"
+    },
+    {
+      "input": "21st Feb 2020",
+      "expected_output": "2020-02-21"
+    },
+    {
+      "input": "22nd Mar 2020",
+      "expected_output": "2020-03-22"
+    },
+    {
+      "input": "23rd Apr 2020",
+      "expected_output": "2020-04-23"
+    },
+    {
+      "input": "24th May 2020",
+      "expected_output": "2020-05-24"
+    },
+    {
+      "input": "30th Jun 2020",
+      "expected_output": "2020-06-30"
+    },
+    {
+      "input": "31st Jul 2020",
+      "expected_output": "2020-07-31"
+    },
+    {
+      "input": "15th Jan 2023",
+      "expected_output": "2023-01-15"
+    },
+    {
+      "input": "15th Feb 2023",
+      "expected_output": "2023-02-15"
+    },
+    {
+      "input": "15th Mar 2023",
+      "expected_output": "2023-03-15"
+    },
+    {
+      "input": "15th Apr 2023",
+      "expected_output": "2023-04-15"
+    },
+    {
+      "input": "15th May 2023",
+      "expected_output": "2023-05-15"
+    },
+    {
+      "input": "15th Jun 2023",
+      "expected_output": "2023-06-15"
+    },
+    {
+      "input": "15th Jul 2023",
+      "expected_output": "2023-07-15"
+    },
+    {
+      "input": "15th Aug 2023",
+      "expected_output": "2023-08-15"
+    },
+    {
+      "input": "15th Sep 2023",
+      "expected_output": "2023-09-15"
+    },
+    {
+      "input": "15th Oct 2023",
+      "expected_output": "2023-10-15"
+    },
+    {
+      "input": "15th Nov 2023",
+      "expected_output": "2023-11-15"
+    },
+    {
+      "input": "15th Dec 2023",
+      "expected_output": "2023-12-15"
+    },
+    {
+      "input": "29th Feb 2000",
+      "expected_output": "2000-02-29"
+    },
+    {
+      "input": "29th Feb 2004",
+      "expected_output": "2004-02-29"
+    },
+    {
+      "input": "28th Feb 1900",
+      "expected_output": "1900-02-28"
+    },
+    {
+      "input": "28th Feb 2001",
+      "expected_output": "2001-02-28"
+    },
+    {
+      "input": "7th Sep 1985",
+      "expected_output": "1985-09-07"
+    },
+    {
+      "input": "18th Aug 2045",
+      "expected_output": "2045-08-18"
+    },
+    {
+      "input": "25th Dec 2025",
+      "expected_output": "2025-12-25"
+    },
+    {
+      "input": "1st Jan 2001",
+      "expected_output": "2001-01-01"
+    },
+    {
+      "input": "31st Mar 1999",
+      "expected_output": "1999-03-31"
+    },
+    {
+      "input": "1st Apr 1950",
+      "expected_output": "1950-04-01"
+    },
+    {
+      "input": "10th Nov 2077",
+      "expected_output": "2077-11-10"
+    },
+    {
+      "input": "2nd Feb 2022",
+      "expected_output": "2022-02-02"
+    }
+  ]
+}

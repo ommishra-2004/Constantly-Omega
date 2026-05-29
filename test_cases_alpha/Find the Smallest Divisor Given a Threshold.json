@@ -1,0 +1,184 @@
+{
+  "test_cases": [
+    {
+      "input": "nums = [1], threshold = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [1000000], threshold = 1",
+      "expected_output": "1000000"
+    },
+    {
+      "input": "nums = [1000000], threshold = 2",
+      "expected_output": "500000"
+    },
+    {
+      "input": "nums = [1000000], threshold = 1000000",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [7], threshold = 7",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [10], threshold = 3",
+      "expected_output": "4"
+    },
+    {
+      "input": "nums = [1,2,5,9], threshold = 6",
+      "expected_output": "5"
+    },
+    {
+      "input": "nums = [44,22,33,11,1], threshold = 5",
+      "expected_output": "44"
+    },
+    {
+      "input": "nums = [3,6,7,11], threshold = 10",
+      "expected_output": "3"
+    },
+    {
+      "input": "nums = [6,7], threshold = 3",
+      "expected_output": "6"
+    },
+    {
+      "input": "nums = [10,10,10], threshold = 3",
+      "expected_output": "10"
+    },
+    {
+      "input": "nums = [10,10,10], threshold = 4",
+      "expected_output": "10"
+    },
+    {
+      "input": "nums = [10,20,30], threshold = 60",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [100,100,100], threshold = 6",
+      "expected_output": "50"
+    },
+    {
+      "input": "nums = [7,9,11], threshold = 6",
+      "expected_output": "6"
+    },
+    {
+      "input": "nums = [1, 100, 10000, 1000000], threshold = 4",
+      "expected_output": "1000000"
+    },
+    {
+      "input": "nums = [1, 100, 10000, 1000000], threshold = 8",
+      "expected_output": "250000"
+    },
+    {
+      "input": "nums = [1, 2, 3, 4, 5, 100, 200, 300, 400, 500], threshold = 20",
+      "expected_output": "100"
+    },
+    {
+      "input": "nums = [1,1,1,1,1], threshold = 5",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [1,1,1,1,1], threshold = 10",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [1000000,1000000,1000000], threshold = 3",
+      "expected_output": "1000000"
+    },
+    {
+      "input": "nums = [1000000,1000000,1000000], threshold = 6",
+      "expected_output": "500000"
+    },
+    {
+      "input": "nums = [10,20,30,40,50], threshold = 10",
+      "expected_output": "20"
+    },
+    {
+      "input": "nums = [1,1,100], threshold = 3",
+      "expected_output": "100"
+    },
+    {
+      "input": "nums = [1,1,100], threshold = 4",
+      "expected_output": "100"
+    },
+    {
+      "input": "nums = [100,100,1], threshold = 3",
+      "expected_output": "100"
+    },
+    {
+      "input": "nums = [2,3,4,5,6], threshold = 7",
+      "expected_output": "4"
+    },
+    {
+      "input": "nums = [999999,1000000], threshold = 2",
+      "expected_output": "1000000"
+    },
+    {
+      "input": "nums = [1000000,1], threshold = 2",
+      "expected_output": "1000000"
+    },
+    {
+      "input": "nums = [2,2,2], threshold = 3",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums = [1,10,100,1000], threshold = 10",
+      "expected_output": "166"
+    },
+    {
+      "input": "nums = [1000,1000,1000,1000], threshold = 10",
+      "expected_output": "500"
+    },
+    {
+      "input": "nums = [10,1,10], threshold = 5",
+      "expected_output": "5"
+    },
+    {
+      "input": "nums = [1,2,3,1000000], threshold = 4",
+      "expected_output": "1000000"
+    },
+    {
+      "input": "nums = [1,1,1,1,1,1,1,1,1,1], threshold = 10",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [100,100,100,100,100], threshold = 5",
+      "expected_output": "100"
+    },
+    {
+      "input": "nums = [100,100,100,100,100], threshold = 10",
+      "expected_output": "50"
+    },
+    {
+      "input": "nums = [100,100,100,100,100], threshold = 9",
+      "expected_output": "100"
+    },
+    {
+      "input": "nums = [1000000, 1000000, ..., 1000000], threshold = 50000",
+      "expected_output": "1000000"
+    },
+    {
+      "input": "nums = [1, 1, ..., 1], threshold = 50000",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [1, 1, ..., 1], threshold = 1000000",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [1000000, 1000000, ..., 1000000], threshold = 1000000",
+      "expected_output": "50000"
+    },
+    {
+      "input": "nums = [1, 2, 3, 4, 5], threshold = 15",
+      "expected_output": "1"
+    },
+    {
+      "input": "nums = [1, 2, 3, 4, 5], threshold = 14",
+      "expected_output": "2"
+    },
+    {
+      "input": "nums = [100,1000,10000], threshold = 10",
+      "expected_output": "1250"
+    }
+  ]
+}

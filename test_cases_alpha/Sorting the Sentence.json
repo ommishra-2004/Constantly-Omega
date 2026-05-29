@@ -1,0 +1,124 @@
+{
+  "test_cases": [
+    {
+      "input": "A1",
+      "expected_output": "A"
+    },
+    {
+      "input": "Hello1",
+      "expected_output": "Hello"
+    },
+    {
+      "input": "LongestWordPossibleInOneWordSentence1",
+      "expected_output": "LongestWordPossibleInOneWordSentence"
+    },
+    {
+      "input": "ThisIsAVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryLongWord1",
+      "expected_output": "ThisIsAVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryVeryLongWord"
+    },
+    {
+      "input": "B2 A1",
+      "expected_output": "A B"
+    },
+    {
+      "input": "A1 B2",
+      "expected_output": "A B"
+    },
+    {
+      "input": "WordA1 WordB2",
+      "expected_output": "WordA WordB"
+    },
+    {
+      "input": "LongWordTwo2 Short1",
+      "expected_output": "Short LongWordTwo"
+    },
+    {
+      "input": "C3 B2 A1",
+      "expected_output": "A B C"
+    },
+    {
+      "input": "A1 C3 B2",
+      "expected_output": "A B C"
+    },
+    {
+      "input": "Middle2 First1 Last3",
+      "expected_output": "First Middle Last"
+    },
+    {
+      "input": "is2 sentence4 This1 a3",
+      "expected_output": "This is a sentence"
+    },
+    {
+      "input": "fourth4 third3 second2 first1",
+      "expected_output": "first second third fourth"
+    },
+    {
+      "input": "One1 Two2 Three3 Four4",
+      "expected_output": "One Two Three Four"
+    },
+    {
+      "input": "E5 D4 C3 B2 A1",
+      "expected_output": "A B C D E"
+    },
+    {
+      "input": "Hello2 World1 Sentence5 Is3 This4",
+      "expected_output": "World Hello Is This Sentence"
+    },
+    {
+      "input": "F6 E5 D4 C3 B2 A1",
+      "expected_output": "A B C D E F"
+    },
+    {
+      "input": "Word1 Word2 Word3 Word4 Word5 Word6",
+      "expected_output": "Word Word Word Word Word Word"
+    },
+    {
+      "input": "Seven7 Six6 Five5 Four4 Three3 Two2 One1",
+      "expected_output": "One Two Three Four Five Six Seven"
+    },
+    {
+      "input": "apple2 orange1 grape4 banana3 kiwi6 strawberry5 blueberry7",
+      "expected_output": "orange apple banana grape strawberry kiwi blueberry"
+    },
+    {
+      "input": "Eight8 Seven7 Six6 Five5 Four4 Three3 Two2 One1",
+      "expected_output": "One Two Three Four Five Six Seven Eight"
+    },
+    {
+      "input": "first1 second2 third3 fourth4 fifth5 sixth6 seventh7 eighth8",
+      "expected_output": "first second third fourth fifth sixth seventh eighth"
+    },
+    {
+      "input": "Nine9 Eight8 Seven7 Six6 Five5 Four4 Three3 Two2 One1",
+      "expected_output": "One Two Three Four Five Six Seven Eight Nine"
+    },
+    {
+      "input": "One1 Two2 Three3 Four4 Five5 Six6 Seven7 Eight8 Nine9",
+      "expected_output": "One Two Three Four Five Six Seven Eight Nine"
+    },
+    {
+      "input": "two2 one1 four4 three3 six6 five5 eight8 seven7 nine9",
+      "expected_output": "one two three four five six seven eight nine"
+    },
+    {
+      "input": "ThisIsALongWordA1 ThisIsALongWordB2 ThisIsALongWordC3 ThisIsALongWordD4 ThisIsALongWordE5 ThisIsALongWordF6 ThisIsALongWordG7 ThisIsALongWordH8 ThisIsALongWordI9",
+      "expected_output": "ThisIsALongWordA ThisIsALongWordB ThisIsALongWordC ThisIsALongWordD ThisIsALongWordE ThisIsALongWordF ThisIsALongWordG ThisIsALongWordH ThisIsALongWordI"
+    },
+    {
+      "input": "ThisIsALongWordB2 ThisIsALongWordA1 ThisIsALongWordD4 ThisIsALongWordC3 ThisIsALongWordF6 ThisIsALongWordE5 ThisIsALongWordH8 ThisIsALongWordG7 ThisIsALongWordI9",
+      "expected_output": "ThisIsALongWordA ThisIsALongWordB ThisIsALongWordC ThisIsALongWordD ThisIsALongWordE ThisIsALongWordF ThisIsALongWordG ThisIsALongWordH ThisIsALongWordI"
+    },
+    {
+      "input": "aBc1 DeF2 GhI3",
+      "expected_output": "aBc DeF GhI"
+    },
+    {
+      "input": "MiXeD2 cAsE1 WoRdS3",
+      "expected_output": "cAsE MiXeD WoRdS"
+    },
+    {
+      "input": "Myself2 Me1 I4 and3",
+      "expected_output": "Me Myself and I"
+    }
+  ]
+}

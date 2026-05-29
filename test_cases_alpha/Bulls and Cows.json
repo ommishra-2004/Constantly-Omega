@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "{\"secret\": \"1234\", \"guess\": \"1234\"}",
+      "expected_output": "4A0B"
+    },
+    {
+      "input": "{\"secret\": \"1234\", \"guess\": \"4321\"}",
+      "expected_output": "0A4B"
+    },
+    {
+      "input": "{\"secret\": \"1234\", \"guess\": \"5678\"}",
+      "expected_output": "0A0B"
+    },
+    {
+      "input": "{\"secret\": \"1807\", \"guess\": \"7810\"}",
+      "expected_output": "1A3B"
+    },
+    {
+      "input": "{\"secret\": \"1234\", \"guess\": \"1567\"}",
+      "expected_output": "1A0B"
+    },
+    {
+      "input": "{\"secret\": \"1234\", \"guess\": \"5167\"}",
+      "expected_output": "0A1B"
+    },
+    {
+      "input": "{\"secret\": \"0123\", \"guess\": \"0123\"}",
+      "expected_output": "4A0B"
+    },
+    {
+      "input": "{\"secret\": \"9876\", \"guess\": \"6789\"}",
+      "expected_output": "0A4B"
+    },
+    {
+      "input": "{\"secret\": \"1123\", \"guess\": \"0111\"}",
+      "expected_output": "1A1B"
+    },
+    {
+      "input": "{\"secret\": \"1122\", \"guess\": \"1221\"}",
+      "expected_output": "2A2B"
+    },
+    {
+      "input": "{\"secret\": \"1111\", \"guess\": \"1111\"}",
+      "expected_output": "4A0B"
+    },
+    {
+      "input": "{\"secret\": \"1111\", \"guess\": \"2222\"}",
+      "expected_output": "0A0B"
+    },
+    {
+      "input": "{\"secret\": \"1111\", \"guess\": \"1122\"}",
+      "expected_output": "2A0B"
+    },
+    {
+      "input": "{\"secret\": \"1122\", \"guess\": \"3311\"}",
+      "expected_output": "0A2B"
+    },
+    {
+      "input": "{\"secret\": \"0000\", \"guess\": \"0000\"}",
+      "expected_output": "4A0B"
+    },
+    {
+      "input": "{\"secret\": \"0000\", \"guess\": \"1000\"}",
+      "expected_output": "3A0B"
+    },
+    {
+      "input": "{\"secret\": \"0000\", \"guess\": \"0100\"}",
+      "expected_output": "3A0B"
+    },
+    {
+      "input": "{\"secret\": \"0000\", \"guess\": \"0010\"}",
+      "expected_output": "3A0B"
+    },
+    {
+      "input": "{\"secret\": \"0000\", \"guess\": \"0001\"}",
+      "expected_output": "3A0B"
+    },
+    {
+      "input": "{\"secret\": \"1213\", \"guess\": \"1241\"}",
+      "expected_output": "2A1B"
+    },
+    {
+      "input": "{\"secret\": \"112233\", \"guess\": \"113322\"}",
+      "expected_output": "2A4B"
+    },
+    {
+      "input": "{\"secret\": \"1\", \"guess\": \"1\"}",
+      "expected_output": "1A0B"
+    },
+    {
+      "input": "{\"secret\": \"1\", \"guess\": \"2\"}",
+      "expected_output": "0A0B"
+    },
+    {
+      "input": "{\"secret\": \"1\", \"guess\": \"0\"}",
+      "expected_output": "0A0B"
+    },
+    {
+      "input": "{\"secret\": \"0\", \"guess\": \"0\"}",
+      "expected_output": "1A0B"
+    },
+    {
+      "input": "{\"secret\": \"12\", \"guess\": \"21\"}",
+      "expected_output": "0A2B"
+    },
+    {
+      "input": "{\"secret\": \"12\", \"guess\": \"13\"}",
+      "expected_output": "1A0B"
+    },
+    {
+      "input": "{\"secret\": \"99\", \"guess\": \"99\"}",
+      "expected_output": "2A0B"
+    },
+    {
+      "input": "{\"secret\": \"90\", \"guess\": \"09\"}",
+      "expected_output": "0A2B"
+    },
+    {
+      "input": "{\"secret\": \"9999\", \"guess\": \"9990\"}",
+      "expected_output": "3A0B"
+    },
+    {
+      "input": "{\"secret\": \"1122\", \"guess\": \"1133\"}",
+      "expected_output": "2A0B"
+    },
+    {
+      "input": "{\"secret\": \"111\", \"guess\": \"110\"}",
+      "expected_output": "2A0B"
+    },
+    {
+      "input": "{\"secret\": \"110\", \"guess\": \"111\"}",
+      "expected_output": "2A0B"
+    },
+    {
+      "input": "{\"secret\": \"12345\", \"guess\": \"12345\"}",
+      "expected_output": "5A0B"
+    },
+    {
+      "input": "{\"secret\": \"12345\", \"guess\": \"54321\"}",
+      "expected_output": "1A4B"
+    },
+    {
+      "input": "{\"secret\": \"1212\", \"guess\": \"1212\"}",
+      "expected_output": "4A0B"
+    },
+    {
+      "input": "{\"secret\": \"1212\", \"guess\": \"2121\"}",
+      "expected_output": "0A4B"
+    },
+    {
+      "input": "{\"secret\": \"1122\", \"guess\": \"1212\"}",
+      "expected_output": "2A2B"
+    },
+    {
+      "input": "{\"secret\": \"6666\", \"guess\": \"6660\"}",
+      "expected_output": "3A0B"
+    },
+    {
+      "input": "{\"secret\": \"6660\", \"guess\": \"6666\"}",
+      "expected_output": "3A0B"
+    },
+    {
+      "input": "{\"secret\": \"1000\", \"guess\": \"0111\"}",
+      "expected_output": "0A2B"
+    },
+    {
+      "input": "{\"secret\": \"0110\", \"guess\": \"1001\"}",
+      "expected_output": "0A4B"
+    },
+    {
+      "input": "{\"secret\": \"112\", \"guess\": \"113\"}",
+      "expected_output": "2A0B"
+    },
+    {
+      "input": "{\"secret\": \"113\", \"guess\": \"112\"}",
+      "expected_output": "2A0B"
+    },
+    {
+      "input": "{\"secret\": \"123\", \"guess\": \"143\"}",
+      "expected_output": "2A0B"
+    },
+    {
+      "input": "{\"secret\": \"123\", \"guess\": \"024\"}",
+      "expected_output": "1A0B"
+    },
+    {
+      "input": "{\"secret\": \"123\", \"guess\": \"321\"}",
+      "expected_output": "1A2B"
+    },
+    {
+      "input": "{\"secret\": \"1234567890\", \"guess\": \"0987654321\"}",
+      "expected_output": "0A10B"
+    },
+    {
+      "input": "{\"secret\": \"1234567890\", \"guess\": \"1234567890\"}",
+      "expected_output": "10A0B"
+    },
+    {
+      "input": "{\"secret\": \"1000000000\", \"guess\": \"0000000001\"}",
+      "expected_output": "0A10B"
+    }
+  ]
+}

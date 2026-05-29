@@ -1,0 +1,200 @@
+{
+  "test_cases": [
+    {
+      "input": "hour = 12, minutes = 0",
+      "expected_output": "0.0"
+    },
+    {
+      "input": "hour = 1, minutes = 0",
+      "expected_output": "30.0"
+    },
+    {
+      "input": "hour = 3, minutes = 0",
+      "expected_output": "90.0"
+    },
+    {
+      "input": "hour = 6, minutes = 0",
+      "expected_output": "180.0"
+    },
+    {
+      "input": "hour = 9, minutes = 0",
+      "expected_output": "90.0"
+    },
+    {
+      "input": "hour = 11, minutes = 0",
+      "expected_output": "30.0"
+    },
+    {
+      "input": "hour = 12, minutes = 30",
+      "expected_output": "165.0"
+    },
+    {
+      "input": "hour = 1, minutes = 30",
+      "expected_output": "135.0"
+    },
+    {
+      "input": "hour = 3, minutes = 30",
+      "expected_output": "75.0"
+    },
+    {
+      "input": "hour = 6, minutes = 30",
+      "expected_output": "15.0"
+    },
+    {
+      "input": "hour = 9, minutes = 30",
+      "expected_output": "105.0"
+    },
+    {
+      "input": "hour = 11, minutes = 30",
+      "expected_output": "165.0"
+    },
+    {
+      "input": "hour = 3, minutes = 15",
+      "expected_output": "7.5"
+    },
+    {
+      "input": "hour = 9, minutes = 45",
+      "expected_output": "22.5"
+    },
+    {
+      "input": "hour = 12, minutes = 15",
+      "expected_output": "82.5"
+    },
+    {
+      "input": "hour = 12, minutes = 45",
+      "expected_output": "112.5"
+    },
+    {
+      "input": "hour = 6, minutes = 15",
+      "expected_output": "97.5"
+    },
+    {
+      "input": "hour = 6, minutes = 45",
+      "expected_output": "67.5"
+    },
+    {
+      "input": "hour = 1, minutes = 15",
+      "expected_output": "52.5"
+    },
+    {
+      "input": "hour = 7, minutes = 45",
+      "expected_output": "37.5"
+    },
+    {
+      "input": "hour = 1, minutes = 5",
+      "expected_output": "2.5"
+    },
+    {
+      "input": "hour = 2, minutes = 10",
+      "expected_output": "5.0"
+    },
+    {
+      "input": "hour = 4, minutes = 20",
+      "expected_output": "10.0"
+    },
+    {
+      "input": "hour = 5, minutes = 25",
+      "expected_output": "12.5"
+    },
+    {
+      "input": "hour = 7, minutes = 35",
+      "expected_output": "17.5"
+    },
+    {
+      "input": "hour = 8, minutes = 40",
+      "expected_output": "20.0"
+    },
+    {
+      "input": "hour = 10, minutes = 50",
+      "expected_output": "25.0"
+    },
+    {
+      "input": "hour = 11, minutes = 55",
+      "expected_output": "17.5"
+    },
+    {
+      "input": "hour = 12, minutes = 1",
+      "expected_output": "5.5"
+    },
+    {
+      "input": "hour = 12, minutes = 59",
+      "expected_output": "35.5"
+    },
+    {
+      "input": "hour = 2, minutes = 47",
+      "expected_output": "161.5"
+    },
+    {
+      "input": "hour = 7, minutes = 8",
+      "expected_output": "166.0"
+    },
+    {
+      "input": "hour = 10, minutes = 23",
+      "expected_output": "173.5"
+    },
+    {
+      "input": "hour = 5, minutes = 59",
+      "expected_output": "174.5"
+    },
+    {
+      "input": "hour = 11, minutes = 1",
+      "expected_output": "35.5"
+    },
+    {
+      "input": "hour = 1, minutes = 1",
+      "expected_output": "24.5"
+    },
+    {
+      "input": "hour = 4, minutes = 37",
+      "expected_output": "83.5"
+    },
+    {
+      "input": "hour = 8, minutes = 2",
+      "expected_output": "131.0"
+    },
+    {
+      "input": "hour = 9, minutes = 11",
+      "expected_output": "150.5"
+    },
+    {
+      "input": "hour = 3, minutes = 59",
+      "expected_output": "125.5"
+    },
+    {
+      "input": "hour = 10, minutes = 0",
+      "expected_output": "60.0"
+    },
+    {
+      "input": "hour = 12, minutes = 58",
+      "expected_output": "41.0"
+    },
+    {
+      "input": "hour = 1, minutes = 6",
+      "expected_output": "3.0"
+    },
+    {
+      "input": "hour = 2, minutes = 12",
+      "expected_output": "6.0"
+    },
+    {
+      "input": "hour = 3, minutes = 18",
+      "expected_output": "9.0"
+    },
+    {
+      "input": "hour = 4, minutes = 24",
+      "expected_output": "12.0"
+    },
+    {
+      "input": "hour = 1, minutes = 29",
+      "expected_output": "129.5"
+    },
+    {
+      "input": "hour = 1, minutes = 31",
+      "expected_output": "140.5"
+    },
+    {
+      "input": "hour = 1, minutes = 59",
+      "expected_output": "65.5"
+    }
+  ]
+}

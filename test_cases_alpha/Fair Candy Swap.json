@@ -1,0 +1,104 @@
+{
+  "test_cases": [
+    {
+      "input": "{\"aliceSizes\": [1,1], \"bobSizes\": [2,2]}",
+      "expected_output": "[1,2]"
+    },
+    {
+      "input": "{\"aliceSizes\": [1,2], \"bobSizes\": [2,3]}",
+      "expected_output": "[1,2]"
+    },
+    {
+      "input": "{\"aliceSizes\": [2], \"bobSizes\": [1,3]}",
+      "expected_output": "[2,3]"
+    },
+    {
+      "input": "{\"aliceSizes\": [5,5], \"bobSizes\": [3,3]}",
+      "expected_output": "[5,3]"
+    },
+    {
+      "input": "{\"aliceSizes\": [3,3], \"bobSizes\": [5,5]}",
+      "expected_output": "[3,5]"
+    },
+    {
+      "input": "{\"aliceSizes\": [10,20,20], \"bobSizes\": [10,30,30]}",
+      "expected_output": "[20,30]"
+    },
+    {
+      "input": "{\"aliceSizes\": [10,30,30], \"bobSizes\": [10,20,20]}",
+      "expected_output": "[30,20]"
+    },
+    {
+      "input": "{\"aliceSizes\": [1,2,3], \"bobSizes\": [2,4,4]}",
+      "expected_output": "[2,4]"
+    },
+    {
+      "input": "{\"aliceSizes\": [1,5,10,10,24], \"bobSizes\": [2,6,16,16,22]}",
+      "expected_output": "[10,16]"
+    },
+    {
+      "input": "{\"aliceSizes\": [1,1,1,1,1], \"bobSizes\": [1,1,1,2,2]}",
+      "expected_output": "[1,2]"
+    },
+    {
+      "input": "{\"aliceSizes\": [1,1,1,2,2], \"bobSizes\": [1,1,1,1,1]}",
+      "expected_output": "[2,1]"
+    },
+    {
+      "input": "{\"aliceSizes\": [100000,100], \"bobSizes\": [99900]}",
+      "expected_output": "[100000,99900]"
+    },
+    {
+      "input": "{\"aliceSizes\": [99900], \"bobSizes\": [100000,100]}",
+      "expected_output": "[99900,100000]"
+    },
+    {
+      "input": "{\"aliceSizes\": [100,200,300], \"bobSizes\": [1,2,3]}",
+      "expected_output": "[300,3]"
+    },
+    {
+      "input": "{\"aliceSizes\": [1,2,3], \"bobSizes\": [100,200,300]}",
+      "expected_output": "[3,300]"
+    },
+    {
+      "input": "{\"aliceSizes\": [1,2,3,4,5,6,7,8,9,10], \"bobSizes\": [100,145]}",
+      "expected_output": "[5,100]"
+    },
+    {
+      "input": "{\"aliceSizes\": [100,145], \"bobSizes\": [1,2,3,4,5,6,7,8,9,10]}",
+      "expected_output": "[100,5]"
+    },
+    {
+      "input": "{\"aliceSizes\": [1,3], \"bobSizes\": [2,4]}",
+      "expected_output": "[1,2]"
+    },
+    {
+      "input": "{\"aliceSizes\": [1,3,5], \"bobSizes\": [2,4,5]}",
+      "expected_output": "[1,2]"
+    },
+    {
+      "input": "{\"aliceSizes\": [1,10000], \"bobSizes\": [10000,19999]}",
+      "expected_output": "[1,10000]"
+    },
+    {
+      "input": "{\"aliceSizes\": [5,10], \"bobSizes\": [6,11]}",
+      "expected_output": "[5,6]"
+    },
+    {
+      "input": "{\"aliceSizes\": [1,5,10], \"bobSizes\": [2,7,9]}",
+      "expected_output": "[1,2]"
+    },
+    {
+      "input": "{\"aliceSizes\": [1,5,10], \"bobSizes\": [2,3,9]}",
+      "expected_output": "[10,9]"
+    },
+    {
+      "input": "{\"aliceSizes\": [1,5,10], \"bobSizes\": [2,10,22]}",
+      "expected_output": "[1,10]"
+    },
+    {
+      "input": "{\"aliceSizes\": [1,100,10000], \"bobSizes\": [50,5000,14851]}",
+      "expected_output": "[100,5000]"
+    }
+  ]
+}

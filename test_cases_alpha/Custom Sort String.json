@@ -1,0 +1,164 @@
+{
+  "test_cases": [
+    {
+      "input": "order = \"cba\", s = \"abcd\"",
+      "expected_output": "cbad"
+    },
+    {
+      "input": "order = \"bcafg\", s = \"abcd\"",
+      "expected_output": "bcad"
+    },
+    {
+      "input": "order = \"abc\", s = \"abc\"",
+      "expected_output": "abc"
+    },
+    {
+      "input": "order = \"abc\", s = \"bca\"",
+      "expected_output": "abc"
+    },
+    {
+      "input": "order = \"abc\", s = \"aabcc\"",
+      "expected_output": "aabcc"
+    },
+    {
+      "input": "order = \"bca\", s = \"ccbaab\"",
+      "expected_output": "bccaab"
+    },
+    {
+      "input": "order = \"abc\", s = \"abdzc\"",
+      "expected_output": "abcdz"
+    },
+    {
+      "input": "order = \"bac\", s = \"zyxw\"",
+      "expected_output": "wxyz"
+    },
+    {
+      "input": "order = \"xzy\", s = \"abcdef\"",
+      "expected_output": "abcdef"
+    },
+    {
+      "input": "order = \"a\", s = \"bacaca\"",
+      "expected_output": "aaabcc"
+    },
+    {
+      "input": "order = \"z\", s = \"abcdef\"",
+      "expected_output": "abcdef"
+    },
+    {
+      "input": "order = \"abcdefghijklmnopqrstuvwxyz\", s = \"zyxwabc\"",
+      "expected_output": "abcxyz"
+    },
+    {
+      "input": "order = \"zyxwabcdefghijklmnopqrstuv\", s = \"aabbcc\"",
+      "expected_output": "aabbcc"
+    },
+    {
+      "input": "order = \"zyxwabcdefghijklmnopqrstuv\", s = \"abzy\"",
+      "expected_output": "zyab"
+    },
+    {
+      "input": "order = \"abc\", s = \"b\"",
+      "expected_output": "b"
+    },
+    {
+      "input": "order = \"xyz\", s = \"b\"",
+      "expected_output": "b"
+    },
+    {
+      "input": "order = \"a\", s = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "input": "order = \"b\", s = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "input": "order = \"abc\", s = \"cab\" * 66 + \"ca\"",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "input": "order = \"dcba\", s = \"abcd\"",
+      "expected_output": "dcba"
+    },
+    {
+      "input": "order = \"dcba\", s = \"abbcccdd\"",
+      "expected_output": "dddcccbbaa"
+    },
+    {
+      "input": "order = \"axby\", s = \"applebanana\"",
+      "expected_output": "aaabellnnp"
+    },
+    {
+      "input": "order = \"bca\", s = \"aaaaa\"",
+      "expected_output": "aaaaa"
+    },
+    {
+      "input": "order = \"a\", s = \"a\"",
+      "expected_output": "a"
+    },
+    {
+      "input": "order = \"z\", s = \"a\"",
+      "expected_output": "a"
+    },
+    {
+      "input": "order = \"bca\", s = \"bbbbbaacccde\"",
+      "expected_output": "bbbbbcccaade"
+    },
+    {
+      "input": "order = \"x\", s = \"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"",
+      "expected_output": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "input": "order = \"qwer\", s = \"qwertyuiopasdfghjklzxcvbnm\"",
+      "expected_output": "qwerabcdfghijkImnopstuvxyz"
+    },
+    {
+      "input": "order = \"abcdefghijklmnopqrstuvwxy\", s = \"z\"",
+      "expected_output": "z"
+    },
+    {
+      "input": "order = \"za\", s = \"azzza\"",
+      "expected_output": "zaaaa"
+    },
+    {
+      "input": "order = \"bca\", s = \"acb\"",
+      "expected_output": "bca"
+    },
+    {
+      "input": "order = \"ac\", s = \"abcab\"",
+      "expected_output": "aaccb"
+    },
+    {
+      "input": "order = \"zxcvbnmasdfghjklqwertyuiop\", s = \"helloworld\"",
+      "expected_output": "dhlllweroo"
+    },
+    {
+      "input": "order = \"topcoder\", s = \"coder\"",
+      "expected_output": "ocder"
+    },
+    {
+      "input": "order = \"abc\", s = \"abcabcabc\"",
+      "expected_output": "aaabbbccc"
+    },
+    {
+      "input": "order = \"cba\", s = \"abcabcabc\"",
+      "expected_output": "cccbbbaaa"
+    },
+    {
+      "input": "order = \"xyz\", s = \"xyzxyzxyz\"",
+      "expected_output": "xxxyyyzzz"
+    },
+    {
+      "input": "order = \"zyx\", s = \"xyzxyzxyz\"",
+      "expected_output": "zzzyyyxxx"
+    },
+    {
+      "input": "order = \"abcdefghijklnopqrstuvwmyz\", s = \"mmmmmmmmmmnnnnnaaaabbbbbbbbbbxxxxxxxxxx\"",
+      "expected_output": "aaaabbbbbbbbbbnnnnnmmmmmmmmmmxxxxxxxxxx"
+    },
+    {
+      "input": "order = \"m\", s = \"abcdem\"",
+      "expected_output": "mabcde"
+    }
+  ]
+}

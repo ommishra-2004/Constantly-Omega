@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "firstWord = \"acb\", secondWord = \"cba\", targetWord = \"cdb\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"aaa\", secondWord = \"a\", targetWord = \"aab\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "firstWord = \"aaa\", secondWord = \"a\", targetWord = \"aaaa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"a\", secondWord = \"b\", targetWord = \"b\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"a\", secondWord = \"b\", targetWord = \"c\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "firstWord = \"c\", secondWord = \"d\", targetWord = \"g\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"c\", secondWord = \"d\", targetWord = \"f\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "firstWord = \"a\", secondWord = \"a\", targetWord = \"a\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"aa\", secondWord = \"a\", targetWord = \"aaa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"j\", secondWord = \"a\", targetWord = \"j\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"a\", secondWord = \"j\", targetWord = \"j\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"aj\", secondWord = \"a\", targetWord = \"aj\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"j\", secondWord = \"b\", targetWord = \"ba\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"j\", secondWord = \"c\", targetWord = \"bb\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"j\", secondWord = \"j\", targetWord = \"jb\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"ij\", secondWord = \"b\", targetWord = \"ic\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"ga\", secondWord = \"ha\", targetWord = \"cda\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "firstWord = \"ga\", secondWord = \"ha\", targetWord = \"bda\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"ba\", secondWord = \"ba\", targetWord = \"ca\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"ba\", secondWord = \"ca\", targetWord = \"da\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"j\", secondWord = \"j\", targetWord = \"ja\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "firstWord = \"ab\", secondWord = \"c\", targetWord = \"ad\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"c\", secondWord = \"ab\", targetWord = \"ad\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"ab\", secondWord = \"cd\", targetWord = \"ef\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "firstWord = \"ab\", secondWord = \"cd\", targetWord = \"ce\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"aab\", secondWord = \"c\", targetWord = \"ad\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"jjjjjjjj\", secondWord = \"a\", targetWord = \"jjjjjjjj\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"aaaaaaaa\", secondWord = \"aaaaaaaa\", targetWord = \"aaaaaaaa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"aaaaaaaa\", secondWord = \"b\", targetWord = \"b\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"jjjjjjjj\", secondWord = \"j\", targetWord = \"jjjjjjjj\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "firstWord = \"ejjjjjjj\", secondWord = \"ejjjjjjj\", targetWord = \"jjjjjjji\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"ejjjjjjj\", secondWord = \"ejjjjjjj\", targetWord = \"jjjjjjjj\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "firstWord = \"jjjjjjjj\", secondWord = \"jjjjjjjj\", targetWord = \"jjjjjjjj\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "firstWord = \"acegi\", secondWord = \"bdfhj\", targetWord = \"bgaeh\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"acegi\", secondWord = \"bdfhj\", targetWord = \"bgaei\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "firstWord = \"ab\", secondWord = \"cde\", targetWord = \"cdf\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"cde\", secondWord = \"ab\", targetWord = \"cdf\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"jj\", secondWord = \"jj\", targetWord = \"cja\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"jjj\", secondWord = \"jjj\", targetWord = \"cjjf\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"jjjjjjj\", secondWord = \"jjjjjjj\", targetWord = \"cjjjjjjj\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"b\", secondWord = \"j\", targetWord = \"ba\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"b\", secondWord = \"j\", targetWord = \"bb\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "firstWord = \"ja\", secondWord = \"j\", targetWord = \"jj\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"ebc\", secondWord = \"fgh\", targetWord = \"jhj\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"ebc\", secondWord = \"fgh\", targetWord = \"jhi\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "firstWord = \"hbbbbbbj\", secondWord = \"biiiiii\", targetWord = \"hcjjjjjj\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"aaaaaaab\", secondWord = \"aaaaaaab\", targetWord = \"aaaaaaac\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"aj\", secondWord = \"b\", targetWord = \"ba\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"aaj\", secondWord = \"b\", targetWord = \"ba\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "firstWord = \"b\", secondWord = \"baaaaaaa\", targetWord = \"baaaaaab\"",
+      "expected_output": "true"
+    }
+  ]
+}

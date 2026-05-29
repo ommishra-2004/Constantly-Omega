@@ -1,0 +1,76 @@
+{
+  "test_cases": [
+    {
+      "input": "{\"queries\": [\"a\"], \"words\": [\"bb\"]}",
+      "expected_output": "[1]"
+    },
+    {
+      "input": "{\"queries\": [\"a\"], \"words\": [\"b\"]}",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "{\"queries\": [\"aa\"], \"words\": [\"a\"]}",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "{\"queries\": [\"abc\", \"cba\"], \"words\": [\"aaaa\", \"bb\", \"c\"]}",
+      "expected_output": "[2, 2]"
+    },
+    {
+      "input": "{\"queries\": [\"a\"], \"words\": [\"bb\", \"ccc\", \"dddd\"]}",
+      "expected_output": "[3]"
+    },
+    {
+      "input": "{\"queries\": [\"ddd\"], \"words\": [\"a\", \"bb\"]}",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "{\"queries\": [\"zzz\"], \"words\": [\"z\", \"zz\"]}",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "{\"queries\": [\"azc\"], \"words\": [\"baaaaa\"]}",
+      "expected_output": "[1]"
+    },
+    {
+      "input": "{\"queries\": [\"aaaaaaaaaa\"], \"words\": [\"bbbbbbbbbb\"]}",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "{\"queries\": [\"acacacacac\"], \"words\": [\"bbbbbbbbba\", \"cdcdcdcdcd\", \"aaaaaaaaab\"]}",
+      "expected_output": "[1]"
+    },
+    {
+      "input": "{\"queries\": [\"a\", \"bb\"], \"words\": [\"ccc\", \"d\", \"e\"]}",
+      "expected_output": "[1, 1]"
+    },
+    {
+      "input": "{\"queries\": [\"ab\", \"a\", \"bca\"], \"words\": [\"cc\", \"ddd\", \"ee\", \"a\"]}",
+      "expected_output": "[3, 3, 3]"
+    },
+    {
+      "input": "{\"queries\": [\"aaaaa\"], \"words\": [\"a\", \"aa\", \"aaa\"]}",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "{\"queries\": [\"a\"], \"words\": [\"bbbbb\", \"cccccc\", \"ddddddd\"]}",
+      "expected_output": "[3]"
+    },
+    {
+      "input": "{\"queries\": [\"a\", \"aa\", \"aaa\"], \"words\": [\"zzzz\"]}",
+      "expected_output": "[1, 1, 1]"
+    },
+    {
+      "input": "{\"queries\": [\"a\", \"aa\", \"aaa\"], \"words\": [\"bb\", \"cc\", \"dd\"]}",
+      "expected_output": "[3, 0, 0]"
+    },
+    {
+      "input": "{\"queries\": [\"a\", \"b\", \"c\"], \"words\": [\"dd\", \"eee\", \"ffff\"]}",
+      "expected_output": "[3, 3, 3]"
+    },
+    {
+      "input": "{\"queries\": [\"a\", \"aa\", \"aaa\", \"aaaa\", \"aaaaa\"], \"words\": [\"bb\", \"ccc\", \"dddd\", \"eeeee\", \"ffffff\", \"ggggggg\", \"hhhhhhhh\", \"iiiiiiiii\", \"jjjjjjjjjj\"]}",
+      "expected_output": "[9, 8, 7, 6, 5]"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "hello",
+      "expected_output": "holle"
+    },
+    {
+      "input": "leetcode",
+      "expected_output": "leotcede"
+    },
+    {
+      "input": "aeiou",
+      "expected_output": "ouiea"
+    },
+    {
+      "input": "AEIOU",
+      "expected_output": "UOIEA"
+    },
+    {
+      "input": "aA",
+      "expected_output": "Aa"
+    },
+    {
+      "input": "abc",
+      "expected_output": "abc"
+    },
+    {
+      "input": "Abc",
+      "expected_output": "Abc"
+    },
+    {
+      "input": "zxcvbnm",
+      "expected_output": "zxcvbnm"
+    },
+    {
+      "input": "racecar",
+      "expected_output": "racecar"
+    },
+    {
+      "input": "IceCreAm",
+      "expected_output": "AceCreIm"
+    },
+    {
+      "input": "AaEeIiOoUu",
+      "expected_output": "UuOoIiEeAa"
+    },
+    {
+      "input": "Hello, world!",
+      "expected_output": "Hollo, werld!"
+    },
+    {
+      "input": "aBcDeFgHiJkL",
+      "expected_output": "iBcDeFgHaJkL"
+    },
+    {
+      "input": "A man, a plan, a canal: Panama",
+      "expected_output": "a man, a plan, a canal: PanamA"
+    },
+    {
+      "input": "Reverse Vowels of a String",
+      "expected_output": "Riverse Vowols ef e Streeng"
+    },
+    {
+      "input": "ae",
+      "expected_output": "ea"
+    },
+    {
+      "input": "Madam, I'm Adam",
+      "expected_output": "Madam, I'm Adam"
+    },
+    {
+      "input": "openai",
+      "expected_output": "iapeno"
+    },
+    {
+      "input": "Google",
+      "expected_output": "Gaogle"
+    },
+    {
+      "input": "programming",
+      "expected_output": "prigramming"
+    },
+    {
+      "input": "united states",
+      "expected_output": "enited stutas"
+    },
+    {
+      "input": "onomatopoeia",
+      "expected_output": "aoiapoteonom"
+    },
+    {
+      "input": "supercalifragilisticexpialidocious",
+      "expected_output": "suporcalafregilisticixpiulidoceaus"
+    },
+    {
+      "input": "a@e@i@o@u",
+      "expected_output": "u@o@i@e@a"
+    },
+    {
+      "input": "bAcEd",
+      "expected_output": "bEcAd"
+    },
+    {
+      "input": "yacht",
+      "expected_output": "yacht"
+    },
+    {
+      "input": "fly",
+      "expected_output": "fly"
+    },
+    {
+      "input": "aaaaa",
+      "expected_output": "aaaaa"
+    },
+    {
+      "input": "aeae",
+      "expected_output": "eaea"
+    },
+    {
+      "input": "xyz",
+      "expected_output": "xyz"
+    },
+    {
+      "input": "The quick brown fox jumps over the lazy dog and all the vowels are reversed now. A E I O U a e i o u!",
+      "expected_output": "Thi quick brown fex jumps avar tha lozy deg end all the vowels are reversed now. U O I E A a e i o u!"
+    },
+    {
+      "input": "example",
+      "expected_output": "axemple"
+    },
+    {
+      "input": "documentation",
+      "expected_output": "documontation"
+    },
+    {
+      "input": "y",
+      "expected_output": "y"
+    },
+    {
+      "input": "Y",
+      "expected_output": "Y"
+    },
+    {
+      "input": "Yu",
+      "expected_output": "Yu"
+    },
+    {
+      "input": "yU",
+      "expected_output": "yU"
+    },
+    {
+      "input": "Ouo",
+      "expected_output": "Ouo"
+    },
+    {
+      "input": "Oo",
+      "expected_output": "Oo"
+    },
+    {
+      "input": "OoUu",
+      "expected_output": "UuOo"
+    },
+    {
+      "input": "QWERTY",
+      "expected_output": "QWERTY"
+    },
+    {
+      "input": "12345",
+      "expected_output": "12345"
+    },
+    {
+      "input": "!@#$%",
+      "expected_output": "!@#$%"
+    },
+    {
+      "input": "vowel",
+      "expected_output": "vewol"
+    },
+    {
+      "input": "rhythmics",
+      "expected_output": "rhythmics"
+    },
+    {
+      "input": "onomatopoetic",
+      "expected_output": "inemotopoetoc"
+    },
+    {
+      "input": "zzzaaaZZZ",
+      "expected_output": "zzzaaaZZZ"
+    },
+    {
+      "input": "Uranus",
+      "expected_output": "uranUs"
+    },
+    {
+      "input": "eIO",
+      "expected_output": "OIE"
+    },
+    {
+      "input": "B.A.N.A.N.A",
+      "expected_output": "B.A.N.A.N.A"
+    }
+  ]
+}

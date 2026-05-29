@@ -1,0 +1,144 @@
+{
+  "test_cases": [
+    {
+      "input": "[\"eat\",\"tea\",\"tan\",\"ate\",\"nat\",\"bat\"]",
+      "expected_output": "[[\"ate\",\"eat\",\"tea\"],[\"bat\"],[\"nat\",\"tan\"]]"
+    },
+    {
+      "input": "[\"\"]",
+      "expected_output": "[[\"\"]]"
+    },
+    {
+      "input": "[\"a\"]",
+      "expected_output": "[[\"a\"]]"
+    },
+    {
+      "input": "[\"abc\",\"def\",\"ghi\"]",
+      "expected_output": "[[\"abc\"],[\"def\"],[\"ghi\"]]"
+    },
+    {
+      "input": "[\"a\",\"b\",\"c\",\"d\"]",
+      "expected_output": "[[\"a\"],[\"b\"],[\"c\"],[\"d\"]]"
+    },
+    {
+      "input": "[\"apple\",\"banana\",\"cherry\"]",
+      "expected_output": "[[\"apple\"],[\"banana\"],[\"cherry\"]]"
+    },
+    {
+      "input": "[\"listen\",\"silent\",\"inlets\"]",
+      "expected_output": "[[\"inlets\",\"listen\",\"silent\"]]"
+    },
+    {
+      "input": "[\"pots\",\"spot\",\"stop\"]",
+      "expected_output": "[[\"pots\",\"spot\",\"stop\"]]"
+    },
+    {
+      "input": "[\"tar\",\"rat\",\"art\"]",
+      "expected_output": "[[\"art\",\"rat\",\"tar\"]]"
+    },
+    {
+      "input": "[\"cat\",\"act\",\"dog\",\"god\",\"tac\"]",
+      "expected_output": "[[\"act\",\"cat\",\"tac\"],[\"dog\",\"god\"]]"
+    },
+    {
+      "input": "[\"a\",\"b\",\"aa\",\"bb\",\"ab\",\"ba\"]",
+      "expected_output": "[[\"a\"],[\"aa\"],[\"ab\",\"ba\"],[\"b\"],[\"bb\"]]"
+    },
+    {
+      "input": "[\"flow\",\"wolf\",\"fowl\",\"test\",\"sets\"]",
+      "expected_output": "[[\"flow\",\"fowl\",\"wolf\"],[\"sets\"],[\"test\"]]"
+    },
+    {
+      "input": "[\"a\",\"a\",\"b\",\"b\"]",
+      "expected_output": "[[\"a\",\"a\"],[\"b\",\"b\"]]"
+    },
+    {
+      "input": "[\"eat\",\"tea\",\"eat\"]",
+      "expected_output": "[[\"eat\",\"eat\",\"tea\"]]"
+    },
+    {
+      "input": "[\"\",\"\",\"a\",\"b\"]",
+      "expected_output": "[[\"\",\"\"],[\"a\"],[\"b\"]]"
+    },
+    {
+      "input": "[\"\",\"a\",\"b\",\"\"]",
+      "expected_output": "[[\"\",\"\"],[\"a\"],[\"b\"]]"
+    },
+    {
+      "input": "[\"\",\"\",\"\",\"\"]",
+      "expected_output": "[[\"\",\"\",\"\",\"\"]]"
+    },
+    {
+      "input": "[\"a\",\"b\",\"c\",\"a\"]",
+      "expected_output": "[[\"a\",\"a\"],[\"b\"],[\"c\"]]"
+    },
+    {
+      "input": "[\"abcdef\",\"fedcba\",\"ghijk\",\"kjihg\"]",
+      "expected_output": "[[\"abcdef\",\"fedcba\"],[\"ghijk\",\"kjihg\"]]"
+    },
+    {
+      "input": "[\"zzzaaccc\",\"cccaazzz\",\"xyzabc\",\"zyxcba\"]",
+      "expected_output": "[[\"cccaazzz\",\"zzzaaccc\"],[\"xyzabc\",\"zyxcba\"]]"
+    },
+    {
+      "input": "[\"pneumonoultramicroscopicsilicovolcanoconiosis\"]",
+      "expected_output": "[[\"pneumonoultramicroscopicsilicovolcanoconiosis\"]]"
+    },
+    {
+      "input": "[\"racecar\",\"carrace\",\"ratstar\"]",
+      "expected_output": "[[\"carrace\",\"racecar\"],[\"ratstar\"]]"
+    },
+    {
+      "input": "[\"a\",\"aa\",\"aaa\",\"a\",\"aa\"]",
+      "expected_output": "[[\"a\",\"a\"],[\"aa\",\"aa\"],[\"aaa\"]]"
+    },
+    {
+      "input": "[\"abc\",\"bca\",\"acb\",\"defg\",\"gfde\"]",
+      "expected_output": "[[\"abc\",\"acb\",\"bca\"],[\"defg\",\"gfde\"]]"
+    },
+    {
+      "input": "[\"ab\",\"ba\",\"abc\",\"bca\",\"a\",\"a\",\"b\",\"b\",\"c\"]",
+      "expected_output": "[[\"a\",\"a\"],[\"ab\",\"ba\"],[\"abc\",\"bca\"],[\"b\",\"b\"],[\"c\"]]"
+    },
+    {
+      "input": "[\"z\",\"y\",\"x\",\"w\",\"z\",\"y\",\"x\"]",
+      "expected_output": "[[\"w\"],[\"x\",\"x\"],[\"y\",\"y\"],[\"z\",\"z\"]]"
+    },
+    {
+      "input": "[\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"]",
+      "expected_output": "[[\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"]]"
+    },
+    {
+      "input": "[\"top\",\"opt\",\"pot\",\"hello\",\"ollhe\",\"world\",\"wordl\",\"test\",\"sett\",\"estt\"]",
+      "expected_output": "[[\"estt\"],[\"hello\",\"ollhe\"],[\"opt\",\"pot\",\"top\"],[\"sett\"],[\"test\"],[\"wordl\",\"world\"]]"
+    },
+    {
+      "input": "[\"zyxw\",\"wxyz\",\"abcde\",\"edcba\",\"hello\"]",
+      "expected_output": "[[\"abcde\",\"edcba\"],[\"hello\"],[\"wxyz\",\"zyxw\"]]"
+    },
+    {
+      "input": "[\"aabbc\",\"bacab\",\"acabb\"]",
+      "expected_output": "[[\"aabbc\",\"acabb\",\"bacab\"]]"
+    },
+    {
+      "input": "[\"ab\",\"ba\",\"ac\",\"ca\",\"bc\",\"cb\"]",
+      "expected_output": "[[\"ab\",\"ba\"],[\"ac\",\"ca\"],[\"bc\",\"cb\"]]"
+    },
+    {
+      "input": "[\"a\",\"a\",\"a\",\"b\",\"b\",\"b\",\"c\",\"c\",\"c\",\"d\",\"d\",\"d\"]",
+      "expected_output": "[[\"a\",\"a\",\"a\"],[\"b\",\"b\",\"b\"],[\"c\",\"c\",\"c\"],[\"d\",\"d\",\"d\"]]"
+    },
+    {
+      "input": "[\"ab\",\"ba\",\"ac\",\"ca\",\"ad\",\"da\"]",
+      "expected_output": "[[\"ab\",\"ba\"],[\"ac\",\"ca\"],[\"ad\",\"da\"]]"
+    },
+    {
+      "input": "[\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"h\",\"i\",\"j\",\"k\",\"l\",\"m\",\"n\",\"o\",\"p\",\"q\",\"r\",\"s\",\"t\",\"u\",\"v\",\"w\",\"x\",\"y\",\"z\"]",
+      "expected_output": "[[\"a\"],[\"b\"],[\"c\"],[\"d\"],[\"e\"],[\"f\"],[\"g\"],[\"h\"],[\"i\"],[\"j\"],[\"k\"],[\"l\"],[\"m\"],[\"n\"],[\"o\"],[\"p\"],[\"q\"],[\"r\"],[\"s\"],[\"t\"],[\"u\"],[\"v\"],[\"w\"],[\"x\"],[\"y\"],[\"z\"]]"
+    },
+    {
+      "input": "[\"ant\",\"tan\",\"nat\",\"banana\",\"apple\",\"aplep\",\"aaaplp\"]",
+      "expected_output": "[[\"aaaplp\"],[\"ant\",\"nat\",\"tan\"],[\"aplep\"],[\"apple\"],[\"banana\"]]"
+    }
+  ]
+}

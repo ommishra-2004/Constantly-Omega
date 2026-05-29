@@ -1,0 +1,200 @@
+{
+  "test_cases": [
+    {
+      "input": "[\"dig1 8 1 5 1\",\"let1 art can\",\"dig2 3 6\",\"let2 own kit dig\",\"let3 art zero\"]",
+      "expected_output": "[\"let1 art can\",\"let3 art zero\",\"let2 own kit dig\",\"dig1 8 1 5 1\",\"dig2 3 6\"]"
+    },
+    {
+      "input": "[\"a1 9 2 3 1\",\"g1 act car\",\"zo4 4 7\",\"ab1 off key dog\",\"a8 act zoo\"]",
+      "expected_output": "[\"g1 act car\",\"a8 act zoo\",\"ab1 off key dog\",\"a1 9 2 3 1\",\"zo4 4 7\"]"
+    },
+    {
+      "input": "[\"a1 b c\",\"a2 c d\",\"a3 a b\"]",
+      "expected_output": "[\"a3 a b\",\"a1 b c\",\"a2 c d\"]"
+    },
+    {
+      "input": "[\"d1 1 2\",\"d2 3 4\",\"d3 5 6\"]",
+      "expected_output": "[\"d1 1 2\",\"d2 3 4\",\"d3 5 6\"]"
+    },
+    {
+      "input": "[\"g1 act car\",\"f1 act car\",\"z1 xyz\",\"a1 1 2 3\"]",
+      "expected_output": "[\"f1 act car\",\"g1 act car\",\"z1 xyz\",\"a1 1 2 3\"]"
+    },
+    {
+      "input": "[\"let3 alpha beta\",\"let1 apple banana\",\"let2 apple banana\",\"dig1 1 2 3\",\"let0 alpha beta\"]",
+      "expected_output": "[\"let0 alpha beta\",\"let3 alpha beta\",\"let1 apple banana\",\"let2 apple banana\",\"dig1 1 2 3\"]"
+    },
+    {
+      "input": "[\"uniqueid onlyword\"]",
+      "expected_output": "[\"uniqueid onlyword\"]"
+    },
+    {
+      "input": "[\"uniqueid 12345\"]",
+      "expected_output": "[\"uniqueid 12345\"]"
+    },
+    {
+      "input": "[\"a1 b\",\"a2 c d e\",\"a3 b f\",\"d1 1 2\",\"d2 3\"]",
+      "expected_output": "[\"a1 b\",\"a3 b f\",\"a2 c d e\",\"d1 1 2\",\"d2 3\"]"
+    },
+    {
+      "input": "[\"b1 apple orange\",\"longidentifiertest1 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"anotherid 11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111\"]",
+      "expected_output": "[\"b1 apple orange\",\"longidentifiertest1 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"anotherid 11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111\"]"
+    },
+    {
+      "input": "[\"a1z b c\",\"z1a a b\",\"b2b 1 2 3\"]",
+      "expected_output": "[\"z1a a b\",\"a1z b c\",\"b2b 1 2 3\"]"
+    },
+    {
+      "input": "[\"a1 content\",\"1b content\",\"2c content\",\"d1 1 2\",\"d2 3 4\"]",
+      "expected_output": "[\"1b content\",\"2c content\",\"a1 content\",\"d1 1 2\",\"d2 3 4\"]"
+    },
+    {
+      "input": "[\"d1 1 2\",\"let1 a b\",\"a1 3 4\",\"let2 c d\"]",
+      "expected_output": "[\"let1 a b\",\"let2 c d\",\"d1 1 2\",\"a1 3 4\"]"
+    },
+    {
+      "input": "[\"dig1 1 1\",\"let1 foo bar\",\"dig2 2 2\",\"dig3 3 3\"]",
+      "expected_output": "[\"let1 foo bar\",\"dig1 1 1\",\"dig2 2 2\",\"dig3 3 3\"]"
+    },
+    {
+      "input": "[\"let1 foo bar\",\"let2 abc xyz\",\"dig1 1 1\",\"let3 baz qux\"]",
+      "expected_output": "[\"let2 abc xyz\",\"let3 baz qux\",\"let1 foo bar\",\"dig1 1 1\"]"
+    },
+    {
+      "input": "[\"a1 x y z\",\"b1 x y z\",\"c1 x y z\",\"d1 1 2 3\",\"e1 1 2 3\"]",
+      "expected_output": "[\"a1 x y z\",\"b1 x y z\",\"c1 x y z\",\"d1 1 2 3\",\"e1 1 2 3\"]"
+    },
+    {
+      "input": "[\"a x\",\"bb y\",\"ccc z\"]",
+      "expected_output": "[\"a x\",\"bb y\",\"ccc z\"]"
+    },
+    {
+      "input": "[\"a1 a\",\"b1 b\",\"c1 c\"]",
+      "expected_output": "[\"a1 a\",\"b1 b\",\"c1 c\"]"
+    },
+    {
+      "input": "[\"a1 1\",\"b1 2\",\"c1 3\"]",
+      "expected_output": "[\"a1 1\",\"b1 2\",\"c1 3\"]"
+    },
+    {
+      "input": "[\"a1 apple banana cherry\",\"a2 apple banana\",\"a3 apple\"]",
+      "expected_output": "[\"a3 apple\",\"a2 apple banana\",\"a1 apple banana cherry\"]"
+    },
+    {
+      "input": "[\"d1 1 2 3\",\"d2 1 2\",\"d3 1\"]",
+      "expected_output": "[\"d1 1 2 3\",\"d2 1 2\",\"d3 1\"]"
+    },
+    {
+      "input": "[\"a1 a b c\",\"b1 x y z\",\"a2 a b c\",\"c1 1 2 3\",\"d1 x y z\",\"a3 4 5 6\"]",
+      "expected_output": "[\"a1 a b c\",\"a2 a b c\",\"b1 x y z\",\"d1 x y z\",\"c1 1 2 3\",\"a3 4 5 6\"]"
+    },
+    {
+      "input": "[\"a1 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"]",
+      "expected_output": "[\"a1 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"]"
+    },
+    {
+      "input": "[\"a1 apple\",\"d1 1\"]",
+      "expected_output": "[\"a1 apple\",\"d1 1\"]"
+    },
+    {
+      "input": "[\"let1 foo bar\",\"let2 a b c\",\"dig1 1 2 3\"]",
+      "expected_output": "[\"let2 a b c\",\"let1 foo bar\",\"dig1 1 2 3\"]"
+    },
+    {
+      "input": "[\"z1 bar\",\"y1 baz\",\"x1 foo\",\"2a bar\",\"1b baz\",\"0c foo\"]",
+      "expected_output": "[\"2a bar\",\"z1 bar\",\"1b baz\",\"y1 baz\",\"0c foo\",\"x1 foo\"]"
+    },
+    {
+      "input": "[\"1 1\",\"2 2\",\"3 3\"]",
+      "expected_output": "[\"1 1\",\"2 2\",\"3 3\"]"
+    },
+    {
+      "input": "[\"a a\",\"b b\",\"c c\"]",
+      "expected_output": "[\"a a\",\"b b\",\"c c\"]"
+    },
+    {
+      "input": "[\"log1 abc\",\"log2 xyz\",\"log3 abc\",\"log4 1 2\",\"log5 pqr\",\"log6 3 4\",\"log7 abc\"]",
+      "expected_output": "[\"log1 abc\",\"log3 abc\",\"log7 abc\",\"log5 pqr\",\"log2 xyz\",\"log4 1 2\",\"log6 3 4\"]"
+    },
+    {
+      "input": "[\"1a1 b c\",\"2b2 d e\",\"3c3 1 2\"]",
+      "expected_output": "[\"1a1 b c\",\"2b2 d e\",\"3c3 1 2\"]"
+    },
+    {
+      "input": "[\"d1 12345\",\"d2 67890\",\"d3 1 2 3 4 5 6 7 8 9 0\"]",
+      "expected_output": "[\"d1 12345\",\"d2 67890\",\"d3 1 2 3 4 5 6 7 8 9 0\"]"
+    },
+    {
+      "input": "[\"a x\",\"b y\",\"c 1\",\"d 2\"]",
+      "expected_output": "[\"a x\",\"b y\",\"c 1\",\"d 2\"]"
+    },
+    {
+      "input": "[\"a b\",\"z c\",\"g d\",\"1 1\",\"2 2\"]",
+      "expected_output": "[\"a b\",\"g d\",\"z c\",\"1 1\",\"2 2\"]"
+    },
+    {
+      "input": "[\"a1 bbb ccc\",\"b1 aaa ccc\",\"d1 1 1\",\"c1 bbb ccc\",\"a2 ddd eee\",\"d2 2 2\",\"b2 aaa ccc\",\"c2 ddd eee\",\"e1 3 3\",\"a3 bbb ccc\"]",
+      "expected_output": "[\"b1 aaa ccc\",\"b2 aaa ccc\",\"a1 bbb ccc\",\"a3 bbb ccc\",\"c1 bbb ccc\",\"a2 ddd eee\",\"c2 ddd eee\",\"d1 1 1\",\"d2 2 2\",\"e1 3 3\"]"
+    },
+    {
+      "input": "[\"a1 apple banana\",\"b1 apple orange\",\"c1 apple cherry\"]",
+      "expected_output": "[\"a1 apple banana\",\"c1 apple cherry\",\"b1 apple orange\"]"
+    },
+    {
+      "input": "[\"1alpha b c\",\"beta1 x y\",\"2gamma d e\",\"3delta 1 2\",\"epsilon2 3 4\"]",
+      "expected_output": "[\"1alpha b c\",\"2gamma d e\",\"beta1 x y\",\"3delta 1 2\",\"epsilon2 3 4\"]"
+    },
+    {
+      "input": "[\"foo bar baz\",\"123 4 5 6\"]",
+      "expected_output": "[\"foo bar baz\",\"123 4 5 6\"]"
+    },
+    {
+      "input": "[\"123 4 5 6\",\"foo bar baz\"]",
+      "expected_output": "[\"foo bar baz\",\"123 4 5 6\"]"
+    },
+    {
+      "input": "[\"z1 content\",\"y1 content\",\"x1 content\",\"d1 1 2\"]",
+      "expected_output": "[\"x1 content\",\"y1 content\",\"z1 content\",\"d1 1 2\"]"
+    },
+    {
+      "input": "[\"a z\",\"b y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y\",\"c x\",\"1 2 3\"]",
+      "expected_output": "[\"c x\",\"a z\",\"b y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y y\",\"1 2 3\"]"
+    },
+    {
+      "input": "[\"1let a\",\"abc let\",\"2xyz b\",\"def xyz\"]",
+      "expected_output": "[\"1let a\",\"2xyz b\",\"abc let\",\"def xyz\"]"
+    },
+    {
+      "input": "[\"1dig 1\",\"abc dig 2\",\"2xyz 3\",\"def xyz 4\"]",
+      "expected_output": "[\"1dig 1\",\"abc dig 2\",\"2xyz 3\",\"def xyz 4\"]"
+    },
+    {
+      "input": "[\"z1 1 2\",\"a1 3 4\",\"b1 5 6\"]",
+      "expected_output": "[\"z1 1 2\",\"a1 3 4\",\"b1 5 6\"]"
+    },
+    {
+      "input": "[\"id1 cat dog bat\",\"id2 cat bat dog\",\"id3 bat cat dog\"]",
+      "expected_output": "[\"id3 bat cat dog\",\"id2 cat bat dog\",\"id1 cat dog bat\"]"
+    },
+    {
+      "input": "[\"id1 a a\", \"id2 a b\", \"id3 b a\"]",
+      "expected_output": "[\"id1 a a\", \"id2 a b\", \"id3 b a\"]"
+    },
+    {
+      "input": "[\"longlongid1 a\", \"longlongid2 b\", \"shortid 1\"]",
+      "expected_output": "[\"longlongid1 a\", \"longlongid2 b\", \"shortid 1\"]"
+    },
+    {
+      "input": "[\"a1 one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen\", \"d1 1 2 3 4 5 6 7 8 9 0\"]",
+      "expected_output": "[\"a1 one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen\", \"d1 1 2 3 4 5 6 7 8 9 0\"]"
+    },
+    {
+      "input": "[\"b abc\",\"a abc\"]",
+      "expected_output": "[\"a abc\",\"b abc\"]"
+    },
+    {
+      "input": "[\"z 1\",\"a 2\"]",
+      "expected_output": "[\"z 1\",\"a 2\"]"
+    }
+  ]
+}

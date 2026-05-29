@@ -1,0 +1,188 @@
+{
+  "test_cases": [
+    {
+      "input": "[\"alice,20,1001,mtv\"]",
+      "expected_output": "[\"alice,20,1001,mtv\"]"
+    },
+    {
+      "input": "[\"alice,20,1000,mtv\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"alice,20,999,mtv\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"alice,20,800,mtv\",\"alice,50,100,beijing\"]",
+      "expected_output": "[\"alice,20,800,mtv\",\"alice,50,100,beijing\"]"
+    },
+    {
+      "input": "[\"bob,100,500,london\",\"bob,160,200,paris\"]",
+      "expected_output": "[\"bob,100,500,london\",\"bob,160,200,paris\"]"
+    },
+    {
+      "input": "[\"charlie,100,500,london\",\"charlie,161,200,paris\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"david,100,500,london\",\"david,120,200,london\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"eve,100,500,london\",\"frank,120,200,paris\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"alice,20,800,mtv\",\"alice,50,1200,mtv\"]",
+      "expected_output": "[\"alice,50,1200,mtv\"]"
+    },
+    {
+      "input": "[\"alice,20,800,mtv\",\"bob,50,1200,mtv\"]",
+      "expected_output": "[\"bob,50,1200,mtv\"]"
+    },
+    {
+      "input": "[\"greg,10,100,rome\",\"greg,20,1500,tokyo\",\"hannah,30,500,berlin\",\"hannah,40,600,berlin\"]",
+      "expected_output": "[\"greg,10,100,rome\",\"greg,20,1500,tokyo\"]"
+    },
+    {
+      "input": "[\"ivan,10,1200,paris\",\"ivan,20,800,london\"]",
+      "expected_output": "[\"ivan,10,1200,paris\",\"ivan,20,800,london\"]"
+    },
+    {
+      "input": "[\"julie,0,100,nyc\",\"julie,59,200,boston\"]",
+      "expected_output": "[\"julie,0,100,nyc\",\"julie,59,200,boston\"]"
+    },
+    {
+      "input": "[\"kate,980,100,la\",\"kate,1000,200,sf\"]",
+      "expected_output": "[\"kate,980,100,la\",\"kate,1000,200,sf\"]"
+    },
+    {
+      "input": "[\"liam,10,100,london\",\"liam,80,200,paris\",\"maya,30,500,rome\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"noah,10,1200,london\",\"noah,30,800,paris\",\"olivia,50,1500,rome\"]",
+      "expected_output": "[\"noah,10,1200,london\",\"noah,30,800,paris\",\"olivia,50,1500,rome\"]"
+    },
+    {
+      "input": "[\"peter,10,100,cityA\",\"peter,30,200,cityB\",\"peter,50,300,cityC\"]",
+      "expected_output": "[\"peter,10,100,cityA\",\"peter,30,200,cityB\",\"peter,50,300,cityC\"]"
+    },
+    {
+      "input": "[\"quinn,10,100,cityA\",\"quinn,30,200,cityB\",\"quinn,90,300,cityA\"]",
+      "expected_output": "[\"quinn,10,100,cityA\",\"quinn,30,200,cityB\",\"quinn,90,300,cityA\"]"
+    },
+    {
+      "input": "[\"abcdefghij,10,100,klmnopqrst\",\"abcdefghij,20,200,uvwxyzabcd\"]",
+      "expected_output": "[\"abcdefghij,10,100,klmnopqrst\",\"abcdefghij,20,200,uvwxyzabcd\"]"
+    },
+    {
+      "input": "[\"a,10,100,b\",\"a,20,200,c\"]",
+      "expected_output": "[\"a,10,100,b\",\"a,20,200,c\"]"
+    },
+    {
+      "input": "[\"ray,10,100,x\",\"ray,10,100,x\",\"ray,20,500,y\"]",
+      "expected_output": "[\"ray,10,100,x\",\"ray,10,100,x\",\"ray,20,500,y\"]"
+    },
+    {
+      "input": "[\"sam,100,500,alpha\",\"sam,100,600,beta\"]",
+      "expected_output": "[\"sam,100,500,alpha\",\"sam,100,600,beta\"]"
+    },
+    {
+      "input": "[\"tina,10,2000,mtv\"]",
+      "expected_output": "[\"tina,10,2000,mtv\"]"
+    },
+    {
+      "input": "[\"uma,0,100,cityA\",\"uma,60,100,cityB\"]",
+      "expected_output": "[\"uma,0,100,cityA\",\"uma,60,100,cityB\"]"
+    },
+    {
+      "input": "[\"vic,0,100,cityA\",\"vic,61,100,cityB\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"wendy,10,1200,cityA\",\"wendy,80,500,cityA\",\"xena,100,1500,cityB\"]",
+      "expected_output": "[\"wendy,10,1200,cityA\",\"xena,100,1500,cityB\"]"
+    },
+    {
+      "input": "[\"yara,10,100,cityA\",\"yara,50,200,cityB\",\"zara,100,300,cityC\",\"zara,120,400,cityD\"]",
+      "expected_output": "[\"yara,10,100,cityA\",\"yara,50,200,cityB\",\"zara,100,300,cityC\",\"zara,120,400,cityD\"]"
+    },
+    {
+      "input": "[\"john,10,100,newyork\",\"john,70,200,newyork\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"john,10,100,newyork\",\"john,70,200,london\"]",
+      "expected_output": "[\"john,10,100,newyork\",\"john,70,200,london\"]"
+    },
+    {
+      "input": "[\"a,10,100,city1\",\"b,20,200,city2\",\"c,30,300,city3\",\"d,40,400,city4\",\"e,50,500,city5\",\"a,60,1100,city1\"]",
+      "expected_output": "[\"a,60,1100,city1\"]"
+    },
+    {
+      "input": "[\"karen,10,100,A\",\"karen,30,200,B\",\"karen,50,300,C\"]",
+      "expected_output": "[\"karen,10,100,A\",\"karen,30,200,B\",\"karen,50,300,C\"]"
+    },
+    {
+      "input": "[\"lisa,10,100,cityX\",\"lisa,20,1100,cityY\",\"mark,30,200,cityA\",\"mark,40,300,cityB\"]",
+      "expected_output": "[\"lisa,10,100,cityX\",\"lisa,20,1100,cityY\",\"mark,30,200,cityA\",\"mark,40,300,cityB\"]"
+    },
+    {
+      "input": "[\"nancy,10,100,city1\",\"nancy,71,200,city2\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "[\"oscar,10,100,city1\",\"oscar,69,200,city2\"]",
+      "expected_output": "[\"oscar,10,100,city1\",\"oscar,69,200,city2\"]"
+    },
+    {
+      "input": "[\"paul,10,100,cityA\",\"paul,20,1200,cityB\",\"quinn,30,500,cityC\"]",
+      "expected_output": "[\"paul,10,100,cityA\",\"paul,20,1200,cityB\"]"
+    },
+    {
+      "input": "[\"rachel,10,500,london\",\"rachel,500,1200,paris\",\"rachel,990,300,london\"]",
+      "expected_output": "[\"rachel,500,1200,paris\"]"
+    },
+    {
+      "input": "[\"sarah,0,1500,cityA\",\"sarah,1000,500,cityB\"]",
+      "expected_output": "[\"sarah,0,1500,cityA\"]"
+    },
+    {
+      "input": "[\"tim,10,1100,cityA\",\"ugo,20,200,cityB\",\"vera,30,1200,cityC\"]",
+      "expected_output": "[\"tim,10,1100,cityA\",\"vera,30,1200,cityC\"]"
+    },
+    {
+      "input": "[\"walter,10,100,a\",\"walter,20,100,b\",\"walter,30,100,a\",\"walter,40,1100,c\",\"walter,50,100,b\",\"walter,100,100,a\"]",
+      "expected_output": "[\"walter,10,100,a\",\"walter,20,100,b\",\"walter,30,100,a\",\"walter,40,1100,c\",\"walter,50,100,b\",\"walter,100,100,a\"]"
+    },
+    {
+      "input": "[\"zzyzx,100,500,cityX\",\"zzyzx,100,600,cityY\"]",
+      "expected_output": "[\"zzyzx,100,500,cityX\",\"zzyzx,100,600,cityY\"]"
+    },
+    {
+      "input": "[\"alpha,100,500,cityA\",\"alpha,160,600,cityB\"]",
+      "expected_output": "[\"alpha,100,500,cityA\",\"alpha,160,600,cityB\"]"
+    },
+    {
+      "input": "[\"name1,10,100,c1\",\"name1,20,100,c2\",\"name1,30,100,c3\",\"name1,40,100,c4\",\"name1,50,100,c5\",\"name1,60,100,c6\"]",
+      "expected_output": "[\"name1,10,100,c1\",\"name1,20,100,c2\",\"name1,30,100,c3\",\"name1,40,100,c4\",\"name1,50,100,c5\",\"name1,60,100,c6\"]"
+    },
+    {
+      "input": "[\"a,10,100,c1\",\"a,20,100,c2\",\"a,30,100,c1\",\"a,40,100,c2\"]",
+      "expected_output": "[\"a,10,100,c1\",\"a,20,100,c2\",\"a,30,100,c1\",\"a,40,100,c2\"]"
+    },
+    {
+      "input": "[\"testname,0,100,cityA\",\"testname,60,100,cityB\",\"testname,61,1500,cityC\",\"testname,1000,500,cityA\"]",
+      "expected_output": "[\"testname,0,100,cityA\",\"testname,60,100,cityB\",\"testname,61,1500,cityC\"]"
+    },
+    {
+      "input": "[\"x,10,100,a\",\"x,10,100,b\",\"x,10,100,c\"]",
+      "expected_output": "[\"x,10,100,a\",\"x,10,100,b\",\"x,10,100,c\"]"
+    },
+    {
+      "input": "[\"y,10,100,z\",\"y,10,100,z\",\"y,10,100,z\"]",
+      "expected_output": "[]"
+    }
+  ]
+}

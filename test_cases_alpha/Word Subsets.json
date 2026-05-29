@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "words1 = [\"amazon\",\"apple\",\"facebook\",\"google\",\"leetcode\"], words2 = [\"e\",\"o\"]",
+      "expected_output": "[\"facebook\",\"google\",\"leetcode\"]"
+    },
+    {
+      "input": "words1 = [\"amazon\",\"apple\",\"facebook\",\"google\",\"leetcode\"], words2 = [\"lc\",\"eo\"]",
+      "expected_output": "[\"leetcode\"]"
+    },
+    {
+      "input": "words1 = [\"acaac\",\"cccbb\",\"aacbb\",\"caacc\",\"bcbbb\"], words2 = [\"c\",\"cc\",\"b\"]",
+      "expected_output": "[\"cccbb\"]"
+    },
+    {
+      "input": "words1 = [\"apple\",\"banana\"], words2 = [\"x\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "words1 = [\"apple\",\"banana\"], words2 = [\"a\"]",
+      "expected_output": "[\"apple\",\"banana\"]"
+    },
+    {
+      "input": "words1 = [\"apple\",\"aple\",\"appple\"], words2 = [\"pp\"]",
+      "expected_output": "[\"apple\",\"appple\"]"
+    },
+    {
+      "input": "words1 = [\"abccde\",\"abcccde\",\"abcde\"], words2 = [\"abc\",\"cde\",\"cc\"]",
+      "expected_output": "[\"abccde\",\"abcccde\"]"
+    },
+    {
+      "input": "words1 = [\"abcdefghijklmnopqrstuvwxyz\",\"abcdefghijklmnopqrstuvwxy\"], words2 = [\"a\",\"b\",\"c\",\"x\",\"y\",\"z\"]",
+      "expected_output": "[\"abcdefghijklmnopqrstuvwxyz\"]"
+    },
+    {
+      "input": "words1 = [\"apple\",\"banana\",\"cherry\",\"date\",\"elderberry\"], words2 = [\"ae\"]",
+      "expected_output": "[\"apple\",\"date\"]"
+    },
+    {
+      "input": "words1 = [\"abcdefghij\"], words2 = [\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"h\",\"i\",\"j\",\"z\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "words1 = [\"aaabbb\"], words2 = [\"aaa\",\"bb\"]",
+      "expected_output": "[\"aaabbb\"]"
+    },
+    {
+      "input": "words1 = [\"ab\",\"ac\",\"bc\"], words2 = [\"a\",\"b\"]",
+      "expected_output": "[\"ab\"]"
+    },
+    {
+      "input": "words1 = [\"aaaaaaaaaa\",\"aaaaaaaaab\"], words2 = [\"aaaaa\",\"aa\"]",
+      "expected_output": "[\"aaaaaaaaaa\",\"aaaaaaaaab\"]"
+    },
+    {
+      "input": "words1 = [\"abcdefghij\",\"bcdefghijk\"], words2 = [\"abcde\",\"fghij\"]",
+      "expected_output": "[\"abcdefghij\"]"
+    },
+    {
+      "input": "words1 = [\"a\",\"b\",\"c\"], words2 = [\"aa\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "words1 = [\"abcdefgh\",\"abcdegh\"], words2 = [\"ab\",\"cd\",\"ef\",\"gh\"]",
+      "expected_output": "[\"abcdefgh\"]"
+    },
+    {
+      "input": "words1 = [\"a\"], words2 = [\"a\"]",
+      "expected_output": "[\"a\"]"
+    },
+    {
+      "input": "words1 = [\"a\"], words2 = [\"b\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "words1 = [\"aabbcc\",\"aaabbccc\",\"abcabc\"], words2 = [\"aab\",\"bcc\",\"ac\"]",
+      "expected_output": "[\"aabbcc\",\"aaabbccc\",\"abcabc\"]"
+    },
+    {
+      "input": "words1 = [\"cat\",\"dog\",\"rat\",\"mat\",\"pat\"], words2 = [\"a\",\"t\"]",
+      "expected_output": "[\"cat\",\"mat\",\"pat\",\"rat\"]"
+    },
+    {
+      "input": "words1 = [\"xylophone\",\"yellow\",\"zeppelin\",\"zebra\"], words2 = [\"x\",\"z\",\"y\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "words1 = [\"apple\",\"aple\"], words2 = [\"p\",\"pp\",\"p\"]",
+      "expected_output": "[\"apple\"]"
+    },
+    {
+      "input": "words1 = [\"zyxw\",\"abc\",\"def\",\"uvw\"], words2 = [\"x\",\"z\",\"a\",\"d\",\"u\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "words1 = [\"zyxw\",\"abc\",\"def\",\"uvw\"], words2 = [\"z\",\"d\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "words1 = [\"apple\"], words2 = [\"apl\"]",
+      "expected_output": "[\"apple\"]"
+    },
+    {
+      "input": "words1 = [\"abcdef\"], words2 = [\"g\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "words1 = [\"abcdefgh\",\"acegik\"], words2 = [\"bd\",\"fh\",\"i\",\"k\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "words1 = [\"apple\",\"aple\",\"appple\",\"appl\",\"appel\"], words2 = [\"ale\"]",
+      "expected_output": "[\"aple\",\"appel\",\"apple\",\"appple\"]"
+    },
+    {
+      "input": "words1 = [\"aaabbbccc\",\"aabbcc\",\"abc\"], words2 = [\"a\",\"a\",\"a\",\"b\",\"c\",\"c\"]",
+      "expected_output": "[\"aaabbbccc\"]"
+    },
+    {
+      "input": "words1 = [\"aabb\",\"bbaa\",\"abab\"], words2 = [\"ab\",\"aa\"]",
+      "expected_output": "[\"aabb\",\"abab\",\"bbaa\"]"
+    },
+    {
+      "input": "words1 = [\"cat\",\"cattle\",\"cut\"], words2 = [\"ctl\"]",
+      "expected_output": "[\"cattle\"]"
+    },
+    {
+      "input": "words1 = [\"hello\",\"world\",\"leetcode\",\"google\",\"apple\"], words2 = [\"l\",\"o\"]",
+      "expected_output": "[\"google\",\"hello\",\"leetcode\",\"world\"]"
+    },
+    {
+      "input": "words1 = [\"topcoder\",\"tester\",\"zeta\",\"zebra\"], words2 = [\"z\",\"t\"]",
+      "expected_output": "[\"zeta\"]"
+    },
+    {
+      "input": "words1 = [\"aaa\",\"aaaa\",\"aaaaa\",\"aa\"], words2 = [\"aaaa\"]",
+      "expected_output": "[\"aaaa\",\"aaaaa\"]"
+    },
+    {
+      "input": "words1 = [\"paradox\",\"program\",\"puzzle\"], words2 = [\"a\",\"dox\",\"r\"]",
+      "expected_output": "[\"paradox\"]"
+    },
+    {
+      "input": "words1 = [\"azby\",\"aybz\",\"za\",\"yb\"], words2 = [\"az\",\"by\"]",
+      "expected_output": "[\"aybz\",\"azby\"]"
+    },
+    {
+      "input": "words1 = [\"aba\",\"abba\",\"abbba\"], words2 = [\"bbb\"]",
+      "expected_output": "[\"abbba\"]"
+    },
+    {
+      "input": "words1 = [\"abcdefghijkl\",\"abcdefghij\"], words2 = [\"a\",\"c\",\"e\",\"g\",\"i\",\"k\"]",
+      "expected_output": "[\"abcdefghijkl\"]"
+    },
+    {
+      "input": "words1 = [\"banana\",\"banan\",\"bana\",\"ban\",\"ba\"], words2 = [\"ban\"]",
+      "expected_output": "[\"ban\",\"bana\",\"banana\",\"banan\"]"
+    },
+    {
+      "input": "words1 = [\"dog\",\"cat\",\"mouse\",\"elephant\",\"bear\"], words2 = [\"e\"]",
+      "expected_output": "[\"bear\",\"elephant\",\"mouse\"]"
+    },
+    {
+      "input": "words1 = [\"abcdefg\",\"abcde\"], words2 = [\"ab\",\"cd\",\"ef\",\"g\"]",
+      "expected_output": "[\"abcdefg\"]"
+    },
+    {
+      "input": "words1 = [\"programming\",\"problem\",\"solve\"], words2 = [\"program\"]",
+      "expected_output": "[\"programming\"]"
+    },
+    {
+      "input": "words1 = [\"a\",\"b\",\"c\"], words2 = [\"a\"]",
+      "expected_output": "[\"a\"]"
+    },
+    {
+      "input": "words1 = [\"apple\",\"banana\"], words2 = [\"xyz\"]",
+      "expected_output": "[]"
+    },
+    {
+      "input": "words1 = [\"apple\",\"banana\",\"cat\",\"dog\",\"elephant\",\"fox\",\"grape\",\"house\",\"ice\",\"jungle\"], words2 = [\"a\",\"e\"]",
+      "expected_output": "[\"apple\",\"elephant\",\"grape\"]"
+    },
+    {
+      "input": "words1 = [\"abcde\",\"ab\",\"cde\"], words2 = [\"abc\",\"cde\"]",
+      "expected_output": "[\"abcde\"]"
+    },
+    {
+      "input": "words1 = [\"foo\",\"bar\",\"baz\"], words2 = [\"fo\",\"ar\"]",
+      "expected_output": "[\"foo\",\"bar\"]"
+    },
+    {
+      "input": "words1 = [\"balloon\",\"moon\",\"hello\"], words2 = [\"lo\",\"on\"]",
+      "expected_output": "[\"balloon\",\"hello\",\"moon\"]"
+    },
+    {
+      "input": "words1 = [\"interview\",\"university\",\"apple\"], words2 = [\"i\",\"v\"]",
+      "expected_output": "[\"interview\",\"university\"]"
+    },
+    {
+      "input": "words1 = [\"aab\",\"aac\",\"aad\"], words2 = [\"aa\"]",
+      "expected_output": "[\"aab\",\"aac\",\"aad\"]"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": "1a"
+    },
+    {
+      "input": "b",
+      "expected_output": "1b"
+    },
+    {
+      "input": "z",
+      "expected_output": "1z"
+    },
+    {
+      "input": "abc",
+      "expected_output": "1a1b1c"
+    },
+    {
+      "input": "xyz",
+      "expected_output": "1x1y1z"
+    },
+    {
+      "input": "abcde",
+      "expected_output": "1a1b1c1d1e"
+    },
+    {
+      "input": "aa",
+      "expected_output": "2a"
+    },
+    {
+      "input": "aaaaa",
+      "expected_output": "5a"
+    },
+    {
+      "input": "aaaaaaaaa",
+      "expected_output": "9a"
+    },
+    {
+      "input": "aaaaaaaaaa",
+      "expected_output": "9a1a"
+    },
+    {
+      "input": "aaaaaaaaaaaaa",
+      "expected_output": "9a4a"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaa",
+      "expected_output": "9a9a"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaa",
+      "expected_output": "9a9a1a"
+    },
+    {
+      "input": "bbbbbbbbbbbbbbbbb",
+      "expected_output": "9b8b"
+    },
+    {
+      "input": "aabbcc",
+      "expected_output": "2a2b2c"
+    },
+    {
+      "input": "aaabbbccc",
+      "expected_output": "3a3b3c"
+    },
+    {
+      "input": "aaabbcccd",
+      "expected_output": "3a2b3c1d"
+    },
+    {
+      "input": "abccddeee",
+      "expected_output": "1a1b2c2d3e"
+    },
+    {
+      "input": "aaaaaaaaaaaaaabb",
+      "expected_output": "9a5a2b"
+    },
+    {
+      "input": "aabbbaaacccddddeefffgg",
+      "expected_output": "2a3b3a3c4d2e3f2g"
+    },
+    {
+      "input": "xxxxxxxxxyyyyyzzzzzzzzza",
+      "expected_output": "9x5y9z1z1a"
+    },
+    {
+      "input": "abccccccccccccd",
+      "expected_output": "1a1b9c3c1d"
+    },
+    {
+      "input": "qqqqqqqqqqqqqqqqqwwwwwwwwwwwwwwwweeeeeeeeeeeeeeeeeerrrrrrrrrrrrtttttttttttttttttttt",
+      "expected_output": "9q8q9w7w9e9e1e9r2r9t9t2t"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "1a1b1c1d1e1f1g1h1i1j1k1l1m1n1o1p1q1r1s1t1u1v1w1x1y1z"
+    },
+    {
+      "input": "zzzyyyyxxwwwwwwwwwwwvvvvuuuuttt",
+      "expected_output": "3z4y2x9w2w4v4u3t"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "9a9a9a9a9a9a9a9a9a9a9a1a"
+    },
+    {
+      "input": "aaaaab",
+      "expected_output": "5a1b"
+    },
+    {
+      "input": "baaaaa",
+      "expected_output": "1b5a"
+    },
+    {
+      "input": "aaabaaa",
+      "expected_output": "3a1b3a"
+    },
+    {
+      "input": "aaaaaaaaabbbbbbbbbcccccccccdddddddddeeeeeeeeefffffffffggggggggghhhhhhhhhhiiiiiiiiijjjjjjjjjkkkkkkkkklllllllllmmnnnnnnnnnooooooooopppppppppqrrrrrrrrrssssssssstttttttttuuuuuuuuuvvvvvvvvvwwwwwwwwwwxxxxxxxxxzzzzzzzzz",
+      "expected_output": "9a9b9c9d9e9f9g9h9i9j9k9l1m9n9o9p9q9r9s9t9u9v9w9x9z"
+    },
+    {
+      "input": "aaaaaaacccccccc",
+      "expected_output": "7a9c"
+    },
+    {
+      "input": "aaaaaaaaaaabbbccccccccccc",
+      "expected_output": "9a2a3b9c2c"
+    },
+    {
+      "input": "abracadabra",
+      "expected_output": "1a1b1r1a1c1a1d1a1b1r1a"
+    },
+    {
+      "input": "mississippi",
+      "expected_output": "1m1i2s1i2s1i2p1i"
+    },
+    {
+      "input": "aaabbbaaa",
+      "expected_output": "3a3b3a"
+    },
+    {
+      "input": "y",
+      "expected_output": "1y"
+    },
+    {
+      "input": "jjjjjjj",
+      "expected_output": "7j"
+    },
+    {
+      "input": "kkkkkkkkkkkk",
+      "expected_output": "9k3k"
+    },
+    {
+      "input": "mnopq",
+      "expected_output": "1m1n1o1p1q"
+    },
+    {
+      "input": "abcabc",
+      "expected_output": "1a1b1c1a1b1c"
+    }
+  ]
+}

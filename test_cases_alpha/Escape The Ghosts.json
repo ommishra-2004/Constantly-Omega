@@ -1,0 +1,108 @@
+{
+  "test_cases": [
+    {
+      "input": "ghosts = [[1,0],[0,3]], target = [0,1]",
+      "expected_output": "true"
+    },
+    {
+      "input": "ghosts = [[1,0]], target = [2,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "ghosts = [[2,0]], target = [1,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "ghosts = [[1,1]], target = [0,0]",
+      "expected_output": "true"
+    },
+    {
+      "input": "ghosts = [[0,0]], target = [0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "ghosts = [[0,0]], target = [5,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "ghosts = [[3,4]], target = [3,4]",
+      "expected_output": "false"
+    },
+    {
+      "input": "ghosts = [[-10,-10],[100,100]], target = [10,10]",
+      "expected_output": "true"
+    },
+    {
+      "input": "ghosts = [[10,10],[-100,-100]], target = [-10,-10]",
+      "expected_output": "true"
+    },
+    {
+      "input": "ghosts = [[1,0],[0,11]], target = [0,5]",
+      "expected_output": "true"
+    },
+    {
+      "input": "ghosts = [[0,10]], target = [0,5]",
+      "expected_output": "false"
+    },
+    {
+      "input": "ghosts = [[2,3]], target = [0,5]",
+      "expected_output": "false"
+    },
+    {
+      "input": "ghosts = [[15,0]], target = [10,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "ghosts = [[0,1]], target = [1,0]",
+      "expected_output": "true"
+    },
+    {
+      "input": "ghosts = [[1000,1000],[1000,-1000],[-1000,1000],[-1000,-1000]], target = [500,500]",
+      "expected_output": "false"
+    },
+    {
+      "input": "ghosts = [[1001,1000],[1000,-1000],[-1000,1000],[-1000,-1000]], target = [500,500]",
+      "expected_output": "true"
+    },
+    {
+      "input": "ghosts = [[-10000,-10000]], target = [10000,10000]",
+      "expected_output": "true"
+    },
+    {
+      "input": "ghosts = [[0,0]], target = [10000,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "ghosts = [[0,9999]], target = [0,10000]",
+      "expected_output": "false"
+    },
+    {
+      "input": "ghosts = [[0,0]], target = [0,-5]",
+      "expected_output": "false"
+    },
+    {
+      "input": "ghosts = [[0,0],[0,0],[0,0]], target = [1,1]",
+      "expected_output": "false"
+    },
+    {
+      "input": "ghosts = [[10,11],[100,100],[-100,-100]], target = [10,10]",
+      "expected_output": "false"
+    },
+    {
+      "input": "ghosts = [[-1,-1]], target = [5,5]",
+      "expected_output": "true"
+    },
+    {
+      "input": "ghosts = [[0,0]], target = [5,5]",
+      "expected_output": "false"
+    },
+    {
+      "input": "ghosts = [[0,-1],[0,-100]], target = [0,10]",
+      "expected_output": "true"
+    },
+    {
+      "input": "ghosts = [[0,5],[0,-100]], target = [0,10]",
+      "expected_output": "false"
+    }
+  ]
+}

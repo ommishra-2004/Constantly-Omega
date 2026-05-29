@@ -1,0 +1,196 @@
+{
+  "test_cases": [
+    {
+      "input": "s = \"aa\", distance = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aa\", distance = [1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"bbaa\", distance = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"bbaa\", distance = [1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abba\", distance = [2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abba\", distance = [3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abaccb\", distance = [1,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abaccb\", distance = [2,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abaccb\", distance = [1,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abccba\", distance = [4,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abccba\", distance = [4,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"cabbac\", distance = [2,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"cabbac\", distance = [3,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcdeedcba\", distance = [8,6,4,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcdeedcba\", distance = [8,6,4,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcdeabcde\", distance = [4,4,4,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcdeabcde\", distance = [4,4,5,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz\", distance = [25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz\", distance = [25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,25,24]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abbccddeeffgghhiijjkkllmmnnooppqqrrssttuuvvwwxxyyzza\", distance = [50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abbccddeeffgghhiijjkkllmmnnooppqqrrssttuuvvwwxxyyzza\", distance = [49,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abbccddeeffgghhiijjkkllmmnnooppqqrrssttuuvvwwxxyyzza\", distance = [50,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcdefghijklmmlkjihgfedcba\", distance = [24,22,20,18,16,14,12,10,8,6,4,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcdefghijklmmlkjihgfedcba\", distance = [24,22,20,18,16,14,12,10,8,6,4,2,1,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"axbycaxbyc\", distance = [4,4,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"axbycaxbyc\", distance = [4,4,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"mm\", distance = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"mm\", distance = [0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"uvwuwv\", distance = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,3,1,0,0,0,0]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"uvwuwv\", distance = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,3,0,0,0,0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"aabbccddeeffgghhiijjkkllmmnnooppqqrrssttuuvvwwxxyyzz\", distance = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"aabbccddeeffgghhiijjkkllmmnnooppqqrrssttuuvvwwxxyyzz\", distance = [1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"azbycxdwevfugthsirjqkplomnnomlpqkjrishtgufvedwcxybza\", distance = [50,46,42,38,34,30,26,22,18,14,10,6,2,0,4,8,12,16,20,24,28,32,36,40,44,48]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"azbycxdwevfugthsirjqkplomnnomlpqkjrishtgufvedwcxybza\", distance = [51,47,43,39,35,31,27,23,19,15,11,7,3,1,5,9,13,17,21,25,29,33,37,41,45,49]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"azbycxdwevfugthsirjqkplomnnomlpqkjrishtgufvedwcxybza\", distance = [51,46,42,38,34,30,26,22,18,14,10,6,2,0,4,8,12,16,20,24,28,32,36,40,44,48]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"azbycxdwevfugthsirjqkplomnnomlpqkjrishtgufvedwcxybza\", distance = [50,46,42,38,34,30,26,22,18,14,10,6,2,1,4,8,12,16,20,24,28,32,36,40,44,48]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"axbyaxby\", distance = [3,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"axbyaxby\", distance = [0,3,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"aabbcc\", distance = [5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"abcdefghijabcdefghij\", distance = [9,9,9,9,9,9,9,9,9,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcdefghijabcdefghij\", distance = [8,9,9,9,9,9,9,9,9,9,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"zyxwzyxw\", distance = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,3,3,3]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"zyxwzyxw\", distance = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,3,3,3]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"azaz\", distance = [1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"azaz\", distance = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1]",
+      "expected_output": "false"
+    },
+    {
+      "input": "s = \"zzzaaa\", distance = [0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyzzyxwuvtsrqponmlkjihgfedcba\", distance = [51,49,47,45,43,41,39,37,35,33,31,29,27,25,23,21,19,17,15,13,11,9,7,5,3,1]",
+      "expected_output": "true"
+    },
+    {
+      "input": "s = \"abcdefghijklmnopqrstuvwxyzzyxwuvtsrqponmlkjihgfedcba\", distance = [50,49,47,45,43,41,39,37,35,33,31,29,27,25,23,21,19,17,15,13,11,9,7,5,3,1]",
+      "expected_output": "false"
+    }
+  ]
+}

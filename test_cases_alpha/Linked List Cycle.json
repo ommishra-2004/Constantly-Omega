@@ -1,0 +1,124 @@
+{
+  "test_cases": [
+    {
+      "input": "head = [], pos = -1",
+      "expected_output": "false"
+    },
+    {
+      "input": "head = [1], pos = -1",
+      "expected_output": "false"
+    },
+    {
+      "input": "head = [1], pos = 0",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [1, 2], pos = -1",
+      "expected_output": "false"
+    },
+    {
+      "input": "head = [1, 2], pos = 0",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [1, 2], pos = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [1, 2, 3], pos = -1",
+      "expected_output": "false"
+    },
+    {
+      "input": "head = [1, 2, 3], pos = 0",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [1, 2, 3], pos = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [1, 2, 3], pos = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [3, 2, 0, -4], pos = 1",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [3, 2, 0, -4], pos = -1",
+      "expected_output": "false"
+    },
+    {
+      "input": "head = [3, 2, 0, -4], pos = 0",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [3, 2, 0, -4], pos = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [3, 2, 0, -4], pos = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [1, 2, 3, 4, 5], pos = -1",
+      "expected_output": "false"
+    },
+    {
+      "input": "head = [1, 2, 3, 4, 5], pos = 0",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [1, 2, 3, 4, 5], pos = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [1, 2, 3, 4, 5], pos = 4",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], pos = -1",
+      "expected_output": "false"
+    },
+    {
+      "input": "head = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], pos = 0",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], pos = 4",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], pos = 7",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10], pos = 9",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [0, 0, 0, 0, 0], pos = 2",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [0, 0, 0, 0, 0], pos = -1",
+      "expected_output": "false"
+    },
+    {
+      "input": "head = [-5, -4, -3, -2, -1], pos = 0",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [-5, -4, -3, -2, -1], pos = -1",
+      "expected_output": "false"
+    },
+    {
+      "input": "head = [100000, 50000, 0, -50000, -100000], pos = 3",
+      "expected_output": "true"
+    },
+    {
+      "input": "head = [100000, 50000, 0, -50000, -100000], pos = -1",
+      "expected_output": "false"
+    }
+  ]
+}

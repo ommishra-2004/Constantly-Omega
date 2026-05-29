@@ -1,0 +1,200 @@
+{
+  "test_cases": [
+    {
+      "input": "word=\"998244353\", m=3",
+      "expected_output": "[1,1,0,0,0,1,1,0,0]"
+    },
+    {
+      "input": "word=\"1010\", m=10",
+      "expected_output": "[0,1,0,1]"
+    },
+    {
+      "input": "word=\"0\", m=1",
+      "expected_output": "[1]"
+    },
+    {
+      "input": "word=\"5\", m=5",
+      "expected_output": "[1]"
+    },
+    {
+      "input": "word=\"5\", m=2",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "word=\"0\", m=5",
+      "expected_output": "[1]"
+    },
+    {
+      "input": "word=\"123\", m=1",
+      "expected_output": "[1,1,1]"
+    },
+    {
+      "input": "word=\"000\", m=1",
+      "expected_output": "[1,1,1]"
+    },
+    {
+      "input": "word=\"9876543210\", m=1",
+      "expected_output": "[1,1,1,1,1,1,1,1,1,1]"
+    },
+    {
+      "input": "word=\"0000\", m=2",
+      "expected_output": "[1,1,1,1]"
+    },
+    {
+      "input": "word=\"111\", m=3",
+      "expected_output": "[0,0,1]"
+    },
+    {
+      "input": "word=\"111111\", m=7",
+      "expected_output": "[0,0,0,0,0,1]"
+    },
+    {
+      "input": "word=\"00000\", m=100",
+      "expected_output": "[1,1,1,1,1]"
+    },
+    {
+      "input": "word=\"1\", m=1",
+      "expected_output": "[1]"
+    },
+    {
+      "input": "word=\"0\", m=100",
+      "expected_output": "[1]"
+    },
+    {
+      "input": "word=\"1230\", m=10",
+      "expected_output": "[0,0,0,1]"
+    },
+    {
+      "input": "word=\"12345\", m=10",
+      "expected_output": "[0,0,0,0,0]"
+    },
+    {
+      "input": "word=\"12300\", m=100",
+      "expected_output": "[0,0,0,0,1]"
+    },
+    {
+      "input": "word=\"5000\", m=1000",
+      "expected_output": "[0,0,0,1]"
+    },
+    {
+      "input": "word=\"100000\", m=10000",
+      "expected_output": "[0,0,0,0,0,1]"
+    },
+    {
+      "input": "word=\"05\", m=5",
+      "expected_output": "[1,1]"
+    },
+    {
+      "input": "word=\"007\", m=7",
+      "expected_output": "[1,1,1]"
+    },
+    {
+      "input": "word=\"102030\", m=3",
+      "expected_output": "[0,1,1,1,1,1]"
+    },
+    {
+      "input": "word=\"000\", m=10",
+      "expected_output": "[1,1,1]"
+    },
+    {
+      "input": "word=\"10000000000\", m=1000000000",
+      "expected_output": "[0,0,0,0,0,0,0,0,0,0,1]"
+    },
+    {
+      "input": "word=\"714\", m=7",
+      "expected_output": "[1,0,1]"
+    },
+    {
+      "input": "word=\"1313\", m=13",
+      "expected_output": "[1,0,1,1]"
+    },
+    {
+      "input": "word=\"171717\", m=17",
+      "expected_output": "[1,0,1,0,1,1]"
+    },
+    {
+      "input": "word=\"2346\", m=23",
+      "expected_output": "[0,1,0,1]"
+    },
+    {
+      "input": "word=\"1000000000\", m=1000000000",
+      "expected_output": "[0,0,0,0,0,0,0,0,0,1]"
+    },
+    {
+      "input": "word=\"999999999\", m=1000000000",
+      "expected_output": "[0,0,0,0,0,0,0,0,0]"
+    },
+    {
+      "input": "word=\"123456789\", m=999999999",
+      "expected_output": "[0,0,0,0,0,0,0,0,0]"
+    },
+    {
+      "input": "word=\"12345\", m=987654321",
+      "expected_output": "[0,0,0,0,0]"
+    },
+    {
+      "input": "word=\"1\", m=999999999",
+      "expected_output": "[0]"
+    },
+    {
+      "input": "word=\"123456\", m=2",
+      "expected_output": "[0,1,0,1,0,1]"
+    },
+    {
+      "input": "word=\"123456\", m=3",
+      "expected_output": "[0,1,1,1,0,1]"
+    },
+    {
+      "input": "word=\"123456\", m=5",
+      "expected_output": "[0,0,0,0,1,0]"
+    },
+    {
+      "input": "word=\"86420\", m=4",
+      "expected_output": "[0,0,1,1,1]"
+    },
+    {
+      "input": "word=\"48121620\", m=4",
+      "expected_output": "[0,0,1,1,1,1,1,1]"
+    },
+    {
+      "input": "word=\"123451234512345\", m=3",
+      "expected_output": "[0,1,1,1,0,1,1,1,1,0,1,1,1,1,0]"
+    },
+    {
+      "input": "word=\"987654321987654321\", m=9",
+      "expected_output": "[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]"
+    },
+    {
+      "input": "word=\"111111111111111111\", m=11",
+      "expected_output": "[0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1,0,1]"
+    },
+    {
+      "input": "word=\"10000000071000000007\", m=1000000007",
+      "expected_output": "[0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1]"
+    },
+    {
+      "input": "word=\"11111111111111111111111111111111111111111111111111\", m=2",
+      "expected_output": "[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]"
+    },
+    {
+      "input": "word=\"00000000000000000000000000000000000000000000000000\", m=7",
+      "expected_output": "[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]"
+    },
+    {
+      "input": "word=\"99999999999999999999999999999999999999999999999999\", m=3",
+      "expected_output": "[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]"
+    },
+    {
+      "input": "word=\"124\", m=4",
+      "expected_output": "[0,1,1]"
+    },
+    {
+      "input": "word=\"125\", m=5",
+      "expected_output": "[0,0,1]"
+    },
+    {
+      "input": "word=\"250\", m=25",
+      "expected_output": "[0,1,1]"
+    }
+  ]
+}

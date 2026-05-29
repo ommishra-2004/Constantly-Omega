@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "n = \"123\", x = 9",
+      "expected_output": "9123"
+    },
+    {
+      "input": "n = \"987\", x = 1",
+      "expected_output": "9871"
+    },
+    {
+      "input": "n = \"143\", x = 2",
+      "expected_output": "2143"
+    },
+    {
+      "input": "n = \"543\", x = 2",
+      "expected_output": "5432"
+    },
+    {
+      "input": "n = \"55\", x = 5",
+      "expected_output": "555"
+    },
+    {
+      "input": "n = \"3\", x = 7",
+      "expected_output": "73"
+    },
+    {
+      "input": "n = \"7\", x = 3",
+      "expected_output": "73"
+    },
+    {
+      "input": "n = \"15\", x = 3",
+      "expected_output": "315"
+    },
+    {
+      "input": "n = \"28\", x = 3",
+      "expected_output": "328"
+    },
+    {
+      "input": "n = \"-987\", x = 1",
+      "expected_output": "-1987"
+    },
+    {
+      "input": "n = \"-123\", x = 9",
+      "expected_output": "-1239"
+    },
+    {
+      "input": "n = \"-847\", x = 5",
+      "expected_output": "-5847"
+    },
+    {
+      "input": "n = \"-234\", x = 5",
+      "expected_output": "-2345"
+    },
+    {
+      "input": "n = \"-55\", x = 5",
+      "expected_output": "-555"
+    },
+    {
+      "input": "n = \"-7\", x = 3",
+      "expected_output": "-37"
+    },
+    {
+      "input": "n = \"-3\", x = 7",
+      "expected_output": "-37"
+    },
+    {
+      "input": "n = \"-15\", x = 3",
+      "expected_output": "-135"
+    },
+    {
+      "input": "n = \"-82\", x = 7",
+      "expected_output": "-782"
+    },
+    {
+      "input": "n = \"1\", x = 1",
+      "expected_output": "11"
+    },
+    {
+      "input": "n = \"-1\", x = 1",
+      "expected_output": "-11"
+    },
+    {
+      "input": "n = \"9\", x = 9",
+      "expected_output": "99"
+    },
+    {
+      "input": "n = \"-9\", x = 9",
+      "expected_output": "-99"
+    },
+    {
+      "input": "n = \"19\", x = 5",
+      "expected_output": "519"
+    },
+    {
+      "input": "n = \"91\", x = 5",
+      "expected_output": "951"
+    },
+    {
+      "input": "n = \"-19\", x = 5",
+      "expected_output": "-159"
+    },
+    {
+      "input": "n = \"-91\", x = 5",
+      "expected_output": "-591"
+    },
+    {
+      "input": "n = \"11111\", x = 1",
+      "expected_output": "111111"
+    },
+    {
+      "input": "n = \"-11111\", x = 1",
+      "expected_output": "-111111"
+    },
+    {
+      "input": "n = \"99999\", x = 9",
+      "expected_output": "999999"
+    },
+    {
+      "input": "n = \"-99999\", x = 9",
+      "expected_output": "-999999"
+    },
+    {
+      "input": "n = \"123456789\", x = 5",
+      "expected_output": "5123456789"
+    },
+    {
+      "input": "n = \"987654321\", x = 5",
+      "expected_output": "9876554321"
+    },
+    {
+      "input": "n = \"-123456789\", x = 5",
+      "expected_output": "-1234556789"
+    },
+    {
+      "input": "n = \"-987654321\", x = 5",
+      "expected_output": "-5987654321"
+    },
+    {
+      "input": "n = \"13579\", x = 2",
+      "expected_output": "213579"
+    },
+    {
+      "input": "n = \"97531\", x = 8",
+      "expected_output": "987531"
+    },
+    {
+      "input": "n = \"-13579\", x = 2",
+      "expected_output": "-123579"
+    },
+    {
+      "input": "n = \"-97531\", x = 8",
+      "expected_output": "-897531"
+    },
+    {
+      "input": "n = \"11111111111111111111\", x = 2",
+      "expected_output": "21111111111111111111"
+    },
+    {
+      "input": "n = \"-99999999999999999999\", x = 8",
+      "expected_output": "-89999999999999999999"
+    },
+    {
+      "input": "n = \"99999999999999999999\", x = 1",
+      "expected_output": "999999999999999999991"
+    },
+    {
+      "input": "n = \"-11111111111111111111\", x = 9",
+      "expected_output": "-111111111111111111119"
+    },
+    {
+      "input": "n = \"5\", x = 5",
+      "expected_output": "55"
+    },
+    {
+      "input": "n = \"-5\", x = 5",
+      "expected_output": "-55"
+    },
+    {
+      "input": "n = \"12345\", x = 1",
+      "expected_output": "123451"
+    },
+    {
+      "input": "n = \"98765\", x = 9",
+      "expected_output": "987659"
+    },
+    {
+      "input": "n = \"-12345\", x = 9",
+      "expected_output": "-123459"
+    },
+    {
+      "input": "n = \"-98765\", x = 1",
+      "expected_output": "-198765"
+    },
+    {
+      "input": "n = \"192837\", x = 4",
+      "expected_output": "4192837"
+    },
+    {
+      "input": "n = \"-192837\", x = 4",
+      "expected_output": "-1492837"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "test_cases": [
+    {
+      "input": "[\"hello\",\"leetcode\"]|||hlabcdefgijkmnopqrstuvwxyz",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"word\",\"world\",\"row\"]|||worldabcefghijkmnpqstuvxyz",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"apple\",\"app\"]|||abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"apple\",\"banana\",\"grape\"]|||abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"banana\",\"apple\"]|||abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"cat\",\"car\"]|||abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"car\",\"cat\"]|||abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"word\",\"world\"]|||worldabcefghijkmnpqstuvxyz",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"kuvh\",\"kv\"]|||klmnopqrstuvwxyzabcdefghij",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"app\",\"apple\"]|||abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"a\",\"a\"]|||abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"hello\"]|||abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"apple\",\"banana\"]|||zyxwutvsrqponmlkjihgfedcba",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"zebra\",\"yak\"]|||zyxwutvsrqponmlkjihgfedcba",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"az\",\"za\"]|||abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"az\",\"za\"]|||zyxwutvsrqponmlkjihgfedcba",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"zebra\",\"apple\"]|||bcdefghijklmnopqrstuvwxyza",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"apple\",\"zebra\"]|||bcdefghijklmnopqrstuvwxyza",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"aaaaaaaaaaaaaaaaaaaa\",\"aaaaaaaaaaaaaaaaaaab\"]|||abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"aaaaaaaaaaaaaaaaaaab\",\"aaaaaaaaaaaaaaaaaaaa\"]|||abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"abcdefghijklmnopqrsu\",\"abcdefghijklmnopqrst\"]|||abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"aa\",\"a\"]|||abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"a\",\"aa\"]|||abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"a\",\"ab\",\"abc\"]|||abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"abc\",\"ab\",\"a\"]|||abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"lambda\",\"lab\",\"label\"]|||labcdefghijklmnopqrstuvwxyz",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"alpha\",\"alps\",\"alphabet\"]|||zyxwutvsrqponmlkjihgfedcba",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"longestwordtestcase\",\"longestwordtestcasx\"]|||abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"longestwordtestcasx\",\"longestwordtestcase\"]|||abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"gxlzl\",\"gg\",\"gd\",\"gx\",\"ga\",\"gab\"]|||zyxwvutsrqponmlkjihgfedcba",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"z\",\"y\"]|||zyxwvutsrqponmlkjihgfedcba",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"y\",\"z\"]|||zyxwvutsrqponmlkjihgfedcba",
+      "expected_output": "false"
+    },
+    {
+      "input": "[\"kpv\",\"kpu\"]|||pukvabcdefghijklmnopqrstwxyz",
+      "expected_output": "true"
+    },
+    {
+      "input": "[\"kpu\",\"kpv\"]|||pukvabcdefghijklmnopqrstwxyz",
+      "expected_output": "false"
+    }
+  ]
+}

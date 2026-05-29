@@ -1,0 +1,172 @@
+{
+  "test_cases": [
+    {
+      "input": "word1 = [\"ab\", \"c\"], word2 = [\"a\", \"bc\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"a\", \"cb\"], word2 = [\"ab\", \"c\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "word1 = [\"abc\", \"d\", \"defg\"], word2 = [\"abcddefg\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"a\"], word2 = [\"a\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"hello\"], word2 = [\"hello\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"apple\"], word2 = [\"ap\", \"ple\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"a\", \"b\"], word2 = [\"a\", \"b\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"a\", \"b\", \"c\"], word2 = [\"abc\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"ab\", \"cd\"], word2 = [\"a\", \"b\", \"c\", \"d\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"long\", \"string\", \"example\"], word2 = [\"longstring\", \"example\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"abcdefghij\"], word2 = [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\", \"h\", \"i\", \"j\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"a\", \"b\", \"cd\"], word2 = [\"abc\", \"d\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"a\", \"b\"], word2 = [\"a\", \"c\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "word1 = [\"abc\"], word2 = [\"abd\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "word1 = [\"ab\"], word2 = [\"a\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "word1 = [\"a\"], word2 = [\"ab\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "word1 = [\"ax\"], word2 = [\"xa\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "word1 = [\"b\"], word2 = [\"a\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "word1 = [\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "word1 = [\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "word1 = [\"x\" + \"a\".repeat(998) + \"y\"], word2 = [\"x\", \"",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"x\" + \"a\".repeat(998) + \"y\"], word2 = [\"x\", \"",
+      "expected_output": "false"
+    },
+    {
+      "input": "word1 = [",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [",
+      "expected_output": "false"
+    },
+    {
+      "input": "word1 = [",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"a\", \"",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"abc\", \"def\", \"ghi\"], word2 = [\"ab\", \"cdefg\", \"hi\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"abc\", \"def\", \"ghi\"], word2 = [\"ab\", \"c\", \"d\", \"ef\", \"g\", \"hi\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"abc\", \"def\", \"ghi\"], word2 = [\"ab\", \"cde\", \"fgx\", \"hi\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "word1 = [\"abc\", \"def\", \"ghi\"], word2 = [\"abcde\", \"fgh\", \"i\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "word1 = [\"a\"], word2 = [\"a\", \"b\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "word1 = [\"a\", \"b\"], word2 = [\"ab\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"ab\"], word2 = [\"a\", \"b\"]",
+      "expected_output": "true"
+    },
+    {
+      "input": "word1 = [\"long\", \"string\", \"example\"], word2 = [\"long\", \"string\", \"examplx\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "word1 = [\"ab\", \"c\"], word2 = [\"ac\", \"b\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "word1 = [\"topcoder\"], word2 = [\"codertop\"]",
+      "expected_output": "false"
+    },
+    {
+      "input": "word1 = [\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\", \"h\", \"i\", \"j\"], word2 = [\"abcdefghij\"]",
+      "expected_output": "true"
+    }
+  ]
+}

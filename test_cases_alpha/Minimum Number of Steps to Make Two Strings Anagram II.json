@@ -1,0 +1,108 @@
+{
+  "test_cases": [
+    {
+      "input": "s=\"night\",t=\"thing\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s=\"abc\",t=\"bca\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s=\"aaaa\",t=\"aaaa\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s=\"abcdefghijklmnopqrstuvwxyz\",t=\"zyxwuvtsrqponmlkjihgfedcba\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s=\"a\",t=\"b\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "s=\"abc\",t=\"def\"",
+      "expected_output": "6"
+    },
+    {
+      "input": "s=\"apple\",t=\"berry\"",
+      "expected_output": "10"
+    },
+    {
+      "input": "s=\"aaaaaaaaaa\",t=\"bbbbbbbbbb\"",
+      "expected_output": "20"
+    },
+    {
+      "input": "s=\"leetcode\",t=\"coats\"",
+      "expected_output": "7"
+    },
+    {
+      "input": "s=\"abc\",t=\"ab\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "s=\"aabbc\",t=\"ab\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s=\"banana\",t=\"apple\"",
+      "expected_output": "9"
+    },
+    {
+      "input": "s=\"abcde\",t=\"cdefgh\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "s=\"aaabbb\",t=\"aab\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s=\"zzzyyxx\",t=\"zyxz\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s=\"topcoder\",t=\"coder\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "s=\"programming\",t=\"program\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "s=\"aaaa\",t=\"aa\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "s=\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",t=\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"",
+      "expected_output": "50"
+    },
+    {
+      "input": "s=\"a\",t=\"a\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "s=\"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz\",t=\"a\"",
+      "expected_output": "103"
+    },
+    {
+      "input": "s=\"a\"*200000,t=\"b\"*200000",
+      "expected_output": "400000"
+    },
+    {
+      "input": "s=\"a\"*200000,t=\"a\"*199999+\"b\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "s=\"a\"*200000,t=\"z\"",
+      "expected_output": "200001"
+    },
+    {
+      "input": "s=\"a\"*200000,t=\"a\"",
+      "expected_output": "199999"
+    },
+    {
+      "input": "s=\"applepie\",t=\"apple\"",
+      "expected_output": "3"
+    }
+  ]
+}

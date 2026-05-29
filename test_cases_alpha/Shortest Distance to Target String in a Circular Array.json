@@ -1,0 +1,144 @@
+{
+  "test_cases": [
+    {
+      "input": "{\"words\":[\"hello\",\"i\",\"am\"],\"target\":\"hello\",\"startIndex\":0}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"words\":[\"onlyword\"],\"target\":\"onlyword\",\"startIndex\":0}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"words\":[\"a\",\"b\",\"c\"],\"target\":\"d\",\"startIndex\":0}",
+      "expected_output": "-1"
+    },
+    {
+      "input": "{\"words\":[\"single\"],\"target\":\"notfound\",\"startIndex\":0}",
+      "expected_output": "-1"
+    },
+    {
+      "input": "{\"words\":[\"start\",\"right\",\"left\"],\"target\":\"right\",\"startIndex\":0}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"words\":[\"start\",\"right\",\"left\"],\"target\":\"left\",\"startIndex\":0}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"words\":[\"right\",\"start\",\"left\"],\"target\":\"right\",\"startIndex\":1}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"words\":[\"a\",\"b\",\"start\"],\"target\":\"b\",\"startIndex\":2}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"words\":[\"a\",\"b\",\"a\",\"c\"],\"target\":\"a\",\"startIndex\":1}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"words\":[\"a\",\"c\",\"a\",\"b\"],\"target\":\"a\",\"startIndex\":3}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"words\":[\"a\",\"b\",\"c\",\"d\",\"e\",\"f\"],\"target\":\"d\",\"startIndex\":0}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"words\":[\"first\",\"second\",\"third\",\"fourth\",\"fifth\"],\"target\":\"third\",\"startIndex\":0}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"words\":[\"a\",\"b\",\"c\",\"d\",\"e\"],\"target\":\"e\",\"startIndex\":0}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"words\":[\"e\",\"a\",\"b\",\"c\",\"d\"],\"target\":\"e\",\"startIndex\":1}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"words\":[\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"h\",\"i\",\"j\"],\"target\":\"j\",\"startIndex\":0}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"words\":[\"j\",\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"h\",\"i\"],\"target\":\"a\",\"startIndex\":9}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"words\":[\"hello\",\"i\",\"am\",\"leetcode\",\"hello\"],\"target\":\"hello\",\"startIndex\":1}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"words\":[\"a\",\"b\",\"leetcode\"],\"target\":\"leetcode\",\"startIndex\":0}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"words\":[\"i\",\"eat\",\"leetcode\"],\"target\":\"ate\",\"startIndex\":0}",
+      "expected_output": "-1"
+    },
+    {
+      "input": "{\"words\":[\"same\",\"same\",\"same\",\"same\"],\"target\":\"same\",\"startIndex\":2}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"words\":[\"same\",\"same\",\"same\",\"same\"],\"target\":\"different\",\"startIndex\":0}",
+      "expected_output": "-1"
+    },
+    {
+      "input": "{\"words\":[\"w1\",\"w2\",\"w3\",\"w4\",\"w5\",\"w6\",\"w7\",\"w8\",\"w9\",\"w10\",\"w11\",\"w12\",\"w13\",\"w14\",\"w15\",\"w16\",\"w17\",\"w18\",\"w19\",\"w20\"],\"target\":\"w11\",\"startIndex\":0}",
+      "expected_output": "10"
+    },
+    {
+      "input": "{\"words\":[\"w1\",\"w2\",\"w3\",\"w4\",\"w5\",\"w6\",\"w7\",\"w8\",\"w9\",\"w10\",\"w11\",\"w12\",\"w13\",\"w14\",\"w15\",\"w16\",\"w17\",\"w18\",\"w19\"],\"target\":\"w10\",\"startIndex\":0}",
+      "expected_output": "9"
+    },
+    {
+      "input": "{\"words\":[\"abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijkl\",\"targetword\"],\"target\":\"targetword\",\"startIndex\":0}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"words\":[\"word0\",\"word1\",\"word2\",\"word3\",\"word4\",\"word5\",\"word6\",\"word7\",\"word8\",\"word9\"],\"target\":\"word10\",\"startIndex\":5}",
+      "expected_output": "-1"
+    },
+    {
+      "input": "{\"words\":[\"a\",\"b\",\"c\",\"a\",\"e\"],\"target\":\"a\",\"startIndex\":0}",
+      "expected_output": "0"
+    },
+    {
+      "input": "{\"words\":[\"z\",\"a\",\"b\",\"c\",\"z\"],\"target\":\"z\",\"startIndex\":2}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"words\":[\"a\",\"b\"],\"target\":\"b\",\"startIndex\":0}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"words\":[\"a\",\"b\"],\"target\":\"a\",\"startIndex\":1}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"words\":[\"word0\",\"word1\",\"word2\",\"word3\",\"word4\",\"word5\",\"word6\",\"word7\",\"word8\",\"word9\",\"word10\",\"word11\",\"word12\",\"word13\",\"word14\",\"word15\",\"word16\",\"word17\",\"word18\",\"word19\",\"word20\",\"word21\",\"word22\",\"word23\",\"word24\",\"word25\",\"word26\",\"word27\",\"word28\",\"word29\",\"word30\",\"word31\",\"word32\",\"word33\",\"word34\",\"word35\",\"word36\",\"word37\",\"word38\",\"word39\",\"word40\",\"word41\",\"word42\",\"word43\",\"word44\",\"word45\",\"word46\",\"word47\",\"word48\",\"word49\",\"word50\",\"word51\",\"word52\",\"word53\",\"word54\",\"word55\",\"word56\",\"word57\",\"word58\",\"word59\",\"word60\",\"word61\",\"word62\",\"word63\",\"word64\",\"word65\",\"word66\",\"word67\",\"word68\",\"word69\",\"word70\",\"word71\",\"word72\",\"word73\",\"word74\",\"word75\",\"word76\",\"word77\",\"word78\",\"word79\",\"word80\",\"word81\",\"word82\",\"word83\",\"word84\",\"word85\",\"word86\",\"word87\",\"word88\",\"word89\",\"word90\",\"word91\",\"word92\",\"word93\",\"word94\",\"word95\",\"word96\",\"word97\",\"word98\",\"word99\"],\"target\":\"word0\",\"startIndex\":99}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"words\":[\"word0\",\"word1\",\"word2\",\"word3\",\"word4\",\"word5\",\"word6\",\"word7\",\"word8\",\"word9\",\"word10\",\"word11\",\"word12\",\"word13\",\"word14\",\"word15\",\"word16\",\"word17\",\"word18\",\"word19\",\"word20\",\"word21\",\"word22\",\"word23\",\"word24\",\"word25\",\"word26\",\"word27\",\"word28\",\"word29\",\"word30\",\"word31\",\"word32\",\"word33\",\"word34\",\"word35\",\"word36\",\"word37\",\"word38\",\"word39\",\"word40\",\"word41\",\"word42\",\"word43\",\"word44\",\"word45\",\"word46\",\"word47\",\"word48\",\"word49\",\"word50\",\"word51\",\"word52\",\"word53\",\"word54\",\"word55\",\"word56\",\"word57\",\"word58\",\"word59\",\"word60\",\"word61\",\"word62\",\"word63\",\"word64\",\"word65\",\"word66\",\"word67\",\"word68\",\"word69\",\"word70\",\"word71\",\"word72\",\"word73\",\"word74\",\"word75\",\"word76\",\"word77\",\"word78\",\"word79\",\"word80\",\"word81\",\"word82\",\"word83\",\"word84\",\"word85\",\"word86\",\"word87\",\"word88\",\"word89\",\"word90\",\"word91\",\"word92\",\"word93\",\"word94\",\"word95\",\"word96\",\"word97\",\"word98\",\"word99\"],\"target\":\"word99\",\"startIndex\":0}",
+      "expected_output": "1"
+    },
+    {
+      "input": "{\"words\":[\"a\",\"b\",\"c\",\"d\",\"e\",\"f\",\"g\",\"h\"],\"target\":\"b\",\"startIndex\":7}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"words\":[\"a\",\"bb\",\"ccc\",\"dddd\"],\"target\":\"ccc\",\"startIndex\":0}",
+      "expected_output": "2"
+    },
+    {
+      "input": "{\"words\":[\"w0\",\"w1\",\"w2\",\"w3\",\"w4\",\"w5\",\"w6\",\"w7\",\"w8\",\"w9\"],\"target\":\"w4\",\"startIndex\":1}",
+      "expected_output": "3"
+    },
+    {
+      "input": "{\"words\":[\"w0\",\"w1\",\"w2\",\"w3\",\"w4\",\"w5\",\"w6\",\"w7\",\"w8\",\"w9\"],\"target\":\"w5\",\"startIndex\":8}",
+      "expected_output": "3"
+    }
+  ]
+}

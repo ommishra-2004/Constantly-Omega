@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "1",
+      "expected_output": "A"
+    },
+    {
+      "input": "2",
+      "expected_output": "B"
+    },
+    {
+      "input": "13",
+      "expected_output": "M"
+    },
+    {
+      "input": "25",
+      "expected_output": "Y"
+    },
+    {
+      "input": "26",
+      "expected_output": "Z"
+    },
+    {
+      "input": "27",
+      "expected_output": "AA"
+    },
+    {
+      "input": "28",
+      "expected_output": "AB"
+    },
+    {
+      "input": "51",
+      "expected_output": "AY"
+    },
+    {
+      "input": "52",
+      "expected_output": "AZ"
+    },
+    {
+      "input": "53",
+      "expected_output": "BA"
+    },
+    {
+      "input": "70",
+      "expected_output": "BR"
+    },
+    {
+      "input": "77",
+      "expected_output": "BY"
+    },
+    {
+      "input": "78",
+      "expected_output": "BZ"
+    },
+    {
+      "input": "79",
+      "expected_output": "CA"
+    },
+    {
+      "input": "100",
+      "expected_output": "CV"
+    },
+    {
+      "input": "200",
+      "expected_output": "GR"
+    },
+    {
+      "input": "400",
+      "expected_output": "OJ"
+    },
+    {
+      "input": "500",
+      "expected_output": "SF"
+    },
+    {
+      "input": "675",
+      "expected_output": "YY"
+    },
+    {
+      "input": "676",
+      "expected_output": "YZ"
+    },
+    {
+      "input": "677",
+      "expected_output": "ZA"
+    },
+    {
+      "input": "701",
+      "expected_output": "ZY"
+    },
+    {
+      "input": "702",
+      "expected_output": "ZZ"
+    },
+    {
+      "input": "703",
+      "expected_output": "AAA"
+    },
+    {
+      "input": "704",
+      "expected_output": "AAB"
+    },
+    {
+      "input": "728",
+      "expected_output": "AAZ"
+    },
+    {
+      "input": "729",
+      "expected_output": "ABA"
+    },
+    {
+      "input": "1000",
+      "expected_output": "ALL"
+    },
+    {
+      "input": "1500",
+      "expected_output": "BVL"
+    },
+    {
+      "input": "17575",
+      "expected_output": "YYY"
+    },
+    {
+      "input": "17576",
+      "expected_output": "YYZ"
+    },
+    {
+      "input": "17577",
+      "expected_output": "YZA"
+    },
+    {
+      "input": "18252",
+      "expected_output": "ZYZ"
+    },
+    {
+      "input": "20000",
+      "expected_output": "ADHW"
+    },
+    {
+      "input": "456975",
+      "expected_output": "YYYY"
+    },
+    {
+      "input": "456976",
+      "expected_output": "YYYZ"
+    },
+    {
+      "input": "456977",
+      "expected_output": "YYZA"
+    },
+    {
+      "input": "50000",
+      "expected_output": "BUUL"
+    },
+    {
+      "input": "100000",
+      "expected_output": "EQPT"
+    },
+    {
+      "input": "11881375",
+      "expected_output": "YYYYY"
+    },
+    {
+      "input": "11881376",
+      "expected_output": "YYYYZ"
+    },
+    {
+      "input": "11881377",
+      "expected_output": "YYYYZA"
+    },
+    {
+      "input": "12345678",
+      "expected_output": "YYYVJR"
+    },
+    {
+      "input": "308915775",
+      "expected_output": "YYYYYY"
+    },
+    {
+      "input": "308915776",
+      "expected_output": "YYYYYZ"
+    },
+    {
+      "input": "308915777",
+      "expected_output": "YYYYYZA"
+    },
+    {
+      "input": "1000000000",
+      "expected_output": "BDWGNL"
+    },
+    {
+      "input": "2000000000",
+      "expected_output": "BYYJCR"
+    },
+    {
+      "input": "2147483646",
+      "expected_output": "FZPTPXT"
+    },
+    {
+      "input": "2147483647",
+      "expected_output": "FZPTPXU"
+    }
+  ]
+}

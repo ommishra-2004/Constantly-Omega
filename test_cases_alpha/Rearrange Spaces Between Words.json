@@ -1,0 +1,200 @@
+{
+  "test_cases": [
+    {
+      "input": "word",
+      "expected_output": "word"
+    },
+    {
+      "input": " word",
+      "expected_output": " word"
+    },
+    {
+      "input": "word ",
+      "expected_output": "word "
+    },
+    {
+      "input": " word ",
+      "expected_output": " word "
+    },
+    {
+      "input": "  word  ",
+      "expected_output": "  word  "
+    },
+    {
+      "input": "a",
+      "expected_output": "a"
+    },
+    {
+      "input": " a ",
+      "expected_output": " a "
+    },
+    {
+      "input": "          hello          ",
+      "expected_output": "          hello          "
+    },
+    {
+      "input": "a b",
+      "expected_output": "a b"
+    },
+    {
+      "input": "a  b",
+      "expected_output": "a  b"
+    },
+    {
+      "input": "a   b",
+      "expected_output": "a   b"
+    },
+    {
+      "input": " word1 word2",
+      "expected_output": "word1   word2"
+    },
+    {
+      "input": "word1 word2 ",
+      "expected_output": "word1   word2"
+    },
+    {
+      "input": " word1 word2 ",
+      "expected_output": "word1     word2"
+    },
+    {
+      "input": "  word1   word2  ",
+      "expected_output": "word1         word2"
+    },
+    {
+      "input": "hello world",
+      "expected_output": "hello world"
+    },
+    {
+      "input": "a b c",
+      "expected_output": "a b c"
+    },
+    {
+      "input": "a  b  c",
+      "expected_output": "a  b  c"
+    },
+    {
+      "input": "a   b   c",
+      "expected_output": "a   b   c"
+    },
+    {
+      "input": "a b  c",
+      "expected_output": "a b c "
+    },
+    {
+      "input": "a  b c",
+      "expected_output": "a b c  "
+    },
+    {
+      "input": " a b c ",
+      "expected_output": "a  b  c"
+    },
+    {
+      "input": "  a   b    c   ",
+      "expected_output": "a      b      c"
+    },
+    {
+      "input": "this is a sentence",
+      "expected_output": "this is a sentence"
+    },
+    {
+      "input": "  this   is  a sentence ",
+      "expected_output": "this  is  a  sentence  "
+    },
+    {
+      "input": " practice   makes   perfect",
+      "expected_output": "practice   makes   perfect "
+    },
+    {
+      "input": "walk the line",
+      "expected_output": "walk the line"
+    },
+    {
+      "input": "walk  the  line",
+      "expected_output": "walk  the  line"
+    },
+    {
+      "input": "a b c d",
+      "expected_output": "a b c d"
+    },
+    {
+      "input": "a b  c d",
+      "expected_output": "a b c d "
+    },
+    {
+      "input": "a  b  c d",
+      "expected_output": "a b c d  "
+    },
+    {
+      "input": " the quick brown fox ",
+      "expected_output": "the quick brown fox  "
+    },
+    {
+      "input": "the    quick    brown    fox",
+      "expected_output": "the   quick   brown   fox"
+    },
+    {
+      "input": "one two three four five six seven eight nine ten",
+      "expected_output": "one two three four five six seven eight nine ten"
+    },
+    {
+      "input": "o  t  th  f  fi  s  se  e  n  te",
+      "expected_output": "o  t  th  f  fi  s  se  e  n  te"
+    },
+    {
+      "input": "o   t   th   f   fi   s   se   e   n   te",
+      "expected_output": "o   t   th   f   fi   s   se   e   n   te"
+    },
+    {
+      "input": "o t th f fi s se e n te",
+      "expected_output": "o t th f fi s se e n te"
+    },
+    {
+      "input": "a",
+      "expected_output": "a"
+    },
+    {
+      "input": "longword",
+      "expected_output": "longword"
+    },
+    {
+      "input": "a b c d e f g h i j k l m n o p q r s t u v w x y z",
+      "expected_output": "a b c d e f g h i j k l m n o p q r s t u v w x y z"
+    },
+    {
+      "input": "a a a a a a a a a a a a a a a a a a a a a a a a a",
+      "expected_output": "a a a a a a a a a a a a a a a a a a a a a a a a a"
+    },
+    {
+      "input": "a     a     a     a     a     a     a     a     a     a",
+      "expected_output": "a     a     a     a     a     a     a     a     a     a"
+    },
+    {
+      "input": "a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x",
+      "expected_output": "a b c d e f g h i j k l m n o p q r s t u v w x y z a b c d e f g h i j k l m n o p q r s t u v w x"
+    },
+    {
+      "input": "a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a",
+      "expected_output": "a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a a"
+    },
+    {
+      "input": "a  b  c  d  e  f  g  h  i  j  k  l  m  n  o  p  q  r  s  t  u  v  w  x  y  z",
+      "expected_output": "a  b  c  d  e  f  g  h  i  j  k  l  m  n  o  p  q  r  s  t  u  v  w  x  y  z"
+    },
+    {
+      "input": "a          b",
+      "expected_output": "a          b"
+    },
+    {
+      "input": "a           b",
+      "expected_output": "a           b"
+    },
+    {
+      "input": "a b           c",
+      "expected_output": "a      b      c"
+    },
+    {
+      "input": "a b            c",
+      "expected_output": "a      b      c "
+    }
+  ]
+}

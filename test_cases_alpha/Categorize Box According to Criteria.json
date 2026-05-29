@@ -1,0 +1,120 @@
+{
+  "test_cases": [
+    {
+      "input": "length = 1, width = 1, height = 1, mass = 1",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "length = 1, width = 1, height = 1, mass = 99",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "length = 9999, width = 1, height = 1, mass = 99",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "length = 9999, width = 9999, height = 9, mass = 99",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "length = 999, width = 999, height = 999, mass = 99",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "length = 200, width = 50, height = 800, mass = 50",
+      "expected_output": "Neither"
+    },
+    {
+      "input": "length = 1, width = 1, height = 1, mass = 100",
+      "expected_output": "Heavy"
+    },
+    {
+      "input": "length = 1, width = 1, height = 1, mass = 101",
+      "expected_output": "Heavy"
+    },
+    {
+      "input": "length = 1, width = 1, height = 1, mass = 1000",
+      "expected_output": "Heavy"
+    },
+    {
+      "input": "length = 9999, width = 9999, height = 9, mass = 100",
+      "expected_output": "Heavy"
+    },
+    {
+      "input": "length = 999, width = 999, height = 999, mass = 100",
+      "expected_output": "Heavy"
+    },
+    {
+      "input": "length = 1000, width = 35, height = 700, mass = 300",
+      "expected_output": "Heavy"
+    },
+    {
+      "input": "length = 10000, width = 1, height = 1, mass = 1",
+      "expected_output": "Bulky"
+    },
+    {
+      "input": "length = 10000, width = 1, height = 1, mass = 99",
+      "expected_output": "Bulky"
+    },
+    {
+      "input": "length = 10001, width = 1, height = 1, mass = 99",
+      "expected_output": "Bulky"
+    },
+    {
+      "input": "length = 100000, width = 1, height = 1, mass = 99",
+      "expected_output": "Bulky"
+    },
+    {
+      "input": "length = 1, width = 10000, height = 1, mass = 99",
+      "expected_output": "Bulky"
+    },
+    {
+      "input": "length = 1, width = 1, height = 10000, mass = 99",
+      "expected_output": "Bulky"
+    },
+    {
+      "input": "length = 1000, width = 1000, height = 1000, mass = 1",
+      "expected_output": "Bulky"
+    },
+    {
+      "input": "length = 1000, width = 1000, height = 1000, mass = 99",
+      "expected_output": "Bulky"
+    },
+    {
+      "input": "length = 1000, width = 1000, height = 1001, mass = 99",
+      "expected_output": "Bulky"
+    },
+    {
+      "input": "length = 9999, width = 9000, height = 12, mass = 99",
+      "expected_output": "Bulky"
+    },
+    {
+      "input": "length = 10000, width = 1, height = 1, mass = 100",
+      "expected_output": "Both"
+    },
+    {
+      "input": "length = 10000, width = 1, height = 1, mass = 1000",
+      "expected_output": "Both"
+    },
+    {
+      "input": "length = 100000, width = 1, height = 1, mass = 100",
+      "expected_output": "Both"
+    },
+    {
+      "input": "length = 1000, width = 1000, height = 1000, mass = 100",
+      "expected_output": "Both"
+    },
+    {
+      "input": "length = 1000, width = 1000, height = 1000, mass = 1000",
+      "expected_output": "Both"
+    },
+    {
+      "input": "length = 9999, width = 9000, height = 12, mass = 100",
+      "expected_output": "Both"
+    },
+    {
+      "input": "length = 100000, width = 100000, height = 100000, mass = 1000",
+      "expected_output": "Both"
+    }
+  ]
+}

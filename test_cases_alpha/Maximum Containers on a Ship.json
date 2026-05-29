@@ -1,0 +1,200 @@
+{
+  "test_cases": [
+    {
+      "input": "n = 1, w = 1, maxWeight = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 2, w = 3, maxWeight = 15",
+      "expected_output": "4"
+    },
+    {
+      "input": "n = 3, w = 5, maxWeight = 20",
+      "expected_output": "4"
+    },
+    {
+      "input": "n = 5, w = 100, maxWeight = 50",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 5, w = 50, maxWeight = 50",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 5, w = 50, maxWeight = 49",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 10, w = 10, maxWeight = 1000",
+      "expected_output": "100"
+    },
+    {
+      "input": "n = 10, w = 1, maxWeight = 1000",
+      "expected_output": "100"
+    },
+    {
+      "input": "n = 10, w = 10, maxWeight = 99",
+      "expected_output": "9"
+    },
+    {
+      "input": "n = 1000, w = 1, maxWeight = 1000",
+      "expected_output": "1000"
+    },
+    {
+      "input": "n = 1000, w = 1, maxWeight = 1000000000",
+      "expected_output": "1000000"
+    },
+    {
+      "input": "n = 1000, w = 1000, maxWeight = 100",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 1000, w = 1000, maxWeight = 1000",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 1000, w = 1000, maxWeight = 1000000000",
+      "expected_output": "1000000"
+    },
+    {
+      "input": "n = 50, w = 10, maxWeight = 30000",
+      "expected_output": "2500"
+    },
+    {
+      "input": "n = 50, w = 10, maxWeight = 10000",
+      "expected_output": "1000"
+    },
+    {
+      "input": "n = 1, w = 1000, maxWeight = 1000",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 1, w = 1000, maxWeight = 999",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 500, w = 2, maxWeight = 10",
+      "expected_output": "5"
+    },
+    {
+      "input": "n = 500, w = 500, maxWeight = 10",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 100, w = 3, maxWeight = 999999937",
+      "expected_output": "10000"
+    },
+    {
+      "input": "n = 1000, w = 1, maxWeight = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 2, w = 1000, maxWeight = 1000000000",
+      "expected_output": "4"
+    },
+    {
+      "input": "n = 20, w = 50, maxWeight = 20000",
+      "expected_output": "400"
+    },
+    {
+      "input": "n = 20, w = 50, maxWeight = 19999",
+      "expected_output": "399"
+    },
+    {
+      "input": "n = 20, w = 50, maxWeight = 20001",
+      "expected_output": "400"
+    },
+    {
+      "input": "n = 1000, w = 1000, maxWeight = 1000",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 30, w = 10, maxWeight = 9000",
+      "expected_output": "900"
+    },
+    {
+      "input": "n = 30, w = 10, maxWeight = 8999",
+      "expected_output": "899"
+    },
+    {
+      "input": "n = 30, w = 10, maxWeight = 9001",
+      "expected_output": "900"
+    },
+    {
+      "input": "n = 1, w = 1, maxWeight = 1000000000",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 1, w = 1000, maxWeight = 1000000000",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 1000, w = 1000, maxWeight = 999",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 5, w = 2, maxWeight = 1000000000",
+      "expected_output": "25"
+    },
+    {
+      "input": "n = 1000, w = 500, maxWeight = 1000",
+      "expected_output": "2"
+    },
+    {
+      "input": "n = 1000, w = 500, maxWeight = 999",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 1000, w = 1, maxWeight = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 2, w = 200, maxWeight = 800",
+      "expected_output": "4"
+    },
+    {
+      "input": "n = 4, w = 5, maxWeight = 75",
+      "expected_output": "15"
+    },
+    {
+      "input": "n = 4, w = 5, maxWeight = 85",
+      "expected_output": "16"
+    },
+    {
+      "input": "n = 6, w = 7, maxWeight = 50",
+      "expected_output": "7"
+    },
+    {
+      "input": "n = 25, w = 25, maxWeight = 10000",
+      "expected_output": "400"
+    },
+    {
+      "input": "n = 700, w = 50, maxWeight = 100000",
+      "expected_output": "2000"
+    },
+    {
+      "input": "n = 2, w = 500, maxWeight = 1200",
+      "expected_output": "2"
+    },
+    {
+      "input": "n = 1000, w = 1, maxWeight = 1000000000",
+      "expected_output": "1000000"
+    },
+    {
+      "input": "n = 999, w = 1000, maxWeight = 998000999",
+      "expected_output": "998000"
+    },
+    {
+      "input": "n = 1, w = 1000, maxWeight = 1000000000",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 1000, w = 1, maxWeight = 1000000",
+      "expected_output": "1000000"
+    },
+    {
+      "input": "n = 1000, w = 1000, maxWeight = 999999999",
+      "expected_output": "999999"
+    }
+  ]
+}

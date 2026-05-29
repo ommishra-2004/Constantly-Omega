@@ -1,0 +1,84 @@
+{
+  "test_cases": [
+    {
+      "input": "A",
+      "expected_output": "A"
+    },
+    {
+      "input": "Is",
+      "expected_output": "Is"
+    },
+    {
+      "input": "Hello World",
+      "expected_output": "Hello world"
+    },
+    {
+      "input": "Cat Dog",
+      "expected_output": "Cat dog"
+    },
+    {
+      "input": "Short Long",
+      "expected_output": "Short long"
+    },
+    {
+      "input": "Leetcode is cool",
+      "expected_output": "Is cool leetcode"
+    },
+    {
+      "input": "Keep calm and code on",
+      "expected_output": "On and keep calm code"
+    },
+    {
+      "input": "To be or not to be",
+      "expected_output": "To be or to be not"
+    },
+    {
+      "input": "One Two Three Four Five",
+      "expected_output": "One two three four five"
+    },
+    {
+      "input": "Five Four Three Two One",
+      "expected_output": "One two three four five"
+    },
+    {
+      "input": "Big Small Medium Huge Tiny",
+      "expected_output": "Big huge tiny small medium"
+    },
+    {
+      "input": "Alpha Beta Gamma Delta",
+      "expected_output": "Alpha beta gamma delta"
+    },
+    {
+      "input": "The quick brown fox jumps over the lazy dog",
+      "expected_output": "The fox the dog over lazy quick brown jumps"
+    },
+    {
+      "input": "A B C D E F G",
+      "expected_output": "A b c d e f g"
+    },
+    {
+      "input": "Longest Short Medium",
+      "expected_output": "Short medium longest"
+    },
+    {
+      "input": "Programming is quite interesting and challenging",
+      "expected_output": "Is and quite programming interesting challenging"
+    },
+    {
+      "input": "A very long sentence with many words of varying lengths",
+      "expected_output": "A of very long with many words varying lengths sentence"
+    },
+    {
+      "input": "A short text",
+      "expected_output": "A text short"
+    },
+    {
+      "input": "This is a simple test case",
+      "expected_output": "A is this test case simple"
+    },
+    {
+      "input": "Testing for all tie breaking scenarios",
+      "expected_output": "For all tie testing breaking scenarios"
+    }
+  ]
+}

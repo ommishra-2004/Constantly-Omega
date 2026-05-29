@@ -1,0 +1,72 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "ab",
+      "expected_output": "2"
+    },
+    {
+      "input": "test",
+      "expected_output": "4"
+    },
+    {
+      "input": "abcde",
+      "expected_output": "5"
+    },
+    {
+      "input": "abcdefg",
+      "expected_output": "7"
+    },
+    {
+      "input": "abcdefgh",
+      "expected_output": "8"
+    },
+    {
+      "input": "abcdefghi",
+      "expected_output": "10"
+    },
+    {
+      "input": "xycdefghij",
+      "expected_output": "12"
+    },
+    {
+      "input": "computerprog",
+      "expected_output": "16"
+    },
+    {
+      "input": "abcdefghijklmno",
+      "expected_output": "22"
+    },
+    {
+      "input": "abcdefghijklmnop",
+      "expected_output": "24"
+    },
+    {
+      "input": "abcdefghijklmnopq",
+      "expected_output": "27"
+    },
+    {
+      "input": "programmingcontest",
+      "expected_output": "36"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvw",
+      "expected_output": "45"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwx",
+      "expected_output": "48"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxy",
+      "expected_output": "52"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "56"
+    }
+  ]
+}

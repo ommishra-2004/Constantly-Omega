@@ -1,0 +1,196 @@
+{
+  "test_cases": [
+    {
+      "input": "n = 1, target = 1",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 10, target = 1",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 5, target = 5",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 5, target = 10",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 123, target = 6",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 99, target = 18",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 1000000000000, target = 1",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 111111111111, target = 12",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 12345, target = 15",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 7, target = 1",
+      "expected_output": "3"
+    },
+    {
+      "input": "n = 9, target = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 9, target = 8",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 16, target = 6",
+      "expected_output": "4"
+    },
+    {
+      "input": "n = 19, target = 1",
+      "expected_output": "81"
+    },
+    {
+      "input": "n = 85, target = 1",
+      "expected_output": "15"
+    },
+    {
+      "input": "n = 99, target = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 99, target = 10",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 99, target = 9",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 467, target = 6",
+      "expected_output": "33"
+    },
+    {
+      "input": "n = 199, target = 1",
+      "expected_output": "801"
+    },
+    {
+      "input": "n = 999, target = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 999, target = 2",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 987, target = 10",
+      "expected_output": "13"
+    },
+    {
+      "input": "n = 999999999999, target = 1",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 999999999999, target = 10",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 999999999999, target = 108",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 123456789123, target = 50",
+      "expected_output": "7"
+    },
+    {
+      "input": "n = 123456789123, target = 40",
+      "expected_output": "877"
+    },
+    {
+      "input": "n = 800000000000, target = 1",
+      "expected_output": "200000000000"
+    },
+    {
+      "input": "n = 111111111112, target = 1",
+      "expected_output": "888888888888"
+    },
+    {
+      "input": "n = 1, target = 150",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 999, target = 150",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 999999999999, target = 107",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 999999999999, target = 150",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 500000000000, target = 1",
+      "expected_output": "500000000000"
+    },
+    {
+      "input": "n = 101, target = 1",
+      "expected_output": "899"
+    },
+    {
+      "input": "n = 901, target = 1",
+      "expected_output": "99"
+    },
+    {
+      "input": "n = 999999999990, target = 1",
+      "expected_output": "10"
+    },
+    {
+      "input": "n = 999999999900, target = 1",
+      "expected_output": "100"
+    },
+    {
+      "input": "n = 123456789123, target = 1",
+      "expected_output": "876543210877"
+    },
+    {
+      "input": "n = 123456789123, target = 2",
+      "expected_output": "876543210877"
+    },
+    {
+      "input": "n = 123456789123, target = 3",
+      "expected_output": "876543210877"
+    },
+    {
+      "input": "n = 123456789123, target = 4",
+      "expected_output": "876543210877"
+    },
+    {
+      "input": "n = 123456789123, target = 5",
+      "expected_output": "876543210877"
+    },
+    {
+      "input": "n = 123456789123, target = 6",
+      "expected_output": "876543210877"
+    },
+    {
+      "input": "n = 123456789123, target = 7",
+      "expected_output": "876543210877"
+    },
+    {
+      "input": "n = 123456789123, target = 8",
+      "expected_output": "876543210877"
+    },
+    {
+      "input": "n = 123456789123, target = 9",
+      "expected_output": "876543210877"
+    }
+  ]
+}

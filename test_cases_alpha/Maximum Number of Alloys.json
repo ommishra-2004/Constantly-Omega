@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "n = 3, k = 2, budget = 15, composition = [[1,1,1],[1,1,10]], stock = [0,0,0], cost = [1,2,3]",
+      "expected_output": "2"
+    },
+    {
+      "input": "n = 3, k = 2, budget = 15, composition = [[1,1,1],[1,1,10]], stock = [0,0,100], cost = [1,2,3]",
+      "expected_output": "5"
+    },
+    {
+      "input": "n = 2, k = 3, budget = 10, composition = [[2,1],[1,2],[1,1]], stock = [1,1], cost = [5,5]",
+      "expected_output": "2"
+    },
+    {
+      "input": "n = 1, k = 1, budget = 0, composition = [[1]], stock = [0], cost = [10]",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 1, k = 1, budget = 0, composition = [[2]], stock = [1], cost = [1]",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 2, k = 1, budget = 9, composition = [[5,5]], stock = [0,0], cost = [10,10]",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 2, k = 1, budget = 100, composition = [[1,1]], stock = [1000, 1000], cost = [1,1]",
+      "expected_output": "1000"
+    },
+    {
+      "input": "n = 2, k = 2, budget = 10, composition = [[1,1], [10,10]], stock = [100,100], cost = [1,1]",
+      "expected_output": "100"
+    },
+    {
+      "input": "n = 1, k = 1, budget = 10, composition = [[1]], stock = [0], cost = [10]",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 1, k = 1, budget = 9, composition = [[1]], stock = [0], cost = [10]",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 2, k = 1, budget = 10, composition = [[1,1]], stock = [1,1], cost = [5,5]",
+      "expected_output": "2"
+    },
+    {
+      "input": "n = 1, k = 1, budget = 100, composition = [[5]], stock = [10], cost = [2]",
+      "expected_output": "12"
+    },
+    {
+      "input": "n = 3, k = 1, budget = 20, composition = [[2,3,4]], stock = [10,10,10], cost = [1,2,3]",
+      "expected_output": "3"
+    },
+    {
+      "input": "n = 100, k = 100, budget = 100000000, composition = [[1]*100 for _ in range(100)], stock = [0]*100, cost = [1]*100",
+      "expected_output": "1000000"
+    },
+    {
+      "input": "n = 100, k = 100, budget = 100000000, composition = [[1]*100 for _ in range(100)], stock = [100000000]*100, cost = [1]*100",
+      "expected_output": "100000000"
+    },
+    {
+      "input": "n = 100, k = 100, budget = 100000000, composition = [[100]*100 for _ in range(100)], stock = [100000000]*100, cost = [1]*100",
+      "expected_output": "1000000"
+    },
+    {
+      "input": "n = 100, k = 100, budget = 100000000, composition = [[1]*100 for _ in range(100)], stock = [0]*100, cost = [100]*100",
+      "expected_output": "10000"
+    },
+    {
+      "input": "n = 2, k = 2, budget = 100, composition = [[1,1], [1,10]], stock = [0,0], cost = [1,1]",
+      "expected_output": "50"
+    },
+    {
+      "input": "n = 2, k = 2, budget = 100, composition = [[10,1], [1,10]], stock = [100,0], cost = [1,1]",
+      "expected_output": "18"
+    },
+    {
+      "input": "n = 1, k = 1, budget = 1, composition = [[1]], stock = [0], cost = [1]",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 1, k = 1, budget = 100, composition = [[100]], stock = [0], cost = [100]",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 1, k = 1, budget = 10000, composition = [[100]], stock = [0], cost = [100]",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 2, k = 1, budget = 10, composition = [[10,1]], stock = [1000,0], cost = [1,10]",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 2, k = 2, budget = 50, composition = [[1,1], [5,1]], stock = [0,0], cost = [1,1]",
+      "expected_output": "25"
+    },
+    {
+      "input": "n = 3, k = 3, budget = 100, composition = [[1,1,1],[1,100,1],[100,1,1]], stock = [1000,1000,1000], cost = [1,1,1]",
+      "expected_output": "1000"
+    },
+    {
+      "input": "n = 2, k = 1, budget = 0, composition = [[1,1]], stock = [5,5], cost = [1,1]",
+      "expected_output": "5"
+    },
+    {
+      "input": "n = 2, k = 1, budget = 100000000, composition = [[1,1]], stock = [10,10], cost = [100,100]",
+      "expected_output": "10"
+    },
+    {
+      "input": "n = 2, k = 1, budget = 10, composition = [[5,1]], stock = [20,0], cost = [1,5]",
+      "expected_output": "2"
+    },
+    {
+      "input": "n = 3, k = 1, budget = 100, composition = [[10,20,30]], stock = [0,0,0], cost = [1,1,1]",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 3, k = 1, budget = 100000, composition = [[1,1,1]], stock = [0,0,0], cost = [100,100,100]",
+      "expected_output": "333"
+    },
+    {
+      "input": "n = 2, k = 1, budget = 200, composition = [[100,1]], stock = [0,0], cost = [1,100]",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 2, k = 1, budget = 10000, composition = [[100,1]], stock = [10000,0], cost = [1,1]",
+      "expected_output": "100"
+    },
+    {
+      "input": "n = 1, k = 1, budget = 100000000, composition = [[1]], stock = [100000000], cost = [1]",
+      "expected_output": "200000000"
+    },
+    {
+      "input": "n = 2, k = 1, budget = 50, composition = [[10,10]], stock = [100,100], cost = [10,10]",
+      "expected_output": "10"
+    },
+    {
+      "input": "n = 1, k = 1, budget = 1, composition = [[100]], stock = [0], cost = [1]",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 1, k = 1, budget = 100, composition = [[100]], stock = [0], cost = [1]",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 1, k = 1, budget = 101, composition = [[100]], stock = [0], cost = [1]",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 100, k = 1, budget = 100000000, composition = [[1]*100], stock = [100000000]*100, cost = [1]*100",
+      "expected_output": "100000000"
+    },
+    {
+      "input": "n = 100, k = 1, budget = 100000000, composition = [[100]*100], stock = [0]*100, cost = [1]*100",
+      "expected_output": "10000"
+    },
+    {
+      "input": "n = 100, k = 1, budget = 100000000, composition = [[1]*100], stock = [0]*100, cost = [100]*100",
+      "expected_output": "10000"
+    },
+    {
+      "input": "n = 3, k = 2, budget = 50, composition = [[10,1,1],[1,1,10]], stock = [0,0,0], cost = [1,1,10]",
+      "expected_output": "2"
+    },
+    {
+      "input": "n = 3, k = 2, budget = 50, composition = [[10,1,1],[1,1,10]], stock = [0,0,10], cost = [1,1,10]",
+      "expected_output": "4"
+    },
+    {
+      "input": "n = 1, k = 1, budget = 100000000, composition = [[100]], stock = [100000000], cost = [100]",
+      "expected_output": "1010000"
+    },
+    {
+      "input": "n = 2, k = 2, budget = 100, composition = [[5,5],[5,5]], stock = [0,0], cost = [1,1]",
+      "expected_output": "10"
+    },
+    {
+      "input": "n = 2, k = 1, budget = 1, composition = [[2,2]], stock = [3,3], cost = [1,1]",
+      "expected_output": "1"
+    },
+    {
+      "input": "n = 2, k = 1, budget = 1, composition = [[2,2]], stock = [1,1], cost = [1,1]",
+      "expected_output": "0"
+    },
+    {
+      "input": "n = 4, k = 1, budget = 100, composition = [[2,3,1,4]], stock = [5,0,10,0], cost = [2,5,1,3]",
+      "expected_output": "3"
+    },
+    {
+      "input": "n = 5, k = 1, budget = 500, composition = [[1,2,3,4,5]], stock = [10,10,10,10,10], cost = [1,2,3,4,5]",
+      "expected_output": "6"
+    },
+    {
+      "input": "n = 2, k = 2, budget = 1000, composition = [[10,1],[1,10]], stock = [0,0], cost = [1,100]",
+      "expected_output": "9"
+    },
+    {
+      "input": "n = 10, k = 10, budget = 0, composition = [[(j%3+1) for j in range(10)] for i in range(10)], stock = [0]*10, cost = [1]*10",
+      "expected_output": "0"
+    }
+  ]
+}

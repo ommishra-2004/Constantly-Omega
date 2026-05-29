@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "wordlist = [\"KiTe\",\"kite\",\"hare\",\"Hare\"], queries = [\"kite\",\"Kite\",\"KiTe\",\"Hare\",\"HARE\",\"Hear\",\"hear\",\"keti\",\"keet\",\"keto\"]",
+      "expected_output": "[\"kite\",\"KiTe\",\"KiTe\",\"Hare\",\"hare\",\"\",\"\",\"KiTe\",\"\",\"KiTe\"]"
+    },
+    {
+      "input": "wordlist = [\"apple\"], queries = [\"apple\"]",
+      "expected_output": "[\"apple\"]"
+    },
+    {
+      "input": "wordlist = [\"Apple\"], queries = [\"apple\"]",
+      "expected_output": "[\"Apple\"]"
+    },
+    {
+      "input": "wordlist = [\"apple\"], queries = [\"epple\"]",
+      "expected_output": "[\"apple\"]"
+    },
+    {
+      "input": "wordlist = [\"apple\"], queries = [\"orange\"]",
+      "expected_output": "[\"\"]"
+    },
+    {
+      "input": "wordlist = [\"Apple\", \"apple\"], queries = [\"apple\"]",
+      "expected_output": "[\"apple\"]"
+    },
+    {
+      "input": "wordlist = [\"Test\", \"Tast\"], queries = [\"test\"]",
+      "expected_output": "[\"Test\"]"
+    },
+    {
+      "input": "wordlist = [\"Test\", \"Tost\"], queries = [\"tost\"]",
+      "expected_output": "[\"Test\"]"
+    },
+    {
+      "input": "wordlist = [\"apple\"], queries = [\"epplo\"]",
+      "expected_output": "[\"apple\"]"
+    },
+    {
+      "input": "wordlist = [\"aeiou\"], queries = [\"ouaie\"]",
+      "expected_output": "[\"aeiou\"]"
+    },
+    {
+      "input": "wordlist = [\"rhythm\"], queries = [\"RhYtHm\"]",
+      "expected_output": "[\"rhythm\"]"
+    },
+    {
+      "input": "wordlist = [\"apple\"], queries = [\"axple\"]",
+      "expected_output": "[\"\"]"
+    },
+    {
+      "input": "wordlist = [\"apple\"], queries = [\"app\"]",
+      "expected_output": "[\"\"]"
+    },
+    {
+      "input": "wordlist = [\"word\"], queries = [\"qord\"]",
+      "expected_output": "[\"\"]"
+    },
+    {
+      "input": "wordlist = [\"hello\", \"Hello\"], queries = [\"hello\"]",
+      "expected_output": "[\"hello\"]"
+    },
+    {
+      "input": "wordlist = [\"Hello\", \"hello\"], queries = [\"hEllO\"]",
+      "expected_output": "[\"Hello\"]"
+    },
+    {
+      "input": "wordlist = [\"Hello\", \"Holly\"], queries = [\"hally\"]",
+      "expected_output": "[\"Hello\"]"
+    },
+    {
+      "input": "wordlist = [\"abcdefg\"], queries = [\"ABCDEFG\", \"abidefg\", \"hijklmn\"]",
+      "expected_output": "[\"abcdefg\", \"abcdefg\", \"\"]"
+    },
+    {
+      "input": "wordlist = [\"a\", \"E\"], queries = [\"A\", \"e\", \"i\", \"f\"]",
+      "expected_output": "[\"a\", \"E\", \"a\", \"\"]"
+    },
+    {
+      "input": "wordlist = [\"aeiou\"], queries = [\"AEIOU\", \"eaiou\", \"ooooo\", \"zxcvb\"]",
+      "expected_output": "[\"aeiou\", \"aeiou\", \"aeiou\", \"\"]"
+    },
+    {
+      "input": "wordlist = [\"AppLE\", \"apple\", \"APPLE\"], queries = [\"appLe\"]",
+      "expected_output": "[\"AppLE\"]"
+    },
+    {
+      "input": "wordlist = [\"Test\", \"TaSt\"], queries = [\"TeSt\"]",
+      "expected_output": "[\"Test\"]"
+    },
+    {
+      "input": "wordlist = [\"apple\", \"apply\"], queries = [\"opple\"]",
+      "expected_output": "[\"apple\"]"
+    },
+    {
+      "input": "wordlist = [\"apple\"], queries = [\"pple\"]",
+      "expected_output": "[\"\"]"
+    },
+    {
+      "input": "wordlist = [\"aeiou\"], queries = [\"ouiea\"]",
+      "expected_output": "[\"aeiou\"]"
+    },
+    {
+      "input": "wordlist = [\"Color\", \"Colur\"], queries = [\"colour\"]",
+      "expected_output": "[\"Color\"]"
+    },
+    {
+      "input": "wordlist = [\"red\", \"rad\"], queries = [\"rid\"]",
+      "expected_output": "[\"red\"]"
+    },
+    {
+      "input": "wordlist = [\"ooooo\"], queries = [\"ooooo\", \"uuuuu\"]",
+      "expected_output": "[\"ooooo\", \"ooooo\"]"
+    },
+    {
+      "input": "wordlist = [\"test\", \"TEst\", \"tist\"], queries = [\"test\"]",
+      "expected_output": "[\"test\"]"
+    },
+    {
+      "input": "wordlist = [\"TEst\", \"tist\", \"test\"], queries = [\"TEST\"]",
+      "expected_output": "[\"TEst\"]"
+    },
+    {
+      "input": "wordlist = [\"a\"], queries = [\"a\", \"A\", \"e\", \"b\"]",
+      "expected_output": "[\"a\", \"a\", \"a\", \"\"]"
+    },
+    {
+      "input": "wordlist = [\"cat\"], queries = [\"dog\"]",
+      "expected_output": "[\"\"]"
+    },
+    {
+      "input": "wordlist = [\"rhythm\"], queries = [\"rythim\"]",
+      "expected_output": "[\"\"]"
+    },
+    {
+      "input": "wordlist = [\"Apple\", \"aPPle\", \"Epple\", \"Orange\", \"OrangE\", \"Uranga\"], queries = [\"apple\", \"oPPle\", \"orange\", \"urange\", \"pears\"]",
+      "expected_output": "[\"Apple\", \"Apple\", \"Orange\", \"Orange\", \"\"]"
+    },
+    {
+      "input": "wordlist = [\"rhythm\", \"dry\"], queries = [\"rhYthM\", \"drY\"]",
+      "expected_output": "[\"rhythm\", \"dry\"]"
+    },
+    {
+      "input": "wordlist = [\"hello\"], queries = [\"hello\", \"Hello\", \"hillo\", \"hallo\", \"hella\", \"world\"]",
+      "expected_output": "[\"hello\", \"hello\", \"hello\", \"hello\", \"hello\", \"\"]"
+    },
+    {
+      "input": "wordlist = [\"Banana\", \"bANANA\", \"banana\"], queries = [\"BANANA\"]",
+      "expected_output": "[\"Banana\"]"
+    },
+    {
+      "input": "wordlist = [\"Color\", \"Colur\", \"Celor\"], queries = [\"colour\"]",
+      "expected_output": "[\"Color\"]"
+    },
+    {
+      "input": "wordlist = [\"rhythm\", \"glymp\"], queries = [\"rhYthM\", \"glyph\"]",
+      "expected_output": "[\"rhythm\", \"\"]"
+    },
+    {
+      "input": "wordlist = [\"apple\"], queries = [\"bcdf\"]",
+      "expected_output": "[\"\"]"
+    },
+    {
+      "input": "wordlist = [\"apple\"], queries = [\"apple\", \"Apple\", \"eppla\", \"orange\", \"apl\", \"applee\"]",
+      "expected_output": "[\"apple\", \"apple\", \"apple\", \"\", \"\", \"\"]"
+    },
+    {
+      "input": "wordlist = [\"Cat\", \"CAt\"], queries = [\"cat\", \"catt\"]",
+      "expected_output": "[\"Cat\", \"\"]"
+    },
+    {
+      "input": "wordlist = [\"Apple\", \"apple\"], queries = [\"apple\"]",
+      "expected_output": "[\"apple\"]"
+    },
+    {
+      "input": "wordlist = [\"Epple\", \"Apple\"], queries = [\"apple\"]",
+      "expected_output": "[\"Apple\"]"
+    },
+    {
+      "input": "wordlist = [\"Abcdefg\", \"AbcdEfg\", \"ObcdIfg\"], queries = [\"abcdefg\", \"Abcdifg\", \"hijklmn\"]",
+      "expected_output": "[\"Abcdefg\", \"Abcdefg\", \"\"]"
+    },
+    {
+      "input": "wordlist = [\"vowel\", \"voile\"], queries = [\"vwl\"]",
+      "expected_output": "[\"\"]"
+    },
+    {
+      "input": "wordlist = [\"water\"], queries = [\"woter\"]",
+      "expected_output": "[\"water\"]"
+    },
+    {
+      "input": "wordlist = [\"Banana\"], queries = [\"bnnnn\"]",
+      "expected_output": "[\"\"]"
+    },
+    {
+      "input": "wordlist = [\"yellow\"], queries = [\"YellOw\"]",
+      "expected_output": "[\"yellow\"]"
+    },
+    {
+      "input": "wordlist = [\"Abc\", \"abC\"], queries = [\"aBc\"]",
+      "expected_output": "[\"Abc\"]"
+    }
+  ]
+}

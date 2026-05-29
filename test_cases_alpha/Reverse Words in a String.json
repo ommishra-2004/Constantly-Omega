@@ -1,0 +1,124 @@
+{
+  "test_cases": [
+    {
+      "input": "the sky is blue",
+      "expected_output": "blue is sky the"
+    },
+    {
+      "input": "  hello world  ",
+      "expected_output": "world hello"
+    },
+    {
+      "input": "a good   example",
+      "expected_output": "example good a"
+    },
+    {
+      "input": "word",
+      "expected_output": "word"
+    },
+    {
+      "input": "  word  ",
+      "expected_output": "word"
+    },
+    {
+      "input": "  word",
+      "expected_output": "word"
+    },
+    {
+      "input": "word  ",
+      "expected_output": "word"
+    },
+    {
+      "input": "a",
+      "expected_output": "a"
+    },
+    {
+      "input": " a ",
+      "expected_output": "a"
+    },
+    {
+      "input": "   a   ",
+      "expected_output": "a"
+    },
+    {
+      "input": "   word1   word2   word3   ",
+      "expected_output": "word3 word2 word1"
+    },
+    {
+      "input": "one two three four five",
+      "expected_output": "five four three two one"
+    },
+    {
+      "input": "  one   two   ",
+      "expected_output": "two one"
+    },
+    {
+      "input": "123 abc DEF",
+      "expected_output": "DEF abc 123"
+    },
+    {
+      "input": "a b c d e f",
+      "expected_output": "f e d c b a"
+    },
+    {
+      "input": "Test Case",
+      "expected_output": "Case Test"
+    },
+    {
+      "input": "LongWordExampleHere",
+      "expected_output": "LongWordExampleHere"
+    },
+    {
+      "input": "  LongWordExampleHere  ",
+      "expected_output": "LongWordExampleHere"
+    },
+    {
+      "input": "word with spaces inside",
+      "expected_output": "inside spaces with word"
+    },
+    {
+      "input": "apple banana cherry",
+      "expected_output": "cherry banana apple"
+    },
+    {
+      "input": "  apple   banana    cherry  ",
+      "expected_output": "cherry banana apple"
+    },
+    {
+      "input": "a b c d e f g h i j k l m n o p q r s t u v w x y z",
+      "expected_output": "z y x w v u t s r q p o n m l k j i h g f e d c b a"
+    },
+    {
+      "input": "This is a relatively long sentence to test the performance of the word reversal function with a good number of words and some varied spacing throughout the string to ensure all cases are handled correctly",
+      "expected_output": "correctly handled are cases all ensure to string the throughout spacing varied some and words of number good a with function reversal word the of performance the test to sentence long relatively a is This"
+    },
+    {
+      "input": "  word123  test  456  string  ",
+      "expected_output": "string 456 test word123"
+    },
+    {
+      "input": "LeadingSpaceWord",
+      "expected_output": "LeadingSpaceWord"
+    },
+    {
+      "input": "TrailingSpaceWord ",
+      "expected_output": "TrailingSpaceWord"
+    },
+    {
+      "input": " Multiple   Spaces   Between   Words ",
+      "expected_output": "Words Between Spaces Multiple"
+    },
+    {
+      "input": "SingleLetterWords A B C D",
+      "expected_output": "D C B A SingleLetterWords"
+    },
+    {
+      "input": "Digits123AndLettersABC",
+      "expected_output": "Digits123AndLettersABC"
+    },
+    {
+      "input": " Mix3d C4se W0rds ",
+      "expected_output": "W0rds C4se Mix3d"
+    }
+  ]
+}

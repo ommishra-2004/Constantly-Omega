@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "3749",
+      "expected_output": "MMMDCCXLIX"
+    },
+    {
+      "input": "58",
+      "expected_output": "LVIII"
+    },
+    {
+      "input": "1994",
+      "expected_output": "MCMXCIV"
+    },
+    {
+      "input": "1",
+      "expected_output": "I"
+    },
+    {
+      "input": "3999",
+      "expected_output": "MMMCMXCIX"
+    },
+    {
+      "input": "5",
+      "expected_output": "V"
+    },
+    {
+      "input": "10",
+      "expected_output": "X"
+    },
+    {
+      "input": "50",
+      "expected_output": "L"
+    },
+    {
+      "input": "100",
+      "expected_output": "C"
+    },
+    {
+      "input": "500",
+      "expected_output": "D"
+    },
+    {
+      "input": "1000",
+      "expected_output": "M"
+    },
+    {
+      "input": "3",
+      "expected_output": "III"
+    },
+    {
+      "input": "8",
+      "expected_output": "VIII"
+    },
+    {
+      "input": "30",
+      "expected_output": "XXX"
+    },
+    {
+      "input": "80",
+      "expected_output": "LXXX"
+    },
+    {
+      "input": "300",
+      "expected_output": "CCC"
+    },
+    {
+      "input": "800",
+      "expected_output": "DCCC"
+    },
+    {
+      "input": "3000",
+      "expected_output": "MMM"
+    },
+    {
+      "input": "4",
+      "expected_output": "IV"
+    },
+    {
+      "input": "9",
+      "expected_output": "IX"
+    },
+    {
+      "input": "40",
+      "expected_output": "XL"
+    },
+    {
+      "input": "90",
+      "expected_output": "XC"
+    },
+    {
+      "input": "400",
+      "expected_output": "CD"
+    },
+    {
+      "input": "900",
+      "expected_output": "CM"
+    },
+    {
+      "input": "2",
+      "expected_output": "II"
+    },
+    {
+      "input": "6",
+      "expected_output": "VI"
+    },
+    {
+      "input": "12",
+      "expected_output": "XII"
+    },
+    {
+      "input": "14",
+      "expected_output": "XIV"
+    },
+    {
+      "input": "19",
+      "expected_output": "XIX"
+    },
+    {
+      "input": "21",
+      "expected_output": "XXI"
+    },
+    {
+      "input": "39",
+      "expected_output": "XXXIX"
+    },
+    {
+      "input": "41",
+      "expected_output": "XLI"
+    },
+    {
+      "input": "44",
+      "expected_output": "XLIV"
+    },
+    {
+      "input": "49",
+      "expected_output": "XLIX"
+    },
+    {
+      "input": "51",
+      "expected_output": "LI"
+    },
+    {
+      "input": "89",
+      "expected_output": "LXXXIX"
+    },
+    {
+      "input": "91",
+      "expected_output": "XCI"
+    },
+    {
+      "input": "94",
+      "expected_output": "XCIV"
+    },
+    {
+      "input": "99",
+      "expected_output": "XCIX"
+    },
+    {
+      "input": "190",
+      "expected_output": "CXC"
+    },
+    {
+      "input": "399",
+      "expected_output": "CCCXCIX"
+    },
+    {
+      "input": "401",
+      "expected_output": "CDI"
+    },
+    {
+      "input": "444",
+      "expected_output": "CDXLIV"
+    },
+    {
+      "input": "490",
+      "expected_output": "CDXC"
+    },
+    {
+      "input": "499",
+      "expected_output": "CDXCIX"
+    },
+    {
+      "input": "899",
+      "expected_output": "DCCCXCIX"
+    },
+    {
+      "input": "901",
+      "expected_output": "CMI"
+    },
+    {
+      "input": "949",
+      "expected_output": "CMXLIX"
+    },
+    {
+      "input": "990",
+      "expected_output": "CMXC"
+    },
+    {
+      "input": "1999",
+      "expected_output": "MCMXCIX"
+    }
+  ]
+}

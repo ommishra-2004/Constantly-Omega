@@ -1,0 +1,180 @@
+{
+  "test_cases": [
+    {
+      "input": "12",
+      "expected_output": "12"
+    },
+    {
+      "input": "1-2",
+      "expected_output": "12"
+    },
+    {
+      "input": " 1 2 ",
+      "expected_output": "12"
+    },
+    {
+      "input": "123",
+      "expected_output": "123"
+    },
+    {
+      "input": "1-2-3",
+      "expected_output": "123"
+    },
+    {
+      "input": " 1 2 3 ",
+      "expected_output": "123"
+    },
+    {
+      "input": "1234",
+      "expected_output": "12-34"
+    },
+    {
+      "input": "1-23-4",
+      "expected_output": "12-34"
+    },
+    {
+      "input": " 1 23 4 ",
+      "expected_output": "12-34"
+    },
+    {
+      "input": "12345",
+      "expected_output": "123-45"
+    },
+    {
+      "input": "123-45",
+      "expected_output": "123-45"
+    },
+    {
+      "input": "12 34 5",
+      "expected_output": "123-45"
+    },
+    {
+      "input": "123456",
+      "expected_output": "123-456"
+    },
+    {
+      "input": "1-23-45 6",
+      "expected_output": "123-456"
+    },
+    {
+      "input": " 1 2 3 4 5 6 ",
+      "expected_output": "123-456"
+    },
+    {
+      "input": "1234567",
+      "expected_output": "123-45-67"
+    },
+    {
+      "input": "123 4-567",
+      "expected_output": "123-45-67"
+    },
+    {
+      "input": " 123 4567 ",
+      "expected_output": "123-45-67"
+    },
+    {
+      "input": "12345678",
+      "expected_output": "123-456-78"
+    },
+    {
+      "input": "123 4-5678",
+      "expected_output": "123-456-78"
+    },
+    {
+      "input": "12-34-56-78",
+      "expected_output": "123-456-78"
+    },
+    {
+      "input": "123456789",
+      "expected_output": "123-456-789"
+    },
+    {
+      "input": "1-2-3-4-5-6-7-8-9",
+      "expected_output": "123-456-789"
+    },
+    {
+      "input": "1234567890",
+      "expected_output": "123-456-78-90"
+    },
+    {
+      "input": "123-456-78-90",
+      "expected_output": "123-456-78-90"
+    },
+    {
+      "input": "12345678901",
+      "expected_output": "123-456-789-01"
+    },
+    {
+      "input": "123-45-67-890-1",
+      "expected_output": "123-456-789-01"
+    },
+    {
+      "input": "123456789012",
+      "expected_output": "123-456-789-012"
+    },
+    {
+      "input": "1234567890123",
+      "expected_output": "123-456-789-01-23"
+    },
+    {
+      "input": "12345678901234",
+      "expected_output": "123-456-789-012-34"
+    },
+    {
+      "input": "123456789012345",
+      "expected_output": "123-456-789-012-345"
+    },
+    {
+      "input": "1 - 2 - 3 - 4 - 5 - 6 - 7 - 8 - 9 - 0 - 1 - 2 - 3 - 4 - 5 - 6 - 7 - 8 - 9 - 0",
+      "expected_output": "123-456-789-012-345-678-90"
+    },
+    {
+      "input": "1--2   3-4--5",
+      "expected_output": "123-45"
+    },
+    {
+      "input": "1 2 3 4 5 6 7 8 9",
+      "expected_output": "123-456-789"
+    },
+    {
+      "input": "1-2-3-4-5-6-7-8-9",
+      "expected_output": "123-456-789"
+    },
+    {
+      "input": "12345678901234567",
+      "expected_output": "123-456-789-012-345-67"
+    },
+    {
+      "input": "123456789012345678",
+      "expected_output": "123-456-789-012-345-678"
+    },
+    {
+      "input": "1234567890123456789",
+      "expected_output": "123-456-789-012-345-67-89"
+    },
+    {
+      "input": "- - - - 1 2 - - - -",
+      "expected_output": "12"
+    },
+    {
+      "input": "- - - 1 2 3 - - -",
+      "expected_output": "123"
+    },
+    {
+      "input": "- - - 1 2 3 4 - - -",
+      "expected_output": "12-34"
+    },
+    {
+      "input": "12-34 56-78 901-23 45-67",
+      "expected_output": "123-456-789-012-345-67"
+    },
+    {
+      "input": "1-2-3-4-5-6-7-8-9-0-1-2-3-4-5-6-7-8-9-0-1",
+      "expected_output": "123-456-789-012-345-678-901"
+    },
+    {
+      "input": "1                                                                                                  2",
+      "expected_output": "12"
+    }
+  ]
+}

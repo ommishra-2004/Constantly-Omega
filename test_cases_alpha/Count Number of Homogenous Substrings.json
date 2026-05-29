@@ -1,0 +1,204 @@
+{
+  "test_cases": [
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "aa",
+      "expected_output": "3"
+    },
+    {
+      "input": "aaa",
+      "expected_output": "6"
+    },
+    {
+      "input": "ab",
+      "expected_output": "2"
+    },
+    {
+      "input": "aba",
+      "expected_output": "3"
+    },
+    {
+      "input": "aab",
+      "expected_output": "4"
+    },
+    {
+      "input": "baa",
+      "expected_output": "4"
+    },
+    {
+      "input": "bab",
+      "expected_output": "3"
+    },
+    {
+      "input": "abb",
+      "expected_output": "4"
+    },
+    {
+      "input": "abbcccaa",
+      "expected_output": "13"
+    },
+    {
+      "input": "xy",
+      "expected_output": "2"
+    },
+    {
+      "input": "zzzzz",
+      "expected_output": "15"
+    },
+    {
+      "input": "bbbbbbbbbb",
+      "expected_output": "55"
+    },
+    {
+      "input": "abcdefghij",
+      "expected_output": "10"
+    },
+    {
+      "input": "aaabbbccc",
+      "expected_output": "18"
+    },
+    {
+      "input": "abcdeedcba",
+      "expected_output": "11"
+    },
+    {
+      "input": "topcoder",
+      "expected_output": "8"
+    },
+    {
+      "input": "leetcode",
+      "expected_output": "11"
+    },
+    {
+      "input": "aaaaabbbbbcccccdddddeeeee",
+      "expected_output": "75"
+    },
+    {
+      "input": "zzyyxxwwvv",
+      "expected_output": "15"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "1275"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz",
+      "expected_output": "260"
+    },
+    {
+      "input": "ab",
+      "expected_output": "2"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "1770"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "1830"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyz",
+      "expected_output": "26"
+    },
+    {
+      "input": "aabbccddeeffgghhiijjkkllmmnnooppqqrrssttuuvvwwxxyyzz",
+      "expected_output": "78"
+    },
+    {
+      "input": "aaabbbcccdddeeefffggghhhiiijjjkkklllmmmnnnooopppqqqrrrssstttuuuvvvwwwxxxyyyzzz",
+      "expected_output": "156"
+    },
+    {
+      "input": "aaaaabbbbbcccccdddddeeeeefffffgggggghhhhhiiiiijjjjjkkkkklllllmmmmmssssstttttuuuuuvvvvvwwwwwxxxxxyyyyyzzzzz",
+      "expected_output": "390"
+    },
+    {
+      "input": "abcdefghijklmnopqrstuvwxyza",
+      "expected_output": "27"
+    },
+    {
+      "input": "aaabaaa",
+      "expected_output": "13"
+    },
+    {
+      "input": "abacaba",
+      "expected_output": "7"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "x",
+      "expected_output": "1"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "a",
+      "expected_output": "1"
+    },
+    {
+      "input": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "expected_output": "5050"
+    }
+  ]
+}
