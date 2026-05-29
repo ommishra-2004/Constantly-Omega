@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="Comega.png" alt="DevDuel Logo" width="200"/>
+  <img src="Comega.png" alt="C Omega Logo" width="200"/>
 </p>
 
-<h1 align="center">⚔️ DevDuel</h1>
+<h1 align="center">⚔️ C Omega </h1>
 
 <p align="center">
   <b>1v1 Real-Time Competitive Coding Platform</b><br/>
@@ -44,7 +44,7 @@
 
 ## Overview
 
-**DevDuel** is a full-stack, real-time 1v1 competitive coding platform where two players are matched together, given a coding problem, and race to solve it first. The platform features:
+**C Omega** is a full-stack, real-time 1v1 competitive coding platform where two players are matched together, given a coding problem, and race to solve it first. The platform features:
 
 - 🎮 **Real-time matchmaking** via WebSocket
 - 📝 **In-browser code editor** (Monaco Editor — the same editor that powers VS Code)
